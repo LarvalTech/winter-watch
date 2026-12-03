@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T15:21:54Z",
- "decision_time_local": "2026-12-03T15:21:54",
+ "generated_at": "2026-12-03T16:47:11Z",
+ "decision_time_local": "2026-12-03T16:47:11",
  "night": {
   "from": "2026-12-03 18:00:00",
   "to": "2026-12-04 08:00:00"
@@ -8,31 +8,42 @@
  "decision": "GO",
  "confidence": {
   "level": "HIGH",
-  "agree": 21,
+  "agree": 22,
   "total": 26,
-  "percent": 81
+  "percent": 85
  },
  "fleet": {
   "trucks_available": 9,
   "trucks_used": 9,
   "late_routes": [
+   "N54",
+   "R199",
+   "R164",
+   "R202",
+   "N87",
    "R205",
-   "N3",
-   "R178",
+   "R201",
    "N55",
+   "R203",
    "R154",
+   "R212",
+   "R162",
+   "R935",
+   "R191",
+   "R190",
+   "R200",
+   "R207",
+   "R192",
+   "R206",
    "R194",
    "R165",
-   "R164",
-   "R191",
-   "R206",
-   "R200",
-   "R202",
-   "R188"
+   "R197",
+   "R198",
+   "R178"
   ],
   "over_capacity": true,
   "longest_run_min": 340,
-  "total_km": 508,
+  "total_km": 429,
   "edition": "2023/24",
   "assumptions": {
    "safety_margin_min": 15,
@@ -47,11 +58,11 @@
  "trucks": [
   {
    "truck": 1,
-   "leaves_yard": "16:00",
+   "leaves_yard": "17:30",
    "leave_now": true,
-   "finish": "19:13",
-   "km": 50.5,
-   "run_min": 224,
+   "finish": "20:31",
+   "km": 28.6,
+   "run_min": 211,
    "stops": [
     {
      "ref": "N54",
@@ -59,12 +70,61 @@
      "priority": 1,
      "status": "GO",
      "km": 9.1,
-     "start": "16:13",
-     "end": "16:40",
+     "start": "17:43",
+     "end": "18:10",
      "ice_onset": "18:00",
-     "slack_min": 79,
+     "slack_min": -11,
      "drive_min": 13,
-     "late": false
+     "late": true
+    },
+    {
+     "ref": "R199",
+     "name": "Newtown Gore Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 16.3,
+     "start": "18:28",
+     "end": "19:17",
+     "ice_onset": "18:00",
+     "slack_min": -78,
+     "drive_min": 18,
+     "late": true
+    },
+    {
+     "ref": "R164",
+     "name": "Kells Road",
+     "priority": 2,
+     "status": "MARGINAL",
+     "km": 3.2,
+     "start": "20:21",
+     "end": "20:31",
+     "ice_onset": "18:00",
+     "slack_min": -152,
+     "drive_min": 64,
+     "late": true
+    }
+   ]
+  },
+  {
+   "truck": 2,
+   "leaves_yard": "17:30",
+   "leave_now": true,
+   "finish": "20:47",
+   "km": 48.3,
+   "run_min": 227,
+   "stops": [
+    {
+     "ref": "R202",
+     "name": "Ballinamore Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 6.9,
+     "start": "18:07",
+     "end": "18:28",
+     "ice_onset": "18:00",
+     "slack_min": -29,
+     "drive_min": 38,
+     "late": true
     },
     {
      "ref": "N87",
@@ -72,12 +132,12 @@
      "priority": 1,
      "status": "GO",
      "km": 28.3,
-     "start": "17:04",
-     "end": "18:28",
+     "start": "18:37",
+     "end": "20:02",
      "ice_onset": "19:00",
-     "slack_min": 31,
-     "drive_min": 24,
-     "late": false
+     "slack_min": -63,
+     "drive_min": 9,
+     "late": true
     },
     {
      "ref": "R205",
@@ -85,35 +145,84 @@
      "priority": 2,
      "status": "GO",
      "km": 13.1,
-     "start": "18:34",
-     "end": "19:13",
+     "start": "20:07",
+     "end": "20:47",
      "ice_onset": "19:00",
-     "slack_min": -14,
+     "slack_min": -108,
      "drive_min": 5,
      "late": true
     }
    ]
   },
   {
-   "truck": 2,
-   "leaves_yard": "16:00",
+   "truck": 3,
+   "leaves_yard": "17:30",
    "leave_now": true,
-   "finish": "20:10",
-   "km": 75.4,
-   "run_min": 280,
+   "finish": "20:46",
+   "km": 48.6,
+   "run_min": 227,
    "stops": [
     {
-     "ref": "R935",
+     "ref": "R201",
+     "name": "Drumlane Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 18.0,
+     "start": "17:44",
+     "end": "18:38",
+     "ice_onset": "18:00",
+     "slack_min": -39,
+     "drive_min": 15,
+     "late": true
+    },
+    {
+     "ref": "N55",
+     "name": "Athlone Road",
+     "priority": 1,
+     "status": "MARGINAL",
+     "km": 26.2,
+     "start": "18:58",
+     "end": "20:17",
+     "ice_onset": "19:00",
+     "slack_min": -78,
+     "drive_min": 20,
+     "late": true
+    },
+    {
+     "ref": "R203",
+     "name": "Carrigallen Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 4.4,
+     "start": "20:33",
+     "end": "20:46",
+     "ice_onset": "20:00",
+     "slack_min": -47,
+     "drive_min": 16,
+     "late": true
+    }
+   ]
+  },
+  {
+   "truck": 4,
+   "leaves_yard": "17:30",
+   "leave_now": true,
+   "finish": "20:16",
+   "km": 42.4,
+   "run_min": 197,
+   "stops": [
+    {
+     "ref": "R154",
      "name": "Ballinagh Road",
      "priority": 2,
      "status": "GO",
-     "km": 2.1,
-     "start": "16:02",
-     "end": "16:08",
+     "km": 25.1,
+     "start": "17:46",
+     "end": "19:02",
      "ice_onset": "18:00",
-     "slack_min": 111,
-     "drive_min": 3,
-     "late": false
+     "slack_min": -63,
+     "drive_min": 17,
+     "late": true
     },
     {
      "ref": "R212",
@@ -121,35 +230,22 @@
      "priority": 2,
      "status": "GO",
      "km": 17.3,
-     "start": "16:17",
-     "end": "17:09",
-     "ice_onset": "19:00",
-     "slack_min": 110,
-     "drive_min": 9,
-     "late": false
-    },
-    {
-     "ref": "N3",
-     "name": "Dublin Road",
-     "priority": 1,
-     "status": "GO",
-     "km": 56.0,
-     "start": "17:22",
-     "end": "20:10",
-     "ice_onset": "20:00",
-     "slack_min": -11,
-     "drive_min": 13,
+     "start": "19:24",
+     "end": "20:16",
+     "ice_onset": "18:00",
+     "slack_min": -137,
+     "drive_min": 22,
      "late": true
     }
    ]
   },
   {
-   "truck": 3,
-   "leaves_yard": "16:00",
+   "truck": 5,
+   "leaves_yard": "17:30",
    "leave_now": true,
-   "finish": "21:02",
-   "km": 70.6,
-   "run_min": 333,
+   "finish": "21:50",
+   "km": 49.0,
+   "run_min": 291,
    "stops": [
     {
      "ref": "R162",
@@ -157,48 +253,48 @@
      "priority": 2,
      "status": "GO",
      "km": 18.1,
-     "start": "16:42",
-     "end": "17:36",
+     "start": "18:12",
+     "end": "19:06",
      "ice_onset": "18:00",
-     "slack_min": 23,
+     "slack_min": -67,
      "drive_min": 42,
-     "late": false
-    },
-    {
-     "ref": "R178",
-     "name": "Bailieborough Road",
-     "priority": 2,
-     "status": "MARGINAL",
-     "km": 26.3,
-     "start": "17:48",
-     "end": "19:07",
-     "ice_onset": "19:00",
-     "slack_min": -8,
-     "drive_min": 12,
      "late": true
     },
     {
-     "ref": "N55",
-     "name": "Athlone Road",
-     "priority": 1,
+     "ref": "R935",
+     "name": "Ballinagh Road",
+     "priority": 2,
      "status": "GO",
-     "km": 26.2,
-     "start": "19:44",
-     "end": "21:02",
-     "ice_onset": "20:00",
-     "slack_min": -63,
-     "drive_min": 37,
+     "km": 2.1,
+     "start": "19:48",
+     "end": "19:54",
+     "ice_onset": "18:00",
+     "slack_min": -115,
+     "drive_min": 42,
+     "late": true
+    },
+    {
+     "ref": "R191",
+     "name": "Bailieborough Road",
+     "priority": 2,
+     "status": "MARGINAL",
+     "km": 28.8,
+     "start": "20:24",
+     "end": "21:50",
+     "ice_onset": "18:00",
+     "slack_min": -231,
+     "drive_min": 30,
      "late": true
     }
    ]
   },
   {
-   "truck": 4,
-   "leaves_yard": "16:00",
+   "truck": 6,
+   "leaves_yard": "17:30",
    "leave_now": true,
-   "finish": "19:13",
-   "km": 40.3,
-   "run_min": 224,
+   "finish": "21:28",
+   "km": 42.7,
+   "run_min": 269,
    "stops": [
     {
      "ref": "R190",
@@ -206,46 +302,82 @@
      "priority": 2,
      "status": "GO",
      "km": 5.0,
-     "start": "16:28",
-     "end": "16:43",
+     "start": "17:58",
+     "end": "18:13",
      "ice_onset": "18:00",
-     "slack_min": 76,
+     "slack_min": -14,
      "drive_min": 28,
-     "late": false
+     "late": true
     },
+    {
+     "ref": "R200",
+     "name": "Bellavally Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 24.8,
+     "start": "19:23",
+     "end": "20:38",
+     "ice_onset": "18:00",
+     "slack_min": -159,
+     "drive_min": 71,
+     "late": true
+    },
+    {
+     "ref": "R207",
+     "name": "Blacklion Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 12.9,
+     "start": "20:50",
+     "end": "21:28",
+     "ice_onset": "21:00",
+     "slack_min": -29,
+     "drive_min": 12,
+     "late": true
+    }
+   ]
+  },
+  {
+   "truck": 7,
+   "leaves_yard": "17:30",
+   "leave_now": true,
+   "finish": "20:42",
+   "km": 25.9,
+   "run_min": 222,
+   "stops": [
     {
      "ref": "R192",
      "name": "Cootehill Road",
      "priority": 2,
      "status": "GO",
      "km": 10.2,
-     "start": "16:49",
-     "end": "17:20",
+     "start": "18:01",
+     "end": "18:32",
      "ice_onset": "18:00",
-     "slack_min": 39,
-     "drive_min": 7,
-     "late": false
+     "slack_min": -33,
+     "drive_min": 32,
+     "late": true
     },
     {
-     "ref": "R154",
-     "name": "Ballinagh Road",
+     "ref": "R206",
+     "name": "Blacklion Road",
      "priority": 2,
      "status": "GO",
-     "km": 25.1,
-     "start": "17:58",
-     "end": "19:13",
-     "ice_onset": "19:00",
-     "slack_min": -14,
-     "drive_min": 38,
+     "km": 15.7,
+     "start": "19:55",
+     "end": "20:42",
+     "ice_onset": "18:00",
+     "slack_min": -163,
+     "drive_min": 83,
      "late": true
     }
    ]
   },
   {
-   "truck": 5,
-   "leaves_yard": "16:00",
+   "truck": 8,
+   "leaves_yard": "17:30",
    "leave_now": true,
-   "finish": "21:10",
+   "finish": "22:40",
    "km": 87.1,
    "run_min": 340,
    "stops": [
@@ -255,10 +387,10 @@
      "priority": 2,
      "status": "GO",
      "km": 37.1,
-     "start": "16:27",
-     "end": "18:18",
+     "start": "17:57",
+     "end": "19:48",
      "ice_onset": "18:00",
-     "slack_min": -19,
+     "slack_min": -109,
      "drive_min": 27,
      "late": true
     },
@@ -268,22 +400,22 @@
      "priority": 2,
      "status": "MARGINAL",
      "km": 50.0,
-     "start": "18:40",
-     "end": "21:10",
-     "ice_onset": "19:00",
-     "slack_min": -131,
+     "start": "20:10",
+     "end": "22:40",
+     "ice_onset": "18:00",
+     "slack_min": -281,
      "drive_min": 21,
      "late": true
     }
    ]
   },
   {
-   "truck": 6,
-   "leaves_yard": "16:00",
+   "truck": 9,
+   "leaves_yard": "17:30",
    "leave_now": true,
-   "finish": "20:40",
-   "km": 55.4,
-   "run_min": 311,
+   "finish": "21:38",
+   "km": 56.1,
+   "run_min": 278,
    "stops": [
     {
      "ref": "R197",
@@ -291,184 +423,37 @@
      "priority": 2,
      "status": "GO",
      "km": 7.1,
-     "start": "16:16",
-     "end": "16:37",
+     "start": "17:46",
+     "end": "18:07",
      "ice_onset": "18:00",
-     "slack_min": 82,
+     "slack_min": -8,
      "drive_min": 17,
-     "late": false
-    },
-    {
-     "ref": "R199",
-     "name": "Newtown Gore Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 16.3,
-     "start": "16:54",
-     "end": "17:43",
-     "ice_onset": "18:00",
-     "slack_min": 16,
-     "drive_min": 16,
-     "late": false
-    },
-    {
-     "ref": "R164",
-     "name": "Kells Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 3.2,
-     "start": "18:47",
-     "end": "18:56",
-     "ice_onset": "19:00",
-     "slack_min": 3,
-     "drive_min": 64,
      "late": true
     },
-    {
-     "ref": "R191",
-     "name": "Bailieborough Road",
-     "priority": 2,
-     "status": "MARGINAL",
-     "km": 28.8,
-     "start": "19:14",
-     "end": "20:40",
-     "ice_onset": "19:00",
-     "slack_min": -101,
-     "drive_min": 18,
-     "late": true
-    }
-   ]
-  },
-  {
-   "truck": 7,
-   "leaves_yard": "16:00",
-   "leave_now": true,
-   "finish": "19:00",
-   "km": 38.4,
-   "run_min": 211,
-   "stops": [
     {
      "ref": "R198",
      "name": "Cavan Road",
      "priority": 2,
      "status": "GO",
      "km": 22.7,
-     "start": "16:10",
-     "end": "17:18",
+     "start": "18:28",
+     "end": "19:36",
      "ice_onset": "18:00",
-     "slack_min": 41,
-     "drive_min": 11,
-     "late": false
-    },
-    {
-     "ref": "R206",
-     "name": "Blacklion Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 15.7,
-     "start": "18:13",
-     "end": "19:00",
-     "ice_onset": "18:00",
-     "slack_min": -61,
-     "drive_min": 55,
-     "late": true
-    }
-   ]
-  },
-  {
-   "truck": 8,
-   "leaves_yard": "16:00",
-   "leave_now": true,
-   "finish": "18:56",
-   "km": 37.7,
-   "run_min": 206,
-   "stops": [
-    {
-     "ref": "R200",
-     "name": "Bellavally Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 24.8,
-     "start": "16:51",
-     "end": "18:05",
-     "ice_onset": "18:00",
-     "slack_min": -6,
-     "drive_min": 51,
+     "slack_min": -97,
+     "drive_min": 21,
      "late": true
     },
     {
-     "ref": "R207",
-     "name": "Blacklion Road",
+     "ref": "R178",
+     "name": "Bailieborough Road",
      "priority": 2,
-     "status": "GO",
-     "km": 12.9,
-     "start": "18:17",
-     "end": "18:56",
-     "ice_onset": "21:00",
-     "slack_min": 123,
-     "drive_min": 12,
-     "late": false
-    }
-   ]
-  },
-  {
-   "truck": 9,
-   "leaves_yard": "16:00",
-   "leave_now": true,
-   "finish": "20:21",
-   "km": 52.7,
-   "run_min": 292,
-   "stops": [
-    {
-     "ref": "R201",
-     "name": "Drumlane Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 18.0,
-     "start": "16:14",
-     "end": "17:08",
+     "status": "MARGINAL",
+     "km": 26.3,
+     "start": "20:19",
+     "end": "21:38",
      "ice_onset": "18:00",
-     "slack_min": 51,
-     "drive_min": 15,
-     "late": false
-    },
-    {
-     "ref": "R202",
-     "name": "Ballinamore Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 6.9,
-     "start": "17:32",
-     "end": "17:52",
-     "ice_onset": "18:00",
-     "slack_min": 7,
-     "drive_min": 24,
-     "late": true
-    },
-    {
-     "ref": "R203",
-     "name": "Carrigallen Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 4.4,
-     "start": "18:22",
-     "end": "18:36",
-     "ice_onset": "19:00",
-     "slack_min": 23,
-     "drive_min": 30,
-     "late": false
-    },
-    {
-     "ref": "R188",
-     "name": "Cootehill Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 23.4,
-     "start": "19:11",
-     "end": "20:21",
-     "ice_onset": "20:00",
-     "slack_min": -22,
-     "drive_min": 35,
+     "slack_min": -219,
+     "drive_min": 42,
      "late": true
     }
    ]
@@ -477,122 +462,24 @@
  "facts": {
   "decision": "GO",
   "n_routes": 26,
-  "n_go": 23,
-  "n_marginal": 3,
-  "n_review": 5,
+  "n_go": 19,
+  "n_marginal": 5,
+  "n_review": 4,
   "trucks_used": 9,
   "trucks_available": 9,
-  "n_late": 13,
-  "first_departure": "16:00",
+  "n_late": 24,
+  "first_departure": "17:30",
   "first_route": "N54",
-  "coldest_route": "N54",
+  "coldest_route": "R935",
   "coldest_ts": -4.5,
   "confidence": "HIGH"
  },
  "briefing": {
-  "text": "Hello Duty Engineer. Recommendation: GRIT TONIGHT. 23 of 26 routes are forecast to reach icy-road conditions. First truck leaves the yard at 16:00 and starts on N54. Coldest route is N54 with a forecast road surface minimum of -4.5 C. 5 routes are flagged REVIEW because the rules engine and the trained model disagree. Even with all 9 trucks, 13 routes cannot be finished before ice is forecast, so Priority 1 should go first. Confidence is HIGH: the rules engine and the trained model agree on most routes. As always, you have the final say.",
-  "source": "template",
-  "detail": "template fallback (LLM call failed: HTTPError (HTTP 503))"
+  "text": "Hi there Duty Engineer\n\nWe are on for a full gritting run tonight, so that means GRIT TONIGHT across the county. We are sending out 9 trucks, which uses all 9 of our available trucks, to cover 19 routes in total. The first truck heads out at 17:30 on the N54. Things are going to get pretty chilly out there, with the coldest road expected to be the R935 dropping down to a surface temperature of -4.5 degrees. Just a heads up that 24 routes are running late, but our confidence in the plan is high so we are in good shape to tackle it. As always, you have the final say.",
+  "source": "llm",
+  "detail": "gemini-3.5-flash-lite"
  },
  "routes": [
-  {
-   "ref": "N3",
-   "name": "Dublin Road",
-   "priority": 1,
-   "designated": true,
-   "length_km": 56.0,
-   "elev_mean_m": 94,
-   "status": "GO",
-   "rules_status": "GO",
-   "model_prob": 0.32,
-   "review": true,
-   "surface_min_c": 0.7,
-   "air_min_c": 1.6,
-   "precip_mm": 0.0,
-   "ice_onset": "20:00",
-   "depart": "17:22",
-   "depart_is_now": false,
-   "truck": 2,
-   "treat_end": "20:10",
-   "slack_min": -11,
-   "hourly": [
-    {
-     "t": "18:00",
-     "surface_c": 1.9,
-     "air_c": 2.8
-    },
-    {
-     "t": "19:00",
-     "surface_c": 1.3,
-     "air_c": 2.2
-    },
-    {
-     "t": "20:00",
-     "surface_c": 0.7,
-     "air_c": 1.6
-    },
-    {
-     "t": "21:00",
-     "surface_c": 2.5,
-     "air_c": 3.2
-    },
-    {
-     "t": "22:00",
-     "surface_c": 3.6,
-     "air_c": 3.8
-    },
-    {
-     "t": "23:00",
-     "surface_c": 4.8,
-     "air_c": 5.2
-    },
-    {
-     "t": "00:00",
-     "surface_c": 4.7,
-     "air_c": 4.8
-    },
-    {
-     "t": "01:00",
-     "surface_c": 5.1,
-     "air_c": 5.4
-    },
-    {
-     "t": "02:00",
-     "surface_c": 5.8,
-     "air_c": 6.0
-    },
-    {
-     "t": "03:00",
-     "surface_c": 5.1,
-     "air_c": 5.8
-    },
-    {
-     "t": "04:00",
-     "surface_c": 4.8,
-     "air_c": 5.5
-    },
-    {
-     "t": "05:00",
-     "surface_c": 4.4,
-     "air_c": 5.2
-    },
-    {
-     "t": "06:00",
-     "surface_c": 4.7,
-     "air_c": 5.4
-    },
-    {
-     "t": "07:00",
-     "surface_c": 5.6,
-     "air_c": 5.9
-    },
-    {
-     "t": "08:00",
-     "surface_c": 6.4,
-     "air_c": 6.4
-    }
-   ]
-  },
   {
    "ref": "N54",
    "name": "Clones Road",
@@ -602,190 +489,92 @@
    "elev_mean_m": 61,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 1.0,
+   "model_prob": 0.99,
    "review": false,
-   "surface_min_c": -4.5,
-   "air_min_c": -3.4,
+   "surface_min_c": -3.7,
+   "air_min_c": -2.6,
    "precip_mm": 0.0,
    "ice_onset": "18:00",
-   "depart": "16:13",
+   "depart": "17:43",
    "depart_is_now": true,
    "truck": 1,
-   "treat_end": "16:40",
-   "slack_min": 79,
+   "treat_end": "18:10",
+   "slack_min": -11,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": -3.6,
+     "surface_c": -2.5,
+     "air_c": -1.5
+    },
+    {
+     "t": "19:00",
+     "surface_c": -3.7,
      "air_c": -2.6
     },
     {
-     "t": "19:00",
-     "surface_c": -4.5,
-     "air_c": -3.4
-    },
-    {
      "t": "20:00",
-     "surface_c": -3.1,
-     "air_c": -3.1
+     "surface_c": -3.4,
+     "air_c": -2.3
     },
     {
      "t": "21:00",
-     "surface_c": -1.5,
-     "air_c": -0.6
+     "surface_c": -0.4,
+     "air_c": 0.1
     },
     {
      "t": "22:00",
-     "surface_c": -2.9,
-     "air_c": -1.8
+     "surface_c": -1.1,
+     "air_c": -0.7
     },
     {
      "t": "23:00",
-     "surface_c": 1.6,
-     "air_c": 1.8
-    },
-    {
-     "t": "00:00",
-     "surface_c": -3.1,
-     "air_c": -2.1
-    },
-    {
-     "t": "01:00",
-     "surface_c": -0.4,
-     "air_c": -0.3
-    },
-    {
-     "t": "02:00",
-     "surface_c": 4.4,
-     "air_c": 4.4
-    },
-    {
-     "t": "03:00",
-     "surface_c": 5.5,
-     "air_c": 5.5
-    },
-    {
-     "t": "04:00",
-     "surface_c": 3.0,
-     "air_c": 3.9
-    },
-    {
-     "t": "05:00",
-     "surface_c": 2.6,
-     "air_c": 3.5
-    },
-    {
-     "t": "06:00",
-     "surface_c": 4.5,
-     "air_c": 4.6
-    },
-    {
-     "t": "07:00",
-     "surface_c": 4.2,
-     "air_c": 4.2
-    },
-    {
-     "t": "08:00",
-     "surface_c": 5.2,
-     "air_c": 5.2
-    }
-   ]
-  },
-  {
-   "ref": "N55",
-   "name": "Athlone Road",
-   "priority": 1,
-   "designated": true,
-   "length_km": 26.2,
-   "elev_mean_m": 85,
-   "status": "GO",
-   "rules_status": "GO",
-   "model_prob": 0.53,
-   "review": false,
-   "surface_min_c": 0.3,
-   "air_min_c": 1.2,
-   "precip_mm": 0.0,
-   "ice_onset": "20:00",
-   "depart": "19:44",
-   "depart_is_now": false,
-   "truck": 3,
-   "treat_end": "21:02",
-   "slack_min": -63,
-   "hourly": [
-    {
-     "t": "18:00",
-     "surface_c": 2.6,
-     "air_c": 2.6
-    },
-    {
-     "t": "19:00",
-     "surface_c": 1.1,
-     "air_c": 2.0
-    },
-    {
-     "t": "20:00",
-     "surface_c": 0.3,
+     "surface_c": 0.8,
      "air_c": 1.2
     },
     {
-     "t": "21:00",
-     "surface_c": 1.7,
-     "air_c": 2.6
-    },
-    {
-     "t": "22:00",
-     "surface_c": 2.6,
-     "air_c": 3.1
-    },
-    {
-     "t": "23:00",
-     "surface_c": 2.8,
-     "air_c": 3.2
-    },
-    {
      "t": "00:00",
-     "surface_c": 4.5,
-     "air_c": 4.8
+     "surface_c": 2.5,
+     "air_c": 2.7
     },
     {
      "t": "01:00",
-     "surface_c": 4.9,
-     "air_c": 5.0
+     "surface_c": 4.6,
+     "air_c": 4.9
     },
     {
      "t": "02:00",
-     "surface_c": 5.1,
-     "air_c": 5.2
+     "surface_c": 5.8,
+     "air_c": 5.8
     },
     {
      "t": "03:00",
-     "surface_c": 5.5,
-     "air_c": 5.6
+     "surface_c": 5.0,
+     "air_c": 5.4
     },
     {
      "t": "04:00",
-     "surface_c": 4.3,
+     "surface_c": 4.7,
      "air_c": 4.9
     },
     {
      "t": "05:00",
-     "surface_c": 4.6,
-     "air_c": 4.8
+     "surface_c": 3.0,
+     "air_c": 3.9
     },
     {
      "t": "06:00",
-     "surface_c": 4.3,
-     "air_c": 4.5
+     "surface_c": 3.8,
+     "air_c": 3.8
     },
     {
      "t": "07:00",
-     "surface_c": 5.9,
-     "air_c": 5.9
+     "surface_c": 4.4,
+     "air_c": 4.4
     },
     {
      "t": "08:00",
-     "surface_c": 6.2,
-     "air_c": 6.2
+     "surface_c": 5.0,
+     "air_c": 5.0
     }
    ]
   },
@@ -798,87 +587,87 @@
    "elev_mean_m": 69,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.96,
+   "model_prob": 0.9,
    "review": false,
-   "surface_min_c": -2.9,
-   "air_min_c": -1.6,
+   "surface_min_c": -2.1,
+   "air_min_c": -0.9,
    "precip_mm": 0.0,
    "ice_onset": "19:00",
-   "depart": "17:04",
+   "depart": "18:37",
    "depart_is_now": false,
-   "truck": 1,
-   "treat_end": "18:28",
-   "slack_min": 31,
+   "truck": 2,
+   "treat_end": "20:02",
+   "slack_min": -63,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 1.5,
-     "air_c": 2.1
+     "surface_c": 1.7,
+     "air_c": 2.7
     },
     {
      "t": "19:00",
-     "surface_c": -2.2,
-     "air_c": -0.9
+     "surface_c": -2.0,
+     "air_c": -0.7
     },
     {
      "t": "20:00",
-     "surface_c": -2.9,
-     "air_c": -1.6
+     "surface_c": -2.1,
+     "air_c": -0.9
     },
     {
      "t": "21:00",
-     "surface_c": -0.7,
-     "air_c": -0.0
+     "surface_c": 0.3,
+     "air_c": 1.5
     },
     {
      "t": "22:00",
-     "surface_c": -0.1,
-     "air_c": 0.7
+     "surface_c": 0.6,
+     "air_c": 1.1
     },
     {
      "t": "23:00",
-     "surface_c": 2.4,
+     "surface_c": 2.1,
      "air_c": 2.8
     },
     {
      "t": "00:00",
-     "surface_c": 2.5,
-     "air_c": 2.8
+     "surface_c": 1.8,
+     "air_c": 2.1
     },
     {
      "t": "01:00",
-     "surface_c": 3.5,
-     "air_c": 3.6
+     "surface_c": 3.1,
+     "air_c": 3.4
     },
     {
      "t": "02:00",
-     "surface_c": 4.3,
-     "air_c": 4.3
+     "surface_c": 4.1,
+     "air_c": 4.1
     },
     {
      "t": "03:00",
-     "surface_c": 4.3,
-     "air_c": 4.3
+     "surface_c": 4.8,
+     "air_c": 4.8
     },
     {
      "t": "04:00",
-     "surface_c": 4.6,
-     "air_c": 4.7
+     "surface_c": 4.1,
+     "air_c": 4.2
     },
     {
      "t": "05:00",
+     "surface_c": 5.1,
+     "air_c": 5.1
+    },
+    {
+     "t": "06:00",
      "surface_c": 5.2,
      "air_c": 5.2
     },
     {
-     "t": "06:00",
+     "t": "07:00",
      "surface_c": 5.4,
      "air_c": 5.4
-    },
-    {
-     "t": "07:00",
-     "surface_c": 5.5,
-     "air_c": 5.5
     },
     {
      "t": "08:00",
@@ -896,22 +685,22 @@
    "elev_mean_m": 90,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.65,
+   "model_prob": 0.72,
    "review": false,
-   "surface_min_c": -0.3,
-   "air_min_c": 0.7,
+   "surface_min_c": -0.7,
+   "air_min_c": 0.3,
    "precip_mm": 0.0,
-   "ice_onset": "19:00",
-   "depart": "17:58",
-   "depart_is_now": false,
+   "ice_onset": "18:00",
+   "depart": "17:46",
+   "depart_is_now": true,
    "truck": 4,
-   "treat_end": "19:13",
-   "slack_min": -14,
+   "treat_end": "19:02",
+   "slack_min": -63,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 2.2,
-     "air_c": 2.2
+     "surface_c": 0.9,
+     "air_c": 1.8
     },
     {
      "t": "19:00",
@@ -920,58 +709,58 @@
     },
     {
      "t": "20:00",
-     "surface_c": -0.3,
-     "air_c": 0.7
+     "surface_c": -0.7,
+     "air_c": 0.3
     },
     {
      "t": "21:00",
-     "surface_c": 1.5,
-     "air_c": 1.9
+     "surface_c": -0.4,
+     "air_c": 0.6
     },
     {
      "t": "22:00",
-     "surface_c": 1.0,
-     "air_c": 1.4
+     "surface_c": 0.3,
+     "air_c": 1.3
     },
     {
      "t": "23:00",
-     "surface_c": 3.0,
-     "air_c": 3.2
+     "surface_c": 3.5,
+     "air_c": 3.8
     },
     {
      "t": "00:00",
-     "surface_c": 4.1,
-     "air_c": 4.3
+     "surface_c": 4.9,
+     "air_c": 5.0
     },
     {
      "t": "01:00",
-     "surface_c": 4.9,
+     "surface_c": 4.8,
      "air_c": 4.9
     },
     {
      "t": "02:00",
-     "surface_c": 5.1,
-     "air_c": 5.2
+     "surface_c": 4.4,
+     "air_c": 4.5
     },
     {
      "t": "03:00",
-     "surface_c": 4.6,
-     "air_c": 4.7
+     "surface_c": 4.8,
+     "air_c": 5.0
     },
     {
      "t": "04:00",
-     "surface_c": 3.9,
-     "air_c": 4.1
+     "surface_c": 4.6,
+     "air_c": 4.9
     },
     {
      "t": "05:00",
-     "surface_c": 4.0,
-     "air_c": 4.3
+     "surface_c": 5.0,
+     "air_c": 5.0
     },
     {
      "t": "06:00",
-     "surface_c": 3.0,
-     "air_c": 3.3
+     "surface_c": 5.5,
+     "air_c": 5.5
     },
     {
      "t": "07:00",
@@ -994,120 +783,22 @@
    "elev_mean_m": 123,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.66,
+   "model_prob": 0.59,
    "review": false,
-   "surface_min_c": -0.2,
-   "air_min_c": 0.6,
+   "surface_min_c": -0.3,
+   "air_min_c": 0.7,
    "precip_mm": 0.0,
    "ice_onset": "18:00",
-   "depart": "16:42",
+   "depart": "18:12",
    "depart_is_now": true,
-   "truck": 3,
-   "treat_end": "17:36",
-   "slack_min": 23,
+   "truck": 5,
+   "treat_end": "19:06",
+   "slack_min": -67,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": -0.2,
-     "air_c": 0.6
-    },
-    {
-     "t": "19:00",
-     "surface_c": 1.7,
-     "air_c": 1.7
-    },
-    {
-     "t": "20:00",
-     "surface_c": 0.2,
-     "air_c": 0.9
-    },
-    {
-     "t": "21:00",
-     "surface_c": 1.6,
-     "air_c": 2.2
-    },
-    {
-     "t": "22:00",
-     "surface_c": 3.1,
-     "air_c": 3.3
-    },
-    {
-     "t": "23:00",
-     "surface_c": 4.5,
-     "air_c": 4.8
-    },
-    {
-     "t": "00:00",
-     "surface_c": 4.8,
-     "air_c": 5.1
-    },
-    {
-     "t": "01:00",
-     "surface_c": 5.0,
-     "air_c": 5.1
-    },
-    {
-     "t": "02:00",
-     "surface_c": 3.3,
-     "air_c": 3.7
-    },
-    {
-     "t": "03:00",
-     "surface_c": 4.0,
-     "air_c": 4.2
-    },
-    {
-     "t": "04:00",
-     "surface_c": 5.8,
-     "air_c": 5.8
-    },
-    {
-     "t": "05:00",
-     "surface_c": 5.4,
-     "air_c": 5.7
-    },
-    {
-     "t": "06:00",
-     "surface_c": 3.1,
-     "air_c": 4.0
-    },
-    {
-     "t": "07:00",
-     "surface_c": 3.8,
-     "air_c": 4.2
-    },
-    {
-     "t": "08:00",
-     "surface_c": 4.8,
-     "air_c": 4.8
-    }
-   ]
-  },
-  {
-   "ref": "R164",
-   "name": "Kells Road",
-   "priority": 2,
-   "designated": true,
-   "length_km": 3.2,
-   "elev_mean_m": 140,
-   "status": "GO",
-   "rules_status": "GO",
-   "model_prob": 0.24,
-   "review": true,
-   "surface_min_c": 0.9,
-   "air_min_c": 1.8,
-   "precip_mm": 0.0,
-   "ice_onset": "19:00",
-   "depart": "18:47",
-   "depart_is_now": false,
-   "truck": 6,
-   "treat_end": "18:56",
-   "slack_min": 3,
-   "hourly": [
-    {
-     "t": "18:00",
-     "surface_c": 2.0,
-     "air_c": 2.5
+     "surface_c": -0.3,
+     "air_c": 0.7
     },
     {
      "t": "19:00",
@@ -1116,166 +807,68 @@
     },
     {
      "t": "20:00",
-     "surface_c": 1.3,
-     "air_c": 1.9
-    },
-    {
-     "t": "21:00",
-     "surface_c": 2.3,
-     "air_c": 2.7
-    },
-    {
-     "t": "22:00",
-     "surface_c": 3.5,
-     "air_c": 3.6
-    },
-    {
-     "t": "23:00",
-     "surface_c": 4.7,
-     "air_c": 4.7
-    },
-    {
-     "t": "00:00",
-     "surface_c": 4.1,
-     "air_c": 4.1
-    },
-    {
-     "t": "01:00",
-     "surface_c": 4.7,
-     "air_c": 4.7
-    },
-    {
-     "t": "02:00",
-     "surface_c": 2.0,
+     "surface_c": 2.1,
      "air_c": 2.9
     },
     {
-     "t": "03:00",
-     "surface_c": 3.5,
-     "air_c": 3.6
+     "t": "21:00",
+     "surface_c": 1.6,
+     "air_c": 2.4
     },
     {
-     "t": "04:00",
-     "surface_c": 4.7,
-     "air_c": 4.7
-    },
-    {
-     "t": "05:00",
-     "surface_c": 3.8,
-     "air_c": 3.9
-    },
-    {
-     "t": "06:00",
-     "surface_c": 3.4,
+     "t": "22:00",
+     "surface_c": 3.1,
      "air_c": 3.5
     },
     {
-     "t": "07:00",
-     "surface_c": 2.4,
-     "air_c": 2.6
-    },
-    {
-     "t": "08:00",
-     "surface_c": 3.9,
-     "air_c": 3.9
-    }
-   ]
-  },
-  {
-   "ref": "R188",
-   "name": "Cootehill Road",
-   "priority": 2,
-   "designated": true,
-   "length_km": 23.4,
-   "elev_mean_m": 82,
-   "status": "GO",
-   "rules_status": "GO",
-   "model_prob": 0.29,
-   "review": true,
-   "surface_min_c": 0.8,
-   "air_min_c": 1.7,
-   "precip_mm": 0.0,
-   "ice_onset": "20:00",
-   "depart": "19:11",
-   "depart_is_now": false,
-   "truck": 9,
-   "treat_end": "20:21",
-   "slack_min": -22,
-   "hourly": [
-    {
-     "t": "18:00",
-     "surface_c": 2.0,
-     "air_c": 2.9
-    },
-    {
-     "t": "19:00",
-     "surface_c": 1.4,
-     "air_c": 2.3
-    },
-    {
-     "t": "20:00",
-     "surface_c": 0.8,
-     "air_c": 1.7
-    },
-    {
-     "t": "21:00",
-     "surface_c": 2.6,
-     "air_c": 3.3
-    },
-    {
-     "t": "22:00",
-     "surface_c": 3.7,
-     "air_c": 3.9
-    },
-    {
      "t": "23:00",
      "surface_c": 4.9,
-     "air_c": 5.3
+     "air_c": 5.0
     },
     {
      "t": "00:00",
-     "surface_c": 4.7,
-     "air_c": 4.9
+     "surface_c": 5.1,
+     "air_c": 5.2
     },
     {
      "t": "01:00",
-     "surface_c": 5.1,
-     "air_c": 5.5
+     "surface_c": 4.2,
+     "air_c": 4.3
     },
     {
      "t": "02:00",
-     "surface_c": 5.9,
-     "air_c": 6.1
+     "surface_c": 3.6,
+     "air_c": 4.3
     },
     {
      "t": "03:00",
-     "surface_c": 5.2,
-     "air_c": 5.9
+     "surface_c": 4.1,
+     "air_c": 4.3
     },
     {
      "t": "04:00",
-     "surface_c": 4.9,
-     "air_c": 5.6
+     "surface_c": 4.6,
+     "air_c": 5.0
     },
     {
      "t": "05:00",
-     "surface_c": 4.5,
-     "air_c": 5.3
+     "surface_c": 4.0,
+     "air_c": 4.8
     },
     {
      "t": "06:00",
-     "surface_c": 4.8,
-     "air_c": 5.5
+     "surface_c": 4.6,
+     "air_c": 4.9
     },
     {
      "t": "07:00",
-     "surface_c": 5.7,
-     "air_c": 6.0
+     "surface_c": 3.7,
+     "air_c": 4.0
     },
     {
      "t": "08:00",
-     "surface_c": 6.5,
-     "air_c": 6.5
+     "surface_c": 5.4,
+     "air_c": 5.5
     }
    ]
   },
@@ -1288,92 +881,92 @@
    "elev_mean_m": 104,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.99,
+   "model_prob": 0.98,
    "review": false,
-   "surface_min_c": -3.3,
-   "air_min_c": -2.2,
+   "surface_min_c": -2.8,
+   "air_min_c": -1.7,
    "precip_mm": 0.0,
    "ice_onset": "18:00",
-   "depart": "16:28",
+   "depart": "17:58",
    "depart_is_now": true,
-   "truck": 4,
-   "treat_end": "16:43",
-   "slack_min": 76,
+   "truck": 6,
+   "treat_end": "18:13",
+   "slack_min": -14,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": -1.6,
-     "air_c": -0.9
+     "surface_c": -2.2,
+     "air_c": -1.2
     },
     {
      "t": "19:00",
-     "surface_c": -2.0,
-     "air_c": -1.3
+     "surface_c": -2.8,
+     "air_c": -1.7
     },
     {
      "t": "20:00",
-     "surface_c": -3.3,
-     "air_c": -2.2
+     "surface_c": -2.2,
+     "air_c": -1.2
     },
     {
      "t": "21:00",
-     "surface_c": -1.5,
-     "air_c": -0.5
+     "surface_c": -1.0,
+     "air_c": -0.3
     },
     {
      "t": "22:00",
-     "surface_c": -0.1,
-     "air_c": 0.2
+     "surface_c": 0.7,
+     "air_c": 1.2
     },
     {
      "t": "23:00",
-     "surface_c": 3.6,
-     "air_c": 3.7
+     "surface_c": 1.5,
+     "air_c": 2.3
     },
     {
      "t": "00:00",
-     "surface_c": 2.4,
-     "air_c": 2.9
+     "surface_c": 1.5,
+     "air_c": 1.7
     },
     {
      "t": "01:00",
-     "surface_c": 3.8,
-     "air_c": 4.1
+     "surface_c": -1.3,
+     "air_c": -0.5
     },
     {
      "t": "02:00",
-     "surface_c": 2.1,
-     "air_c": 3.0
+     "surface_c": 0.3,
+     "air_c": 0.8
     },
     {
      "t": "03:00",
-     "surface_c": 4.6,
-     "air_c": 4.7
+     "surface_c": 2.2,
+     "air_c": 2.5
     },
     {
      "t": "04:00",
-     "surface_c": 4.4,
-     "air_c": 4.7
+     "surface_c": 4.3,
+     "air_c": 4.3
     },
     {
      "t": "05:00",
-     "surface_c": 2.6,
-     "air_c": 3.2
+     "surface_c": 3.5,
+     "air_c": 4.0
     },
     {
      "t": "06:00",
-     "surface_c": 2.0,
-     "air_c": 2.7
+     "surface_c": 2.9,
+     "air_c": 3.7
     },
     {
      "t": "07:00",
-     "surface_c": 1.6,
-     "air_c": 1.8
+     "surface_c": 1.9,
+     "air_c": 2.4
     },
     {
      "t": "08:00",
-     "surface_c": 3.9,
-     "air_c": 3.9
+     "surface_c": 4.2,
+     "air_c": 4.2
     }
    ]
   },
@@ -1386,92 +979,92 @@
    "elev_mean_m": 105,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.99,
+   "model_prob": 0.95,
    "review": false,
-   "surface_min_c": -3.5,
-   "air_min_c": -2.8,
+   "surface_min_c": -2.7,
+   "air_min_c": -1.7,
    "precip_mm": 0.0,
    "ice_onset": "18:00",
-   "depart": "16:49",
-   "depart_is_now": false,
-   "truck": 4,
-   "treat_end": "17:20",
-   "slack_min": 39,
+   "depart": "18:01",
+   "depart_is_now": true,
+   "truck": 7,
+   "treat_end": "18:32",
+   "slack_min": -33,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 0.3,
-     "air_c": 1.0
+     "surface_c": -0.2,
+     "air_c": 0.7
     },
     {
      "t": "19:00",
-     "surface_c": 1.2,
-     "air_c": 1.2
+     "surface_c": 0.7,
+     "air_c": 1.6
     },
     {
      "t": "20:00",
-     "surface_c": -1.3,
-     "air_c": -0.5
+     "surface_c": -0.4,
+     "air_c": 0.6
     },
     {
      "t": "21:00",
-     "surface_c": -3.5,
-     "air_c": -2.8
+     "surface_c": -2.7,
+     "air_c": -1.7
     },
     {
      "t": "22:00",
-     "surface_c": 0.3,
-     "air_c": 0.5
+     "surface_c": 0.4,
+     "air_c": 0.7
     },
     {
      "t": "23:00",
-     "surface_c": 2.3,
-     "air_c": 2.3
-    },
-    {
-     "t": "00:00",
-     "surface_c": 5.1,
-     "air_c": 5.2
-    },
-    {
-     "t": "01:00",
-     "surface_c": 1.4,
-     "air_c": 2.6
-    },
-    {
-     "t": "02:00",
-     "surface_c": 2.7,
-     "air_c": 3.1
-    },
-    {
-     "t": "03:00",
-     "surface_c": 1.1,
-     "air_c": 2.0
-    },
-    {
-     "t": "04:00",
-     "surface_c": 5.0,
-     "air_c": 5.0
-    },
-    {
-     "t": "05:00",
-     "surface_c": 3.8,
-     "air_c": 4.6
-    },
-    {
-     "t": "06:00",
-     "surface_c": 3.3,
+     "surface_c": 3.9,
      "air_c": 4.1
     },
     {
+     "t": "00:00",
+     "surface_c": 5.0,
+     "air_c": 5.1
+    },
+    {
+     "t": "01:00",
+     "surface_c": 2.2,
+     "air_c": 2.4
+    },
+    {
+     "t": "02:00",
+     "surface_c": -0.5,
+     "air_c": 0.5
+    },
+    {
+     "t": "03:00",
+     "surface_c": 3.1,
+     "air_c": 3.1
+    },
+    {
+     "t": "04:00",
+     "surface_c": 2.9,
+     "air_c": 3.3
+    },
+    {
+     "t": "05:00",
+     "surface_c": 2.7,
+     "air_c": 3.4
+    },
+    {
+     "t": "06:00",
+     "surface_c": 3.1,
+     "air_c": 3.8
+    },
+    {
      "t": "07:00",
-     "surface_c": 2.8,
-     "air_c": 3.2
+     "surface_c": 2.9,
+     "air_c": 3.7
     },
     {
      "t": "08:00",
-     "surface_c": 4.7,
-     "air_c": 4.7
+     "surface_c": 5.7,
+     "air_c": 5.7
     }
    ]
   },
@@ -1484,92 +1077,92 @@
    "elev_mean_m": 102,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.68,
-   "review": false,
-   "surface_min_c": -0.5,
-   "air_min_c": 0.5,
+   "model_prob": 0.47,
+   "review": true,
+   "surface_min_c": 0.3,
+   "air_min_c": 1.2,
    "precip_mm": 0.0,
    "ice_onset": "18:00",
-   "depart": "16:27",
+   "depart": "17:57",
    "depart_is_now": true,
-   "truck": 5,
-   "treat_end": "18:18",
-   "slack_min": -19,
+   "truck": 8,
+   "treat_end": "19:48",
+   "slack_min": -109,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 0.5,
-     "air_c": 1.4
+     "surface_c": 0.9,
+     "air_c": 1.8
     },
     {
      "t": "19:00",
-     "surface_c": -0.1,
-     "air_c": 0.9
-    },
-    {
-     "t": "20:00",
-     "surface_c": 0.4,
+     "surface_c": 0.3,
      "air_c": 1.2
     },
     {
+     "t": "20:00",
+     "surface_c": 1.6,
+     "air_c": 2.2
+    },
+    {
      "t": "21:00",
-     "surface_c": -0.5,
-     "air_c": 0.5
+     "surface_c": 1.3,
+     "air_c": 2.2
     },
     {
      "t": "22:00",
-     "surface_c": 0.9,
-     "air_c": 1.6
+     "surface_c": 4.3,
+     "air_c": 4.6
     },
     {
      "t": "23:00",
-     "surface_c": 4.3,
-     "air_c": 4.4
-    },
-    {
-     "t": "00:00",
-     "surface_c": 3.3,
-     "air_c": 4.0
-    },
-    {
-     "t": "01:00",
-     "surface_c": 4.7,
-     "air_c": 4.8
-    },
-    {
-     "t": "02:00",
-     "surface_c": 5.4,
-     "air_c": 5.4
-    },
-    {
-     "t": "03:00",
-     "surface_c": 4.7,
-     "air_c": 4.8
-    },
-    {
-     "t": "04:00",
-     "surface_c": 3.3,
-     "air_c": 4.2
-    },
-    {
-     "t": "05:00",
-     "surface_c": 3.4,
+     "surface_c": 4.2,
      "air_c": 4.3
     },
     {
-     "t": "06:00",
+     "t": "00:00",
      "surface_c": 5.1,
-     "air_c": 5.2
+     "air_c": 5.3
     },
     {
-     "t": "07:00",
-     "surface_c": 4.6,
+     "t": "01:00",
+     "surface_c": 2.9,
+     "air_c": 3.7
+    },
+    {
+     "t": "02:00",
+     "surface_c": 4.9,
+     "air_c": 5.0
+    },
+    {
+     "t": "03:00",
+     "surface_c": 5.4,
+     "air_c": 5.6
+    },
+    {
+     "t": "04:00",
+     "surface_c": 4.2,
+     "air_c": 4.7
+    },
+    {
+     "t": "05:00",
+     "surface_c": 4.5,
      "air_c": 4.8
     },
     {
+     "t": "06:00",
+     "surface_c": 3.8,
+     "air_c": 4.4
+    },
+    {
+     "t": "07:00",
+     "surface_c": 5.3,
+     "air_c": 5.4
+    },
+    {
      "t": "08:00",
-     "surface_c": 6.2,
-     "air_c": 6.3
+     "surface_c": 6.1,
+     "air_c": 6.1
     }
    ]
   },
@@ -1582,92 +1175,92 @@
    "elev_mean_m": 54,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 1.0,
+   "model_prob": 0.99,
    "review": false,
-   "surface_min_c": -4.5,
-   "air_min_c": -3.3,
+   "surface_min_c": -3.7,
+   "air_min_c": -2.5,
    "precip_mm": 0.0,
    "ice_onset": "18:00",
-   "depart": "16:16",
+   "depart": "17:46",
    "depart_is_now": true,
-   "truck": 6,
-   "treat_end": "16:37",
-   "slack_min": 82,
+   "truck": 9,
+   "treat_end": "18:07",
+   "slack_min": -8,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": -3.6,
-     "air_c": -2.5
+     "surface_c": -2.5,
+     "air_c": -1.4
     },
     {
      "t": "19:00",
-     "surface_c": -4.5,
-     "air_c": -3.3
+     "surface_c": -3.7,
+     "air_c": -2.5
     },
     {
      "t": "20:00",
-     "surface_c": -3.0,
-     "air_c": -3.0
+     "surface_c": -3.4,
+     "air_c": -2.2
     },
     {
      "t": "21:00",
-     "surface_c": -1.4,
-     "air_c": -0.5
+     "surface_c": -0.4,
+     "air_c": 0.2
     },
     {
      "t": "22:00",
-     "surface_c": -2.8,
-     "air_c": -1.7
+     "surface_c": -1.0,
+     "air_c": -0.6
     },
     {
      "t": "23:00",
-     "surface_c": 1.6,
-     "air_c": 1.9
+     "surface_c": 0.9,
+     "air_c": 1.3
     },
     {
      "t": "00:00",
-     "surface_c": -3.0,
-     "air_c": -2.0
+     "surface_c": 2.6,
+     "air_c": 2.8
     },
     {
      "t": "01:00",
-     "surface_c": -0.4,
-     "air_c": -0.2
+     "surface_c": 4.7,
+     "air_c": 5.0
     },
     {
      "t": "02:00",
-     "surface_c": 4.4,
-     "air_c": 4.5
+     "surface_c": 5.8,
+     "air_c": 5.9
     },
     {
      "t": "03:00",
-     "surface_c": 5.5,
-     "air_c": 5.6
+     "surface_c": 5.0,
+     "air_c": 5.5
     },
     {
      "t": "04:00",
+     "surface_c": 4.7,
+     "air_c": 5.0
+    },
+    {
+     "t": "05:00",
      "surface_c": 3.1,
      "air_c": 4.0
     },
     {
-     "t": "05:00",
-     "surface_c": 2.7,
-     "air_c": 3.6
-    },
-    {
      "t": "06:00",
-     "surface_c": 4.6,
-     "air_c": 4.7
+     "surface_c": 3.8,
+     "air_c": 3.9
     },
     {
      "t": "07:00",
-     "surface_c": 4.3,
-     "air_c": 4.3
+     "surface_c": 4.5,
+     "air_c": 4.5
     },
     {
      "t": "08:00",
-     "surface_c": 5.3,
-     "air_c": 5.3
+     "surface_c": 5.1,
+     "air_c": 5.1
     }
    ]
   },
@@ -1680,92 +1273,92 @@
    "elev_mean_m": 71,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.95,
+   "model_prob": 0.93,
    "review": false,
-   "surface_min_c": -2.5,
-   "air_min_c": -1.2,
+   "surface_min_c": -2.4,
+   "air_min_c": -1.0,
    "precip_mm": 0.0,
    "ice_onset": "18:00",
-   "depart": "16:10",
-   "depart_is_now": true,
-   "truck": 7,
-   "treat_end": "17:18",
-   "slack_min": 41,
+   "depart": "18:28",
+   "depart_is_now": false,
+   "truck": 9,
+   "treat_end": "19:36",
+   "slack_min": -97,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": -1.1,
-     "air_c": -0.0
-    },
-    {
-     "t": "19:00",
-     "surface_c": -1.5,
-     "air_c": -0.4
-    },
-    {
-     "t": "20:00",
-     "surface_c": -2.5,
-     "air_c": -1.2
-    },
-    {
-     "t": "21:00",
-     "surface_c": -1.5,
-     "air_c": -0.4
-    },
-    {
-     "t": "22:00",
-     "surface_c": 0.4,
+     "surface_c": -0.2,
      "air_c": 0.8
     },
     {
+     "t": "19:00",
+     "surface_c": -0.9,
+     "air_c": 0.2
+    },
+    {
+     "t": "20:00",
+     "surface_c": -2.4,
+     "air_c": -1.0
+    },
+    {
+     "t": "21:00",
+     "surface_c": -0.8,
+     "air_c": 0.2
+    },
+    {
+     "t": "22:00",
+     "surface_c": 3.2,
+     "air_c": 3.4
+    },
+    {
      "t": "23:00",
-     "surface_c": 3.5,
-     "air_c": 3.8
+     "surface_c": 3.7,
+     "air_c": 3.9
     },
     {
      "t": "00:00",
-     "surface_c": 2.7,
-     "air_c": 3.5
+     "surface_c": 3.4,
+     "air_c": 3.8
     },
     {
      "t": "01:00",
-     "surface_c": 3.2,
-     "air_c": 3.7
+     "surface_c": 3.8,
+     "air_c": 4.4
     },
     {
      "t": "02:00",
-     "surface_c": 5.1,
-     "air_c": 5.1
+     "surface_c": 5.0,
+     "air_c": 5.0
     },
     {
      "t": "03:00",
-     "surface_c": 5.1,
-     "air_c": 5.4
+     "surface_c": 4.4,
+     "air_c": 4.7
     },
     {
      "t": "04:00",
-     "surface_c": 4.5,
-     "air_c": 4.8
+     "surface_c": 3.3,
+     "air_c": 4.2
     },
     {
      "t": "05:00",
-     "surface_c": 3.6,
-     "air_c": 4.3
+     "surface_c": 4.1,
+     "air_c": 4.4
     },
     {
      "t": "06:00",
-     "surface_c": 4.4,
-     "air_c": 4.6
+     "surface_c": 5.0,
+     "air_c": 5.0
     },
     {
      "t": "07:00",
-     "surface_c": 5.3,
-     "air_c": 5.3
+     "surface_c": 5.5,
+     "air_c": 5.5
     },
     {
      "t": "08:00",
-     "surface_c": 6.0,
-     "air_c": 6.0
+     "surface_c": 5.9,
+     "air_c": 5.9
     }
    ]
   },
@@ -1778,92 +1371,92 @@
    "elev_mean_m": 62,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.95,
+   "model_prob": 0.93,
    "review": false,
-   "surface_min_c": -2.5,
-   "air_min_c": -1.1,
+   "surface_min_c": -2.3,
+   "air_min_c": -0.9,
    "precip_mm": 0.0,
    "ice_onset": "18:00",
-   "depart": "16:54",
+   "depart": "18:28",
    "depart_is_now": false,
-   "truck": 6,
-   "treat_end": "17:43",
-   "slack_min": 16,
+   "truck": 1,
+   "treat_end": "19:17",
+   "slack_min": -78,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": -1.1,
-     "air_c": 0.1
-    },
-    {
-     "t": "19:00",
-     "surface_c": -1.5,
-     "air_c": -0.3
-    },
-    {
-     "t": "20:00",
-     "surface_c": -2.5,
-     "air_c": -1.1
-    },
-    {
-     "t": "21:00",
-     "surface_c": -1.4,
-     "air_c": -0.3
-    },
-    {
-     "t": "22:00",
-     "surface_c": 0.4,
+     "surface_c": -0.2,
      "air_c": 0.9
     },
     {
+     "t": "19:00",
+     "surface_c": -0.8,
+     "air_c": 0.3
+    },
+    {
+     "t": "20:00",
+     "surface_c": -2.3,
+     "air_c": -0.9
+    },
+    {
+     "t": "21:00",
+     "surface_c": -0.8,
+     "air_c": 0.3
+    },
+    {
+     "t": "22:00",
+     "surface_c": 3.2,
+     "air_c": 3.5
+    },
+    {
      "t": "23:00",
-     "surface_c": 3.6,
-     "air_c": 3.9
+     "surface_c": 3.7,
+     "air_c": 4.0
     },
     {
      "t": "00:00",
-     "surface_c": 2.8,
-     "air_c": 3.6
+     "surface_c": 3.5,
+     "air_c": 3.9
     },
     {
      "t": "01:00",
-     "surface_c": 3.2,
-     "air_c": 3.8
+     "surface_c": 3.9,
+     "air_c": 4.5
     },
     {
      "t": "02:00",
-     "surface_c": 5.2,
-     "air_c": 5.2
+     "surface_c": 5.0,
+     "air_c": 5.1
     },
     {
      "t": "03:00",
-     "surface_c": 5.2,
-     "air_c": 5.5
+     "surface_c": 4.5,
+     "air_c": 4.8
     },
     {
      "t": "04:00",
-     "surface_c": 4.6,
-     "air_c": 4.9
+     "surface_c": 3.4,
+     "air_c": 4.3
     },
     {
      "t": "05:00",
-     "surface_c": 3.6,
-     "air_c": 4.4
+     "surface_c": 4.1,
+     "air_c": 4.5
     },
     {
      "t": "06:00",
-     "surface_c": 4.4,
-     "air_c": 4.7
+     "surface_c": 5.0,
+     "air_c": 5.1
     },
     {
      "t": "07:00",
-     "surface_c": 5.4,
-     "air_c": 5.4
+     "surface_c": 5.5,
+     "air_c": 5.6
     },
     {
      "t": "08:00",
-     "surface_c": 6.1,
-     "air_c": 6.1
+     "surface_c": 6.0,
+     "air_c": 6.0
     }
    ]
   },
@@ -1876,71 +1469,71 @@
    "elev_mean_m": 163,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.97,
+   "model_prob": 0.86,
    "review": false,
-   "surface_min_c": -2.7,
-   "air_min_c": -1.5,
+   "surface_min_c": -1.3,
+   "air_min_c": -0.2,
    "precip_mm": 0.0,
    "ice_onset": "18:00",
-   "depart": "16:51",
-   "depart_is_now": true,
-   "truck": 8,
-   "treat_end": "18:05",
-   "slack_min": -6,
+   "depart": "19:23",
+   "depart_is_now": false,
+   "truck": 6,
+   "treat_end": "20:38",
+   "slack_min": -159,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": -0.3,
-     "air_c": 0.9
+     "surface_c": -0.9,
+     "air_c": 0.3
     },
     {
      "t": "19:00",
-     "surface_c": -2.7,
-     "air_c": -1.5
+     "surface_c": -1.3,
+     "air_c": -0.2
     },
     {
      "t": "20:00",
-     "surface_c": 1.0,
-     "air_c": 1.8
+     "surface_c": 0.9,
+     "air_c": 1.5
     },
     {
      "t": "21:00",
      "surface_c": 2.5,
-     "air_c": 3.0
-    },
-    {
-     "t": "22:00",
-     "surface_c": 2.3,
-     "air_c": 3.0
-    },
-    {
-     "t": "23:00",
-     "surface_c": 2.7,
      "air_c": 3.2
     },
     {
+     "t": "22:00",
+     "surface_c": 2.4,
+     "air_c": 3.1
+    },
+    {
+     "t": "23:00",
+     "surface_c": 2.8,
+     "air_c": 3.4
+    },
+    {
      "t": "00:00",
-     "surface_c": 3.0,
-     "air_c": 3.6
+     "surface_c": 3.6,
+     "air_c": 3.9
     },
     {
      "t": "01:00",
-     "surface_c": 3.7,
-     "air_c": 4.0
+     "surface_c": 4.8,
+     "air_c": 4.9
     },
     {
      "t": "02:00",
-     "surface_c": 4.4,
-     "air_c": 4.7
+     "surface_c": 5.1,
+     "air_c": 5.1
     },
     {
      "t": "03:00",
-     "surface_c": 4.9,
-     "air_c": 5.0
+     "surface_c": 5.3,
+     "air_c": 5.3
     },
     {
      "t": "04:00",
-     "surface_c": 5.3,
+     "surface_c": 5.2,
      "air_c": 5.3
     },
     {
@@ -1950,18 +1543,18 @@
     },
     {
      "t": "06:00",
-     "surface_c": 5.5,
-     "air_c": 5.5
+     "surface_c": 5.6,
+     "air_c": 5.6
     },
     {
      "t": "07:00",
-     "surface_c": 5.5,
-     "air_c": 5.5
+     "surface_c": 5.9,
+     "air_c": 5.9
     },
     {
      "t": "08:00",
-     "surface_c": 5.8,
-     "air_c": 5.8
+     "surface_c": 5.7,
+     "air_c": 5.7
     }
    ]
   },
@@ -1974,92 +1567,92 @@
    "elev_mean_m": 56,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.94,
+   "model_prob": 0.92,
    "review": false,
-   "surface_min_c": -2.4,
-   "air_min_c": -1.1,
+   "surface_min_c": -2.3,
+   "air_min_c": -0.9,
    "precip_mm": 0.0,
    "ice_onset": "18:00",
-   "depart": "16:14",
+   "depart": "17:44",
    "depart_is_now": true,
-   "truck": 9,
-   "treat_end": "17:08",
-   "slack_min": 51,
+   "truck": 3,
+   "treat_end": "18:38",
+   "slack_min": -39,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": -1.0,
-     "air_c": 0.1
-    },
-    {
-     "t": "19:00",
-     "surface_c": -1.4,
-     "air_c": -0.3
-    },
-    {
-     "t": "20:00",
-     "surface_c": -2.4,
-     "air_c": -1.1
-    },
-    {
-     "t": "21:00",
-     "surface_c": -1.4,
-     "air_c": -0.3
-    },
-    {
-     "t": "22:00",
-     "surface_c": 0.5,
+     "surface_c": -0.1,
      "air_c": 0.9
     },
     {
+     "t": "19:00",
+     "surface_c": -0.8,
+     "air_c": 0.3
+    },
+    {
+     "t": "20:00",
+     "surface_c": -2.3,
+     "air_c": -0.9
+    },
+    {
+     "t": "21:00",
+     "surface_c": -0.7,
+     "air_c": 0.3
+    },
+    {
+     "t": "22:00",
+     "surface_c": 3.2,
+     "air_c": 3.5
+    },
+    {
      "t": "23:00",
-     "surface_c": 3.6,
-     "air_c": 3.9
+     "surface_c": 3.8,
+     "air_c": 4.0
     },
     {
      "t": "00:00",
-     "surface_c": 2.8,
-     "air_c": 3.6
+     "surface_c": 3.5,
+     "air_c": 3.9
     },
     {
      "t": "01:00",
-     "surface_c": 3.3,
-     "air_c": 3.8
+     "surface_c": 3.9,
+     "air_c": 4.5
     },
     {
      "t": "02:00",
-     "surface_c": 5.2,
-     "air_c": 5.2
+     "surface_c": 5.0,
+     "air_c": 5.1
     },
     {
      "t": "03:00",
-     "surface_c": 5.2,
-     "air_c": 5.5
+     "surface_c": 4.5,
+     "air_c": 4.8
     },
     {
      "t": "04:00",
-     "surface_c": 4.6,
-     "air_c": 4.9
+     "surface_c": 3.4,
+     "air_c": 4.3
     },
     {
      "t": "05:00",
-     "surface_c": 3.7,
-     "air_c": 4.4
+     "surface_c": 4.2,
+     "air_c": 4.5
     },
     {
      "t": "06:00",
-     "surface_c": 4.5,
-     "air_c": 4.7
+     "surface_c": 5.1,
+     "air_c": 5.1
     },
     {
      "t": "07:00",
-     "surface_c": 5.4,
-     "air_c": 5.4
+     "surface_c": 5.6,
+     "air_c": 5.6
     },
     {
      "t": "08:00",
-     "surface_c": 6.1,
-     "air_c": 6.1
+     "surface_c": 6.0,
+     "air_c": 6.0
     }
    ]
   },
@@ -2072,77 +1665,77 @@
    "elev_mean_m": 85,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.99,
+   "model_prob": 0.98,
    "review": false,
-   "surface_min_c": -3.8,
-   "air_min_c": -2.7,
+   "surface_min_c": -3.6,
+   "air_min_c": -2.4,
    "precip_mm": 0.0,
    "ice_onset": "18:00",
-   "depart": "17:32",
-   "depart_is_now": false,
-   "truck": 9,
-   "treat_end": "17:52",
-   "slack_min": 7,
+   "depart": "18:07",
+   "depart_is_now": true,
+   "truck": 2,
+   "treat_end": "18:28",
+   "slack_min": -29,
    "hourly": [
     {
      "t": "18:00",
+     "surface_c": -0.2,
+     "air_c": 0.8
+    },
+    {
+     "t": "19:00",
+     "surface_c": -2.9,
+     "air_c": -1.9
+    },
+    {
+     "t": "20:00",
+     "surface_c": -3.6,
+     "air_c": -2.4
+    },
+    {
+     "t": "21:00",
      "surface_c": -0.4,
      "air_c": 0.6
     },
     {
-     "t": "19:00",
-     "surface_c": -3.5,
-     "air_c": -2.3
-    },
-    {
-     "t": "20:00",
-     "surface_c": -3.8,
-     "air_c": -2.7
-    },
-    {
-     "t": "21:00",
-     "surface_c": -0.1,
-     "air_c": 0.3
-    },
-    {
      "t": "22:00",
-     "surface_c": -2.7,
-     "air_c": -1.8
-    },
-    {
-     "t": "23:00",
-     "surface_c": -2.4,
+     "surface_c": -2.2,
      "air_c": -1.3
     },
     {
+     "t": "23:00",
+     "surface_c": -1.5,
+     "air_c": -0.2
+    },
+    {
      "t": "00:00",
-     "surface_c": 1.0,
-     "air_c": 1.2
+     "surface_c": 0.6,
+     "air_c": 0.9
     },
     {
      "t": "01:00",
-     "surface_c": 2.6,
-     "air_c": 2.6
+     "surface_c": 2.7,
+     "air_c": 2.7
     },
     {
      "t": "02:00",
-     "surface_c": 3.5,
-     "air_c": 3.5
-    },
-    {
-     "t": "03:00",
-     "surface_c": 3.8,
-     "air_c": 3.8
-    },
-    {
-     "t": "04:00",
      "surface_c": 3.6,
      "air_c": 3.6
     },
     {
-     "t": "05:00",
+     "t": "03:00",
      "surface_c": 4.1,
      "air_c": 4.1
+    },
+    {
+     "t": "04:00",
+     "surface_c": 3.2,
+     "air_c": 3.2
+    },
+    {
+     "t": "05:00",
+     "surface_c": 4.3,
+     "air_c": 4.3
     },
     {
      "t": "06:00",
@@ -2151,13 +1744,13 @@
     },
     {
      "t": "07:00",
-     "surface_c": 5.2,
-     "air_c": 5.2
+     "surface_c": 5.0,
+     "air_c": 5.0
     },
     {
      "t": "08:00",
-     "surface_c": 5.3,
-     "air_c": 5.3
+     "surface_c": 5.2,
+     "air_c": 5.2
     }
    ]
   },
@@ -2170,17 +1763,17 @@
    "elev_mean_m": 73,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.32,
+   "model_prob": 0.4,
    "review": true,
-   "surface_min_c": 1.0,
-   "air_min_c": 1.8,
+   "surface_min_c": 0.9,
+   "air_min_c": 1.6,
    "precip_mm": 0.0,
-   "ice_onset": "19:00",
-   "depart": "18:22",
+   "ice_onset": "20:00",
+   "depart": "20:33",
    "depart_is_now": false,
-   "truck": 9,
-   "treat_end": "18:36",
-   "slack_min": 23,
+   "truck": 3,
+   "treat_end": "20:46",
+   "slack_min": -47,
    "hourly": [
     {
      "t": "18:00",
@@ -2189,73 +1782,73 @@
     },
     {
      "t": "19:00",
-     "surface_c": 1.0,
-     "air_c": 1.9
-    },
-    {
-     "t": "20:00",
-     "surface_c": 1.1,
+     "surface_c": 1.3,
      "air_c": 2.0
     },
     {
+     "t": "20:00",
+     "surface_c": 0.9,
+     "air_c": 1.6
+    },
+    {
      "t": "21:00",
-     "surface_c": 1.3,
-     "air_c": 1.8
+     "surface_c": 1.4,
+     "air_c": 2.1
     },
     {
      "t": "22:00",
-     "surface_c": 1.8,
-     "air_c": 2.3
-    },
-    {
-     "t": "23:00",
-     "surface_c": 2.8,
+     "surface_c": 3.0,
      "air_c": 3.2
     },
     {
+     "t": "23:00",
+     "surface_c": 3.4,
+     "air_c": 3.7
+    },
+    {
      "t": "00:00",
-     "surface_c": 2.4,
-     "air_c": 3.3
+     "surface_c": 3.8,
+     "air_c": 4.0
     },
     {
      "t": "01:00",
-     "surface_c": 4.1,
-     "air_c": 4.2
+     "surface_c": 3.9,
+     "air_c": 4.1
     },
     {
      "t": "02:00",
-     "surface_c": 4.8,
-     "air_c": 4.8
+     "surface_c": 4.3,
+     "air_c": 4.4
     },
     {
      "t": "03:00",
-     "surface_c": 5.2,
-     "air_c": 5.3
+     "surface_c": 4.8,
+     "air_c": 4.9
     },
     {
      "t": "04:00",
-     "surface_c": 5.4,
-     "air_c": 5.4
+     "surface_c": 4.9,
+     "air_c": 4.9
     },
     {
      "t": "05:00",
+     "surface_c": 5.1,
+     "air_c": 5.1
+    },
+    {
+     "t": "06:00",
      "surface_c": 5.3,
      "air_c": 5.3
     },
     {
-     "t": "06:00",
-     "surface_c": 5.5,
-     "air_c": 5.5
-    },
-    {
      "t": "07:00",
-     "surface_c": 5.7,
-     "air_c": 5.7
+     "surface_c": 5.6,
+     "air_c": 5.6
     },
     {
      "t": "08:00",
-     "surface_c": 6.3,
-     "air_c": 6.3
+     "surface_c": 6.2,
+     "air_c": 6.2
     }
    ]
   },
@@ -2268,87 +1861,87 @@
    "elev_mean_m": 63,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.96,
+   "model_prob": 0.89,
    "review": false,
-   "surface_min_c": -2.8,
-   "air_min_c": -1.6,
+   "surface_min_c": -2.0,
+   "air_min_c": -0.9,
    "precip_mm": 0.0,
    "ice_onset": "19:00",
-   "depart": "18:34",
+   "depart": "20:07",
    "depart_is_now": false,
-   "truck": 1,
-   "treat_end": "19:13",
-   "slack_min": -14,
+   "truck": 2,
+   "treat_end": "20:47",
+   "slack_min": -108,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 1.5,
-     "air_c": 2.1
+     "surface_c": 1.7,
+     "air_c": 2.7
     },
     {
      "t": "19:00",
-     "surface_c": -2.1,
-     "air_c": -0.9
+     "surface_c": -1.9,
+     "air_c": -0.7
     },
     {
      "t": "20:00",
-     "surface_c": -2.8,
-     "air_c": -1.6
+     "surface_c": -2.0,
+     "air_c": -0.9
     },
     {
      "t": "21:00",
-     "surface_c": -0.6,
-     "air_c": 0.0
+     "surface_c": 0.4,
+     "air_c": 1.5
     },
     {
      "t": "22:00",
-     "surface_c": -0.0,
-     "air_c": 0.7
+     "surface_c": 0.7,
+     "air_c": 1.1
     },
     {
      "t": "23:00",
-     "surface_c": 2.5,
+     "surface_c": 2.1,
      "air_c": 2.8
     },
     {
      "t": "00:00",
-     "surface_c": 2.5,
-     "air_c": 2.8
+     "surface_c": 1.8,
+     "air_c": 2.1
     },
     {
      "t": "01:00",
-     "surface_c": 3.6,
-     "air_c": 3.6
+     "surface_c": 3.1,
+     "air_c": 3.4
     },
     {
      "t": "02:00",
-     "surface_c": 4.3,
-     "air_c": 4.3
+     "surface_c": 4.1,
+     "air_c": 4.1
     },
     {
      "t": "03:00",
-     "surface_c": 4.3,
-     "air_c": 4.3
+     "surface_c": 4.8,
+     "air_c": 4.8
     },
     {
      "t": "04:00",
-     "surface_c": 4.7,
-     "air_c": 4.7
+     "surface_c": 4.1,
+     "air_c": 4.2
     },
     {
      "t": "05:00",
+     "surface_c": 5.1,
+     "air_c": 5.1
+    },
+    {
+     "t": "06:00",
      "surface_c": 5.2,
      "air_c": 5.2
     },
     {
-     "t": "06:00",
+     "t": "07:00",
      "surface_c": 5.4,
      "air_c": 5.4
-    },
-    {
-     "t": "07:00",
-     "surface_c": 5.5,
-     "air_c": 5.5
     },
     {
      "t": "08:00",
@@ -2366,67 +1959,67 @@
    "elev_mean_m": 108,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.95,
+   "model_prob": 0.78,
    "review": false,
-   "surface_min_c": -2.3,
-   "air_min_c": -1.1,
+   "surface_min_c": -0.9,
+   "air_min_c": 0.2,
    "precip_mm": 0.0,
    "ice_onset": "18:00",
-   "depart": "18:13",
+   "depart": "19:55",
    "depart_is_now": false,
    "truck": 7,
-   "treat_end": "19:00",
-   "slack_min": -61,
+   "treat_end": "20:42",
+   "slack_min": -163,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 0.0,
-     "air_c": 1.3
+     "surface_c": -0.6,
+     "air_c": 0.7
     },
     {
      "t": "19:00",
-     "surface_c": -2.3,
-     "air_c": -1.1
+     "surface_c": -0.9,
+     "air_c": 0.2
     },
     {
      "t": "20:00",
      "surface_c": 1.3,
-     "air_c": 2.2
+     "air_c": 1.9
     },
     {
      "t": "21:00",
-     "surface_c": 2.9,
-     "air_c": 3.4
-    },
-    {
-     "t": "22:00",
-     "surface_c": 2.7,
-     "air_c": 3.4
-    },
-    {
-     "t": "23:00",
-     "surface_c": 3.1,
+     "surface_c": 2.8,
      "air_c": 3.6
     },
     {
+     "t": "22:00",
+     "surface_c": 2.8,
+     "air_c": 3.5
+    },
+    {
+     "t": "23:00",
+     "surface_c": 3.2,
+     "air_c": 3.8
+    },
+    {
      "t": "00:00",
-     "surface_c": 3.4,
-     "air_c": 4.0
+     "surface_c": 4.0,
+     "air_c": 4.3
     },
     {
      "t": "01:00",
-     "surface_c": 4.0,
-     "air_c": 4.4
+     "surface_c": 5.1,
+     "air_c": 5.3
     },
     {
      "t": "02:00",
-     "surface_c": 4.7,
-     "air_c": 5.1
+     "surface_c": 5.4,
+     "air_c": 5.5
     },
     {
      "t": "03:00",
-     "surface_c": 5.2,
-     "air_c": 5.4
+     "surface_c": 5.7,
+     "air_c": 5.7
     },
     {
      "t": "04:00",
@@ -2435,23 +2028,23 @@
     },
     {
      "t": "05:00",
-     "surface_c": 5.8,
+     "surface_c": 5.7,
      "air_c": 5.8
     },
     {
      "t": "06:00",
-     "surface_c": 5.9,
-     "air_c": 5.9
+     "surface_c": 6.0,
+     "air_c": 6.0
     },
     {
      "t": "07:00",
-     "surface_c": 5.9,
-     "air_c": 5.9
+     "surface_c": 6.3,
+     "air_c": 6.3
     },
     {
      "t": "08:00",
-     "surface_c": 6.2,
-     "air_c": 6.2
+     "surface_c": 6.1,
+     "air_c": 6.1
     }
    ]
   },
@@ -2464,92 +2057,92 @@
    "elev_mean_m": 80,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.76,
-   "review": false,
-   "surface_min_c": -1.5,
-   "air_min_c": -0.3,
+   "model_prob": 0.47,
+   "review": true,
+   "surface_min_c": -0.6,
+   "air_min_c": 0.6,
    "precip_mm": 0.0,
    "ice_onset": "21:00",
-   "depart": "18:17",
+   "depart": "20:50",
    "depart_is_now": false,
-   "truck": 8,
-   "treat_end": "18:56",
-   "slack_min": 123,
+   "truck": 6,
+   "treat_end": "21:28",
+   "slack_min": -29,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 3.6,
-     "air_c": 4.2
+     "surface_c": 2.5,
+     "air_c": 3.4
     },
     {
      "t": "19:00",
-     "surface_c": 1.4,
-     "air_c": 2.3
+     "surface_c": 1.7,
+     "air_c": 2.4
     },
     {
      "t": "20:00",
-     "surface_c": -1.5,
-     "air_c": -0.3
+     "surface_c": -0.6,
+     "air_c": 0.6
     },
     {
      "t": "21:00",
-     "surface_c": -1.0,
-     "air_c": 0.1
+     "surface_c": -0.6,
+     "air_c": 0.6
     },
     {
      "t": "22:00",
-     "surface_c": 0.8,
-     "air_c": 1.7
+     "surface_c": 3.1,
+     "air_c": 3.3
     },
     {
      "t": "23:00",
-     "surface_c": 2.7,
-     "air_c": 2.8
+     "surface_c": 3.8,
+     "air_c": 3.8
     },
     {
      "t": "00:00",
-     "surface_c": 3.0,
-     "air_c": 3.2
+     "surface_c": 4.1,
+     "air_c": 4.2
     },
     {
      "t": "01:00",
-     "surface_c": 3.9,
-     "air_c": 3.9
-    },
-    {
-     "t": "02:00",
-     "surface_c": 4.6,
-     "air_c": 4.6
-    },
-    {
-     "t": "03:00",
      "surface_c": 4.3,
      "air_c": 4.3
     },
     {
-     "t": "04:00",
-     "surface_c": 4.6,
-     "air_c": 4.6
-    },
-    {
-     "t": "05:00",
-     "surface_c": 4.6,
-     "air_c": 4.6
-    },
-    {
-     "t": "06:00",
-     "surface_c": 4.7,
-     "air_c": 4.7
-    },
-    {
-     "t": "07:00",
+     "t": "02:00",
      "surface_c": 4.8,
      "air_c": 4.8
     },
     {
+     "t": "03:00",
+     "surface_c": 5.0,
+     "air_c": 5.0
+    },
+    {
+     "t": "04:00",
+     "surface_c": 4.2,
+     "air_c": 4.2
+    },
+    {
+     "t": "05:00",
+     "surface_c": 4.5,
+     "air_c": 4.5
+    },
+    {
+     "t": "06:00",
+     "surface_c": 5.1,
+     "air_c": 5.1
+    },
+    {
+     "t": "07:00",
+     "surface_c": 5.1,
+     "air_c": 5.1
+    },
+    {
      "t": "08:00",
-     "surface_c": 5.3,
-     "air_c": 5.3
+     "surface_c": 5.4,
+     "air_c": 5.4
     }
    ]
   },
@@ -2562,92 +2155,92 @@
    "elev_mean_m": 94,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.43,
+   "model_prob": 0.31,
    "review": true,
-   "surface_min_c": 0.6,
-   "air_min_c": 1.5,
+   "surface_min_c": 1.0,
+   "air_min_c": 1.9,
    "precip_mm": 0.0,
-   "ice_onset": "19:00",
-   "depart": "16:17",
+   "ice_onset": "18:00",
+   "depart": "19:24",
    "depart_is_now": false,
-   "truck": 2,
-   "treat_end": "17:09",
-   "slack_min": 110,
+   "truck": 4,
+   "treat_end": "20:16",
+   "slack_min": -137,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 1.3,
-     "air_c": 1.6
+     "surface_c": 1.0,
+     "air_c": 1.9
     },
     {
      "t": "19:00",
-     "surface_c": 0.6,
-     "air_c": 1.5
+     "surface_c": 1.3,
+     "air_c": 2.2
     },
     {
      "t": "20:00",
-     "surface_c": 1.5,
-     "air_c": 2.0
+     "surface_c": 1.6,
+     "air_c": 2.5
     },
     {
      "t": "21:00",
-     "surface_c": 1.8,
-     "air_c": 2.3
+     "surface_c": 2.5,
+     "air_c": 3.3
     },
     {
      "t": "22:00",
-     "surface_c": 2.1,
-     "air_c": 2.6
-    },
-    {
-     "t": "23:00",
-     "surface_c": 3.4,
+     "surface_c": 3.6,
      "air_c": 3.9
     },
     {
-     "t": "00:00",
+     "t": "23:00",
      "surface_c": 3.8,
-     "air_c": 4.0
+     "air_c": 4.2
+    },
+    {
+     "t": "00:00",
+     "surface_c": 4.4,
+     "air_c": 4.5
     },
     {
      "t": "01:00",
-     "surface_c": 4.8,
-     "air_c": 5.0
+     "surface_c": 5.5,
+     "air_c": 5.6
     },
     {
      "t": "02:00",
      "surface_c": 5.3,
-     "air_c": 5.4
+     "air_c": 5.5
     },
     {
      "t": "03:00",
-     "surface_c": 5.5,
-     "air_c": 5.7
+     "surface_c": 5.4,
+     "air_c": 5.4
     },
     {
      "t": "04:00",
-     "surface_c": 4.6,
-     "air_c": 4.9
+     "surface_c": 5.1,
+     "air_c": 5.4
     },
     {
      "t": "05:00",
-     "surface_c": 3.9,
-     "air_c": 4.7
+     "surface_c": 4.6,
+     "air_c": 5.0
     },
     {
      "t": "06:00",
-     "surface_c": 4.4,
-     "air_c": 4.9
+     "surface_c": 5.3,
+     "air_c": 5.5
     },
     {
      "t": "07:00",
      "surface_c": 5.4,
-     "air_c": 5.5
+     "air_c": 5.6
     },
     {
      "t": "08:00",
-     "surface_c": 6.4,
-     "air_c": 6.4
+     "surface_c": 6.5,
+     "air_c": 6.5
     }
    ]
   },
@@ -2662,85 +2255,85 @@
    "rules_status": "GO",
    "model_prob": 0.99,
    "review": false,
-   "surface_min_c": -4.2,
-   "air_min_c": -2.9,
+   "surface_min_c": -4.5,
+   "air_min_c": -3.1,
    "precip_mm": 0.0,
    "ice_onset": "18:00",
-   "depart": "16:02",
-   "depart_is_now": true,
-   "truck": 2,
-   "treat_end": "16:08",
-   "slack_min": 111,
+   "depart": "19:48",
+   "depart_is_now": false,
+   "truck": 5,
+   "treat_end": "19:54",
+   "slack_min": -115,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": -1.3,
-     "air_c": -0.3
+     "surface_c": 0.3,
+     "air_c": 1.3
     },
     {
      "t": "19:00",
-     "surface_c": -4.2,
-     "air_c": -2.9
+     "surface_c": -1.4,
+     "air_c": -0.3
     },
     {
      "t": "20:00",
-     "surface_c": -3.5,
-     "air_c": -2.4
+     "surface_c": -4.5,
+     "air_c": -3.1
     },
     {
      "t": "21:00",
-     "surface_c": -3.6,
-     "air_c": -2.3
+     "surface_c": -0.7,
+     "air_c": -0.3
     },
     {
      "t": "22:00",
-     "surface_c": 0.5,
-     "air_c": 1.0
+     "surface_c": 2.0,
+     "air_c": 2.6
     },
     {
      "t": "23:00",
-     "surface_c": 3.4,
-     "air_c": 3.8
+     "surface_c": 1.9,
+     "air_c": 2.3
     },
     {
      "t": "00:00",
-     "surface_c": 0.4,
-     "air_c": 1.0
+     "surface_c": 2.8,
+     "air_c": 2.9
     },
     {
      "t": "01:00",
-     "surface_c": 3.3,
-     "air_c": 3.5
+     "surface_c": 4.9,
+     "air_c": 4.9
     },
     {
      "t": "02:00",
-     "surface_c": 5.3,
-     "air_c": 5.3
+     "surface_c": 5.6,
+     "air_c": 5.6
     },
     {
      "t": "03:00",
-     "surface_c": 5.5,
-     "air_c": 5.7
+     "surface_c": 4.7,
+     "air_c": 4.8
     },
     {
      "t": "04:00",
-     "surface_c": 3.5,
-     "air_c": 3.8
+     "surface_c": 3.9,
+     "air_c": 4.8
     },
     {
      "t": "05:00",
-     "surface_c": 3.7,
-     "air_c": 4.6
+     "surface_c": 5.2,
+     "air_c": 5.4
     },
     {
      "t": "06:00",
-     "surface_c": 5.0,
+     "surface_c": 5.1,
      "air_c": 5.3
     },
     {
      "t": "07:00",
-     "surface_c": 5.7,
-     "air_c": 5.7
+     "surface_c": 5.5,
+     "air_c": 5.6
     },
     {
      "t": "08:00",
@@ -2758,10 +2351,10 @@
    "elev_mean_m": 114,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.64,
+   "model_prob": 0.57,
    "review": false,
-   "surface_min_c": -0.1,
-   "air_min_c": 0.7,
+   "surface_min_c": -0.2,
+   "air_min_c": 0.8,
    "precip_mm": 0.0,
    "ice_onset": "18:00",
    "depart": null,
@@ -2772,78 +2365,78 @@
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": -0.1,
-     "air_c": 0.7
+     "surface_c": -0.2,
+     "air_c": 0.8
     },
     {
      "t": "19:00",
-     "surface_c": 1.8,
-     "air_c": 1.8
+     "surface_c": 0.9,
+     "air_c": 1.9
     },
     {
      "t": "20:00",
-     "surface_c": 0.2,
-     "air_c": 1.0
+     "surface_c": 2.1,
+     "air_c": 3.0
     },
     {
      "t": "21:00",
      "surface_c": 1.7,
-     "air_c": 2.3
+     "air_c": 2.5
     },
     {
      "t": "22:00",
-     "surface_c": 3.1,
-     "air_c": 3.4
+     "surface_c": 3.2,
+     "air_c": 3.6
     },
     {
      "t": "23:00",
-     "surface_c": 4.6,
-     "air_c": 4.9
+     "surface_c": 4.9,
+     "air_c": 5.1
     },
     {
      "t": "00:00",
-     "surface_c": 4.9,
-     "air_c": 5.2
+     "surface_c": 5.1,
+     "air_c": 5.3
     },
     {
      "t": "01:00",
-     "surface_c": 5.1,
-     "air_c": 5.2
+     "surface_c": 4.2,
+     "air_c": 4.4
     },
     {
      "t": "02:00",
-     "surface_c": 3.4,
-     "air_c": 3.8
+     "surface_c": 3.7,
+     "air_c": 4.4
     },
     {
      "t": "03:00",
-     "surface_c": 4.1,
-     "air_c": 4.3
+     "surface_c": 4.2,
+     "air_c": 4.4
     },
     {
      "t": "04:00",
-     "surface_c": 5.9,
-     "air_c": 5.9
+     "surface_c": 4.6,
+     "air_c": 5.1
     },
     {
      "t": "05:00",
-     "surface_c": 5.4,
-     "air_c": 5.8
+     "surface_c": 4.0,
+     "air_c": 4.9
     },
     {
      "t": "06:00",
-     "surface_c": 3.2,
-     "air_c": 4.1
+     "surface_c": 4.6,
+     "air_c": 5.0
     },
     {
      "t": "07:00",
-     "surface_c": 3.9,
-     "air_c": 4.3
+     "surface_c": 3.7,
+     "air_c": 4.1
     },
     {
      "t": "08:00",
-     "surface_c": 4.8,
-     "air_c": 4.9
+     "surface_c": 5.4,
+     "air_c": 5.6
     }
    ]
   },
@@ -2856,10 +2449,10 @@
    "elev_mean_m": 99,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.94,
+   "model_prob": 0.8,
    "review": false,
-   "surface_min_c": -2.0,
-   "air_min_c": -1.0,
+   "surface_min_c": -0.7,
+   "air_min_c": 0.2,
    "precip_mm": 0.0,
    "ice_onset": "18:00",
    "depart": null,
@@ -2875,73 +2468,73 @@
     },
     {
      "t": "19:00",
-     "surface_c": -1.4,
-     "air_c": -0.5
+     "surface_c": -0.6,
+     "air_c": 0.3
     },
     {
      "t": "20:00",
-     "surface_c": -2.0,
-     "air_c": -1.0
+     "surface_c": 0.0,
+     "air_c": 0.4
     },
     {
      "t": "21:00",
-     "surface_c": -1.7,
-     "air_c": -0.7
+     "surface_c": -0.1,
+     "air_c": 0.8
     },
     {
      "t": "22:00",
-     "surface_c": 2.8,
-     "air_c": 2.9
+     "surface_c": 3.9,
+     "air_c": 4.0
     },
     {
      "t": "23:00",
-     "surface_c": 2.7,
-     "air_c": 2.8
+     "surface_c": 4.1,
+     "air_c": 4.2
     },
     {
      "t": "00:00",
+     "surface_c": 4.1,
+     "air_c": 4.3
+    },
+    {
+     "t": "01:00",
+     "surface_c": 4.0,
+     "air_c": 4.2
+    },
+    {
+     "t": "02:00",
+     "surface_c": 2.0,
+     "air_c": 2.3
+    },
+    {
+     "t": "03:00",
+     "surface_c": 4.0,
+     "air_c": 4.3
+    },
+    {
+     "t": "04:00",
      "surface_c": 3.5,
      "air_c": 3.8
     },
     {
-     "t": "01:00",
-     "surface_c": 3.2,
-     "air_c": 3.3
-    },
-    {
-     "t": "02:00",
-     "surface_c": 4.0,
-     "air_c": 4.0
-    },
-    {
-     "t": "03:00",
-     "surface_c": 4.5,
-     "air_c": 4.5
-    },
-    {
-     "t": "04:00",
-     "surface_c": 3.1,
-     "air_c": 3.9
-    },
-    {
      "t": "05:00",
-     "surface_c": 2.4,
-     "air_c": 3.2
+     "surface_c": 3.5,
+     "air_c": 3.6
     },
     {
      "t": "06:00",
-     "surface_c": 4.5,
-     "air_c": 4.6
+     "surface_c": 3.5,
+     "air_c": 3.8
     },
     {
      "t": "07:00",
-     "surface_c": 2.4,
-     "air_c": 3.0
+     "surface_c": 4.2,
+     "air_c": 4.2
     },
     {
      "t": "08:00",
-     "surface_c": 4.8,
-     "air_c": 4.8
+     "surface_c": 4.9,
+     "air_c": 4.9
     }
    ]
   },
@@ -2954,10 +2547,10 @@
    "elev_mean_m": 108,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.48,
+   "model_prob": 0.41,
    "review": true,
-   "surface_min_c": 0.5,
-   "air_min_c": 1.4,
+   "surface_min_c": 0.8,
+   "air_min_c": 1.5,
    "precip_mm": 0.0,
    "ice_onset": "19:00",
    "depart": null,
@@ -2968,78 +2561,78 @@
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 2.0,
+     "surface_c": 1.2,
      "air_c": 2.0
     },
     {
      "t": "19:00",
-     "surface_c": 0.5,
-     "air_c": 1.4
-    },
-    {
-     "t": "20:00",
-     "surface_c": 1.5,
+     "surface_c": 0.8,
      "air_c": 1.7
     },
     {
+     "t": "20:00",
+     "surface_c": 1.1,
+     "air_c": 1.5
+    },
+    {
      "t": "21:00",
-     "surface_c": 1.2,
-     "air_c": 1.9
+     "surface_c": 1.1,
+     "air_c": 2.0
     },
     {
      "t": "22:00",
      "surface_c": 2.8,
-     "air_c": 3.0
+     "air_c": 3.1
     },
     {
      "t": "23:00",
-     "surface_c": 3.7,
-     "air_c": 3.8
+     "surface_c": 3.3,
+     "air_c": 3.5
     },
     {
      "t": "00:00",
-     "surface_c": 3.9,
-     "air_c": 3.9
+     "surface_c": 4.9,
+     "air_c": 5.0
     },
     {
      "t": "01:00",
-     "surface_c": 4.7,
-     "air_c": 4.7
+     "surface_c": 4.4,
+     "air_c": 4.4
     },
     {
      "t": "02:00",
-     "surface_c": 4.7,
-     "air_c": 4.7
+     "surface_c": 4.0,
+     "air_c": 4.1
     },
     {
      "t": "03:00",
+     "surface_c": 4.9,
+     "air_c": 4.9
+    },
+    {
+     "t": "04:00",
+     "surface_c": 4.3,
+     "air_c": 4.5
+    },
+    {
+     "t": "05:00",
      "surface_c": 4.4,
      "air_c": 4.5
     },
     {
-     "t": "04:00",
-     "surface_c": 4.6,
-     "air_c": 4.7
-    },
-    {
-     "t": "05:00",
-     "surface_c": 3.5,
-     "air_c": 3.8
-    },
-    {
      "t": "06:00",
-     "surface_c": 3.8,
-     "air_c": 3.9
+     "surface_c": 5.0,
+     "air_c": 5.0
     },
     {
      "t": "07:00",
-     "surface_c": 5.1,
-     "air_c": 5.1
+     "surface_c": 5.3,
+     "air_c": 5.3
     },
     {
      "t": "08:00",
-     "surface_c": 5.3,
-     "air_c": 5.3
+     "surface_c": 5.2,
+     "air_c": 5.2
     }
    ]
   },
@@ -3052,10 +2645,10 @@
    "elev_mean_m": 80,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.85,
+   "model_prob": 0.58,
    "review": false,
-   "surface_min_c": -1.3,
-   "air_min_c": -0.2,
+   "surface_min_c": -0.1,
+   "air_min_c": 0.9,
    "precip_mm": 0.0,
    "ice_onset": "19:00",
    "depart": null,
@@ -3066,78 +2659,78 @@
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 1.6,
-     "air_c": 2.6
+     "surface_c": 1.4,
+     "air_c": 2.4
     },
     {
      "t": "19:00",
-     "surface_c": -0.6,
-     "air_c": 0.5
+     "surface_c": -0.1,
+     "air_c": 1.0
     },
     {
      "t": "20:00",
-     "surface_c": -1.3,
-     "air_c": -0.2
+     "surface_c": 0.4,
+     "air_c": 0.9
     },
     {
      "t": "21:00",
-     "surface_c": 0.8,
-     "air_c": 1.8
+     "surface_c": 1.5,
+     "air_c": 1.9
     },
     {
      "t": "22:00",
-     "surface_c": 2.9,
-     "air_c": 3.2
+     "surface_c": 2.8,
+     "air_c": 3.1
     },
     {
      "t": "23:00",
-     "surface_c": 3.4,
-     "air_c": 3.6
+     "surface_c": 2.4,
+     "air_c": 2.5
     },
     {
      "t": "00:00",
-     "surface_c": 3.6,
-     "air_c": 3.8
+     "surface_c": 2.8,
+     "air_c": 3.1
     },
     {
      "t": "01:00",
-     "surface_c": 4.3,
-     "air_c": 4.4
-    },
-    {
-     "t": "02:00",
-     "surface_c": 5.1,
-     "air_c": 5.1
-    },
-    {
-     "t": "03:00",
-     "surface_c": 4.9,
-     "air_c": 5.2
-    },
-    {
-     "t": "04:00",
-     "surface_c": 3.7,
-     "air_c": 4.2
-    },
-    {
-     "t": "05:00",
      "surface_c": 4.2,
      "air_c": 4.3
     },
     {
+     "t": "02:00",
+     "surface_c": 3.7,
+     "air_c": 3.8
+    },
+    {
+     "t": "03:00",
+     "surface_c": 3.9,
+     "air_c": 4.4
+    },
+    {
+     "t": "04:00",
+     "surface_c": 3.6,
+     "air_c": 3.9
+    },
+    {
+     "t": "05:00",
+     "surface_c": 4.3,
+     "air_c": 4.3
+    },
+    {
      "t": "06:00",
-     "surface_c": 4.5,
-     "air_c": 4.5
+     "surface_c": 4.9,
+     "air_c": 4.9
     },
     {
      "t": "07:00",
-     "surface_c": 5.9,
-     "air_c": 5.9
+     "surface_c": 5.2,
+     "air_c": 5.2
     },
     {
      "t": "08:00",
-     "surface_c": 6.2,
-     "air_c": 6.2
+     "surface_c": 5.8,
+     "air_c": 5.8
     }
    ]
   },
@@ -3152,8 +2745,8 @@
    "rules_status": "GO",
    "model_prob": 0.99,
    "review": false,
-   "surface_min_c": -4.1,
-   "air_min_c": -2.8,
+   "surface_min_c": -4.4,
+   "air_min_c": -3.0,
    "precip_mm": 0.0,
    "ice_onset": "18:00",
    "depart": null,
@@ -3164,78 +2757,274 @@
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": -1.2,
-     "air_c": -0.2
+     "surface_c": 0.4,
+     "air_c": 1.4
     },
     {
      "t": "19:00",
-     "surface_c": -4.1,
-     "air_c": -2.8
+     "surface_c": -1.3,
+     "air_c": -0.2
     },
     {
      "t": "20:00",
-     "surface_c": -3.4,
-     "air_c": -2.3
+     "surface_c": -4.4,
+     "air_c": -3.0
     },
     {
      "t": "21:00",
-     "surface_c": -3.5,
-     "air_c": -2.2
+     "surface_c": -0.6,
+     "air_c": -0.2
     },
     {
      "t": "22:00",
-     "surface_c": 0.6,
-     "air_c": 1.1
+     "surface_c": 2.1,
+     "air_c": 2.7
     },
     {
      "t": "23:00",
-     "surface_c": 3.5,
-     "air_c": 3.9
+     "surface_c": 2.0,
+     "air_c": 2.4
     },
     {
      "t": "00:00",
-     "surface_c": 0.5,
-     "air_c": 1.1
+     "surface_c": 2.9,
+     "air_c": 3.0
     },
     {
      "t": "01:00",
-     "surface_c": 3.4,
-     "air_c": 3.6
+     "surface_c": 4.9,
+     "air_c": 5.0
     },
     {
      "t": "02:00",
-     "surface_c": 5.3,
-     "air_c": 5.4
+     "surface_c": 5.7,
+     "air_c": 5.7
     },
     {
      "t": "03:00",
-     "surface_c": 5.6,
-     "air_c": 5.8
+     "surface_c": 4.8,
+     "air_c": 4.9
     },
     {
      "t": "04:00",
-     "surface_c": 3.6,
-     "air_c": 3.9
+     "surface_c": 4.0,
+     "air_c": 4.9
     },
     {
      "t": "05:00",
-     "surface_c": 3.8,
-     "air_c": 4.7
+     "surface_c": 5.3,
+     "air_c": 5.5
     },
     {
      "t": "06:00",
-     "surface_c": 5.0,
+     "surface_c": 5.2,
      "air_c": 5.4
     },
     {
      "t": "07:00",
-     "surface_c": 5.8,
-     "air_c": 5.8
+     "surface_c": 5.6,
+     "air_c": 5.7
     },
     {
      "t": "08:00",
      "surface_c": 6.5,
      "air_c": 6.5
+    }
+   ]
+  },
+  {
+   "ref": "N55",
+   "name": "Athlone Road",
+   "priority": 1,
+   "designated": true,
+   "length_km": 26.2,
+   "elev_mean_m": 85,
+   "status": "MARGINAL",
+   "rules_status": "MARGINAL",
+   "model_prob": 0.29,
+   "review": false,
+   "surface_min_c": 1.0,
+   "air_min_c": 1.9,
+   "precip_mm": 0.0,
+   "ice_onset": "19:00",
+   "depart": "18:58",
+   "depart_is_now": false,
+   "truck": 3,
+   "treat_end": "20:17",
+   "slack_min": -78,
+   "hourly": [
+    {
+     "t": "18:00",
+     "surface_c": 2.1,
+     "air_c": 2.9
+    },
+    {
+     "t": "19:00",
+     "surface_c": 1.2,
+     "air_c": 2.1
+    },
+    {
+     "t": "20:00",
+     "surface_c": 1.0,
+     "air_c": 1.9
+    },
+    {
+     "t": "21:00",
+     "surface_c": 1.3,
+     "air_c": 2.2
+    },
+    {
+     "t": "22:00",
+     "surface_c": 3.6,
+     "air_c": 3.8
+    },
+    {
+     "t": "23:00",
+     "surface_c": 3.9,
+     "air_c": 4.1
+    },
+    {
+     "t": "00:00",
+     "surface_c": 5.0,
+     "air_c": 5.1
+    },
+    {
+     "t": "01:00",
+     "surface_c": 5.1,
+     "air_c": 5.2
+    },
+    {
+     "t": "02:00",
+     "surface_c": 5.5,
+     "air_c": 5.5
+    },
+    {
+     "t": "03:00",
+     "surface_c": 5.2,
+     "air_c": 5.4
+    },
+    {
+     "t": "04:00",
+     "surface_c": 4.3,
+     "air_c": 5.0
+    },
+    {
+     "t": "05:00",
+     "surface_c": 4.9,
+     "air_c": 5.0
+    },
+    {
+     "t": "06:00",
+     "surface_c": 5.5,
+     "air_c": 5.5
+    },
+    {
+     "t": "07:00",
+     "surface_c": 5.5,
+     "air_c": 5.5
+    },
+    {
+     "t": "08:00",
+     "surface_c": 6.1,
+     "air_c": 6.2
+    }
+   ]
+  },
+  {
+   "ref": "R164",
+   "name": "Kells Road",
+   "priority": 2,
+   "designated": true,
+   "length_km": 3.2,
+   "elev_mean_m": 140,
+   "status": "MARGINAL",
+   "rules_status": "MARGINAL",
+   "model_prob": 0.19,
+   "review": false,
+   "surface_min_c": 1.2,
+   "air_min_c": 2.1,
+   "precip_mm": 0.0,
+   "ice_onset": "18:00",
+   "depart": "20:21",
+   "depart_is_now": false,
+   "truck": 1,
+   "treat_end": "20:31",
+   "slack_min": -152,
+   "hourly": [
+    {
+     "t": "18:00",
+     "surface_c": 1.9,
+     "air_c": 2.6
+    },
+    {
+     "t": "19:00",
+     "surface_c": 1.2,
+     "air_c": 2.1
+    },
+    {
+     "t": "20:00",
+     "surface_c": 1.5,
+     "air_c": 2.4
+    },
+    {
+     "t": "21:00",
+     "surface_c": 2.5,
+     "air_c": 2.7
+    },
+    {
+     "t": "22:00",
+     "surface_c": 3.1,
+     "air_c": 3.2
+    },
+    {
+     "t": "23:00",
+     "surface_c": 3.6,
+     "air_c": 3.6
+    },
+    {
+     "t": "00:00",
+     "surface_c": 4.2,
+     "air_c": 4.3
+    },
+    {
+     "t": "01:00",
+     "surface_c": 3.5,
+     "air_c": 3.5
+    },
+    {
+     "t": "02:00",
+     "surface_c": 3.7,
+     "air_c": 4.2
+    },
+    {
+     "t": "03:00",
+     "surface_c": 3.1,
+     "air_c": 3.4
+    },
+    {
+     "t": "04:00",
+     "surface_c": 3.4,
+     "air_c": 3.6
+    },
+    {
+     "t": "05:00",
+     "surface_c": 2.3,
+     "air_c": 2.5
+    },
+    {
+     "t": "06:00",
+     "surface_c": 3.7,
+     "air_c": 3.7
+    },
+    {
+     "t": "07:00",
+     "surface_c": 2.7,
+     "air_c": 2.7
+    },
+    {
+     "t": "08:00",
+     "surface_c": 3.7,
+     "air_c": 3.7
     }
    ]
   },
@@ -3248,331 +3037,37 @@
    "elev_mean_m": 133,
    "status": "MARGINAL",
    "rules_status": "MARGINAL",
-   "model_prob": 0.3,
+   "model_prob": 0.32,
    "review": false,
-   "surface_min_c": 1.1,
-   "air_min_c": 1.9,
-   "precip_mm": 0.0,
-   "ice_onset": "19:00",
-   "depart": "18:40",
-   "depart_is_now": false,
-   "truck": 5,
-   "treat_end": "21:10",
-   "slack_min": -131,
-   "hourly": [
-    {
-     "t": "18:00",
-     "surface_c": 2.7,
-     "air_c": 2.7
-    },
-    {
-     "t": "19:00",
-     "surface_c": 1.3,
-     "air_c": 2.2
-    },
-    {
-     "t": "20:00",
-     "surface_c": 1.1,
-     "air_c": 1.9
-    },
-    {
-     "t": "21:00",
-     "surface_c": 1.6,
-     "air_c": 2.5
-    },
-    {
-     "t": "22:00",
-     "surface_c": 3.5,
-     "air_c": 3.9
-    },
-    {
-     "t": "23:00",
-     "surface_c": 5.1,
-     "air_c": 5.2
-    },
-    {
-     "t": "00:00",
-     "surface_c": 5.6,
-     "air_c": 5.7
-    },
-    {
-     "t": "01:00",
-     "surface_c": 4.6,
-     "air_c": 5.2
-    },
-    {
-     "t": "02:00",
-     "surface_c": 4.6,
-     "air_c": 4.8
-    },
-    {
-     "t": "03:00",
-     "surface_c": 4.8,
-     "air_c": 5.0
-    },
-    {
-     "t": "04:00",
-     "surface_c": 5.7,
-     "air_c": 5.8
-    },
-    {
-     "t": "05:00",
-     "surface_c": 4.1,
-     "air_c": 4.5
-    },
-    {
-     "t": "06:00",
-     "surface_c": 4.7,
-     "air_c": 4.9
-    },
-    {
-     "t": "07:00",
-     "surface_c": 4.9,
-     "air_c": 5.2
-    },
-    {
-     "t": "08:00",
-     "surface_c": 5.7,
-     "air_c": 5.8
-    }
-   ]
-  },
-  {
-   "ref": "R178",
-   "name": "Bailieborough Road",
-   "priority": 2,
-   "designated": true,
-   "length_km": 26.3,
-   "elev_mean_m": 138,
-   "status": "MARGINAL",
-   "rules_status": "MARGINAL",
-   "model_prob": 0.31,
-   "review": false,
-   "surface_min_c": 1.0,
+   "surface_min_c": 1.2,
    "air_min_c": 1.8,
    "precip_mm": 0.0,
-   "ice_onset": "19:00",
-   "depart": "17:48",
+   "ice_onset": "18:00",
+   "depart": "20:10",
    "depart_is_now": false,
-   "truck": 3,
-   "treat_end": "19:07",
-   "slack_min": -8,
+   "truck": 8,
+   "treat_end": "22:40",
+   "slack_min": -281,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 2.6,
+     "surface_c": 1.7,
      "air_c": 2.6
     },
     {
      "t": "19:00",
-     "surface_c": 1.2,
-     "air_c": 2.1
+     "surface_c": 1.6,
+     "air_c": 2.5
     },
     {
      "t": "20:00",
-     "surface_c": 1.0,
+     "surface_c": 1.2,
      "air_c": 1.8
     },
     {
      "t": "21:00",
-     "surface_c": 1.6,
-     "air_c": 2.4
-    },
-    {
-     "t": "22:00",
-     "surface_c": 3.5,
-     "air_c": 3.8
-    },
-    {
-     "t": "23:00",
-     "surface_c": 5.1,
-     "air_c": 5.1
-    },
-    {
-     "t": "00:00",
-     "surface_c": 5.6,
-     "air_c": 5.6
-    },
-    {
-     "t": "01:00",
-     "surface_c": 4.5,
-     "air_c": 5.1
-    },
-    {
-     "t": "02:00",
-     "surface_c": 4.6,
-     "air_c": 4.7
-    },
-    {
-     "t": "03:00",
-     "surface_c": 4.8,
-     "air_c": 4.9
-    },
-    {
-     "t": "04:00",
-     "surface_c": 5.7,
-     "air_c": 5.7
-    },
-    {
-     "t": "05:00",
-     "surface_c": 4.1,
-     "air_c": 4.4
-    },
-    {
-     "t": "06:00",
-     "surface_c": 4.7,
-     "air_c": 4.8
-    },
-    {
-     "t": "07:00",
-     "surface_c": 4.9,
-     "air_c": 5.1
-    },
-    {
-     "t": "08:00",
-     "surface_c": 5.7,
-     "air_c": 5.7
-    }
-   ]
-  },
-  {
-   "ref": "R191",
-   "name": "Bailieborough Road",
-   "priority": 2,
-   "designated": true,
-   "length_km": 28.8,
-   "elev_mean_m": 126,
-   "status": "MARGINAL",
-   "rules_status": "MARGINAL",
-   "model_prob": 0.28,
-   "review": false,
-   "surface_min_c": 1.1,
-   "air_min_c": 1.9,
-   "precip_mm": 0.0,
-   "ice_onset": "19:00",
-   "depart": "19:14",
-   "depart_is_now": false,
-   "truck": 6,
-   "treat_end": "20:40",
-   "slack_min": -101,
-   "hourly": [
-    {
-     "t": "18:00",
-     "surface_c": 2.7,
-     "air_c": 2.7
-    },
-    {
-     "t": "19:00",
-     "surface_c": 1.3,
-     "air_c": 2.2
-    },
-    {
-     "t": "20:00",
-     "surface_c": 1.1,
-     "air_c": 1.9
-    },
-    {
-     "t": "21:00",
-     "surface_c": 1.6,
-     "air_c": 2.5
-    },
-    {
-     "t": "22:00",
-     "surface_c": 3.6,
-     "air_c": 3.9
-    },
-    {
-     "t": "23:00",
-     "surface_c": 5.2,
-     "air_c": 5.2
-    },
-    {
-     "t": "00:00",
-     "surface_c": 5.7,
-     "air_c": 5.7
-    },
-    {
-     "t": "01:00",
-     "surface_c": 4.6,
-     "air_c": 5.2
-    },
-    {
-     "t": "02:00",
-     "surface_c": 4.7,
-     "air_c": 4.8
-    },
-    {
-     "t": "03:00",
-     "surface_c": 4.9,
-     "air_c": 5.0
-    },
-    {
-     "t": "04:00",
-     "surface_c": 5.8,
-     "air_c": 5.8
-    },
-    {
-     "t": "05:00",
-     "surface_c": 4.1,
-     "air_c": 4.5
-    },
-    {
-     "t": "06:00",
-     "surface_c": 4.8,
-     "air_c": 4.9
-    },
-    {
-     "t": "07:00",
-     "surface_c": 5.0,
-     "air_c": 5.2
-    },
-    {
-     "t": "08:00",
-     "surface_c": 5.8,
-     "air_c": 5.8
-    }
-   ]
-  },
-  {
-   "ref": "R179",
-   "name": "Carrickmacross Road",
-   "priority": 3,
-   "designated": false,
-   "length_km": 2.8,
-   "elev_mean_m": 35,
-   "status": "NO-GO",
-   "rules_status": "NO-GO",
-   "model_prob": 0.1,
-   "review": false,
-   "surface_min_c": 1.6,
-   "air_min_c": 2.5,
-   "precip_mm": 0.0,
-   "ice_onset": null,
-   "depart": null,
-   "depart_is_now": false,
-   "truck": null,
-   "treat_end": null,
-   "slack_min": null,
-   "hourly": [
-    {
-     "t": "18:00",
-     "surface_c": 2.7,
-     "air_c": 3.2
-    },
-    {
-     "t": "19:00",
-     "surface_c": 1.6,
-     "air_c": 2.5
-    },
-    {
-     "t": "20:00",
-     "surface_c": 2.0,
-     "air_c": 2.6
-    },
-    {
-     "t": "21:00",
-     "surface_c": 3.0,
-     "air_c": 3.4
+     "surface_c": 1.2,
+     "air_c": 2.0
     },
     {
      "t": "22:00",
@@ -3586,48 +3081,538 @@
     },
     {
      "t": "00:00",
-     "surface_c": 4.8,
-     "air_c": 4.8
+     "surface_c": 5.4,
+     "air_c": 5.5
     },
     {
      "t": "01:00",
+     "surface_c": 4.6,
+     "air_c": 4.8
+    },
+    {
+     "t": "02:00",
+     "surface_c": 3.4,
+     "air_c": 4.2
+    },
+    {
+     "t": "03:00",
      "surface_c": 5.4,
      "air_c": 5.4
     },
     {
+     "t": "04:00",
+     "surface_c": 4.5,
+     "air_c": 5.1
+    },
+    {
+     "t": "05:00",
+     "surface_c": 5.4,
+     "air_c": 5.5
+    },
+    {
+     "t": "06:00",
+     "surface_c": 5.4,
+     "air_c": 5.6
+    },
+    {
+     "t": "07:00",
+     "surface_c": 4.8,
+     "air_c": 5.0
+    },
+    {
+     "t": "08:00",
+     "surface_c": 5.5,
+     "air_c": 5.6
+    }
+   ]
+  },
+  {
+   "ref": "R178",
+   "name": "Bailieborough Road",
+   "priority": 2,
+   "designated": true,
+   "length_km": 26.3,
+   "elev_mean_m": 138,
+   "status": "MARGINAL",
+   "rules_status": "MARGINAL",
+   "model_prob": 0.33,
+   "review": false,
+   "surface_min_c": 1.1,
+   "air_min_c": 1.7,
+   "precip_mm": 0.0,
+   "ice_onset": "18:00",
+   "depart": "20:19",
+   "depart_is_now": false,
+   "truck": 9,
+   "treat_end": "21:38",
+   "slack_min": -219,
+   "hourly": [
+    {
+     "t": "18:00",
+     "surface_c": 1.7,
+     "air_c": 2.5
+    },
+    {
+     "t": "19:00",
+     "surface_c": 1.6,
+     "air_c": 2.4
+    },
+    {
+     "t": "20:00",
+     "surface_c": 1.1,
+     "air_c": 1.7
+    },
+    {
+     "t": "21:00",
+     "surface_c": 1.2,
+     "air_c": 1.9
+    },
+    {
+     "t": "22:00",
+     "surface_c": 4.2,
+     "air_c": 4.2
+    },
+    {
+     "t": "23:00",
+     "surface_c": 5.3,
+     "air_c": 5.3
+    },
+    {
+     "t": "00:00",
+     "surface_c": 5.4,
+     "air_c": 5.4
+    },
+    {
+     "t": "01:00",
+     "surface_c": 4.6,
+     "air_c": 4.7
+    },
+    {
      "t": "02:00",
-     "surface_c": 2.7,
-     "air_c": 3.6
+     "surface_c": 3.4,
+     "air_c": 4.1
     },
     {
      "t": "03:00",
+     "surface_c": 5.3,
+     "air_c": 5.3
+    },
+    {
+     "t": "04:00",
+     "surface_c": 4.5,
+     "air_c": 5.0
+    },
+    {
+     "t": "05:00",
+     "surface_c": 5.3,
+     "air_c": 5.4
+    },
+    {
+     "t": "06:00",
+     "surface_c": 5.4,
+     "air_c": 5.5
+    },
+    {
+     "t": "07:00",
+     "surface_c": 4.7,
+     "air_c": 4.9
+    },
+    {
+     "t": "08:00",
+     "surface_c": 5.4,
+     "air_c": 5.5
+    }
+   ]
+  },
+  {
+   "ref": "R191",
+   "name": "Bailieborough Road",
+   "priority": 2,
+   "designated": true,
+   "length_km": 28.8,
+   "elev_mean_m": 126,
+   "status": "MARGINAL",
+   "rules_status": "MARGINAL",
+   "model_prob": 0.3,
+   "review": false,
+   "surface_min_c": 1.2,
+   "air_min_c": 1.8,
+   "precip_mm": 0.0,
+   "ice_onset": "18:00",
+   "depart": "20:24",
+   "depart_is_now": false,
+   "truck": 5,
+   "treat_end": "21:50",
+   "slack_min": -231,
+   "hourly": [
+    {
+     "t": "18:00",
+     "surface_c": 1.8,
+     "air_c": 2.6
+    },
+    {
+     "t": "19:00",
+     "surface_c": 1.6,
+     "air_c": 2.5
+    },
+    {
+     "t": "20:00",
+     "surface_c": 1.2,
+     "air_c": 1.8
+    },
+    {
+     "t": "21:00",
+     "surface_c": 1.3,
+     "air_c": 2.0
+    },
+    {
+     "t": "22:00",
      "surface_c": 4.2,
      "air_c": 4.3
     },
     {
-     "t": "04:00",
+     "t": "23:00",
      "surface_c": 5.4,
      "air_c": 5.4
     },
     {
-     "t": "05:00",
-     "surface_c": 4.5,
-     "air_c": 4.6
+     "t": "00:00",
+     "surface_c": 5.5,
+     "air_c": 5.5
     },
     {
-     "t": "06:00",
-     "surface_c": 4.0,
+     "t": "01:00",
+     "surface_c": 4.7,
+     "air_c": 4.8
+    },
+    {
+     "t": "02:00",
+     "surface_c": 3.5,
      "air_c": 4.2
     },
     {
+     "t": "03:00",
+     "surface_c": 5.4,
+     "air_c": 5.4
+    },
+    {
+     "t": "04:00",
+     "surface_c": 4.5,
+     "air_c": 5.1
+    },
+    {
+     "t": "05:00",
+     "surface_c": 5.4,
+     "air_c": 5.5
+    },
+    {
+     "t": "06:00",
+     "surface_c": 5.4,
+     "air_c": 5.6
+    },
+    {
      "t": "07:00",
-     "surface_c": 3.1,
-     "air_c": 3.3
+     "surface_c": 4.8,
+     "air_c": 5.0
     },
     {
      "t": "08:00",
-     "surface_c": 4.6,
+     "surface_c": 5.5,
+     "air_c": 5.6
+    }
+   ]
+  },
+  {
+   "ref": "N3",
+   "name": "Dublin Road",
+   "priority": 1,
+   "designated": true,
+   "length_km": 56.0,
+   "elev_mean_m": 94,
+   "status": "NO-GO",
+   "rules_status": "NO-GO",
+   "model_prob": 0.07,
+   "review": false,
+   "surface_min_c": 2.5,
+   "air_min_c": 3.1,
+   "precip_mm": 0.0,
+   "ice_onset": null,
+   "depart": null,
+   "depart_is_now": false,
+   "truck": null,
+   "treat_end": null,
+   "slack_min": null,
+   "hourly": [
+    {
+     "t": "18:00",
+     "surface_c": 2.6,
+     "air_c": 3.4
+    },
+    {
+     "t": "19:00",
+     "surface_c": 2.5,
+     "air_c": 3.3
+    },
+    {
+     "t": "20:00",
+     "surface_c": 2.5,
+     "air_c": 3.1
+    },
+    {
+     "t": "21:00",
+     "surface_c": 3.1,
+     "air_c": 3.9
+    },
+    {
+     "t": "22:00",
+     "surface_c": 4.1,
+     "air_c": 4.5
+    },
+    {
+     "t": "23:00",
+     "surface_c": 4.4,
+     "air_c": 4.9
+    },
+    {
+     "t": "00:00",
+     "surface_c": 5.8,
+     "air_c": 5.8
+    },
+    {
+     "t": "01:00",
+     "surface_c": 5.0,
+     "air_c": 5.2
+    },
+    {
+     "t": "02:00",
+     "surface_c": 4.8,
+     "air_c": 5.2
+    },
+    {
+     "t": "03:00",
+     "surface_c": 5.4,
+     "air_c": 5.7
+    },
+    {
+     "t": "04:00",
+     "surface_c": 5.9,
+     "air_c": 6.0
+    },
+    {
+     "t": "05:00",
+     "surface_c": 5.0,
+     "air_c": 5.6
+    },
+    {
+     "t": "06:00",
+     "surface_c": 5.8,
+     "air_c": 6.0
+    },
+    {
+     "t": "07:00",
+     "surface_c": 5.2,
+     "air_c": 5.6
+    },
+    {
+     "t": "08:00",
+     "surface_c": 6.5,
+     "air_c": 6.5
+    }
+   ]
+  },
+  {
+   "ref": "R188",
+   "name": "Cootehill Road",
+   "priority": 2,
+   "designated": true,
+   "length_km": 23.4,
+   "elev_mean_m": 82,
+   "status": "NO-GO",
+   "rules_status": "NO-GO",
+   "model_prob": 0.06,
+   "review": false,
+   "surface_min_c": 2.6,
+   "air_min_c": 3.2,
+   "precip_mm": 0.0,
+   "ice_onset": null,
+   "depart": null,
+   "depart_is_now": false,
+   "truck": null,
+   "treat_end": null,
+   "slack_min": null,
+   "hourly": [
+    {
+     "t": "18:00",
+     "surface_c": 2.7,
+     "air_c": 3.5
+    },
+    {
+     "t": "19:00",
+     "surface_c": 2.6,
+     "air_c": 3.4
+    },
+    {
+     "t": "20:00",
+     "surface_c": 2.6,
+     "air_c": 3.2
+    },
+    {
+     "t": "21:00",
+     "surface_c": 3.2,
+     "air_c": 4.0
+    },
+    {
+     "t": "22:00",
+     "surface_c": 4.2,
      "air_c": 4.6
+    },
+    {
+     "t": "23:00",
+     "surface_c": 4.5,
+     "air_c": 5.0
+    },
+    {
+     "t": "00:00",
+     "surface_c": 5.8,
+     "air_c": 5.9
+    },
+    {
+     "t": "01:00",
+     "surface_c": 5.1,
+     "air_c": 5.3
+    },
+    {
+     "t": "02:00",
+     "surface_c": 4.9,
+     "air_c": 5.3
+    },
+    {
+     "t": "03:00",
+     "surface_c": 5.5,
+     "air_c": 5.8
+    },
+    {
+     "t": "04:00",
+     "surface_c": 6.0,
+     "air_c": 6.1
+    },
+    {
+     "t": "05:00",
+     "surface_c": 5.1,
+     "air_c": 5.7
+    },
+    {
+     "t": "06:00",
+     "surface_c": 5.8,
+     "air_c": 6.1
+    },
+    {
+     "t": "07:00",
+     "surface_c": 5.3,
+     "air_c": 5.7
+    },
+    {
+     "t": "08:00",
+     "surface_c": 6.5,
+     "air_c": 6.6
+    }
+   ]
+  },
+  {
+   "ref": "R179",
+   "name": "Carrickmacross Road",
+   "priority": 3,
+   "designated": false,
+   "length_km": 2.8,
+   "elev_mean_m": 35,
+   "status": "NO-GO",
+   "rules_status": "NO-GO",
+   "model_prob": 0.07,
+   "review": false,
+   "surface_min_c": 1.9,
+   "air_min_c": 2.8,
+   "precip_mm": 0.0,
+   "ice_onset": null,
+   "depart": null,
+   "depart_is_now": false,
+   "truck": null,
+   "treat_end": null,
+   "slack_min": null,
+   "hourly": [
+    {
+     "t": "18:00",
+     "surface_c": 2.6,
+     "air_c": 3.3
+    },
+    {
+     "t": "19:00",
+     "surface_c": 1.9,
+     "air_c": 2.8
+    },
+    {
+     "t": "20:00",
+     "surface_c": 2.2,
+     "air_c": 3.1
+    },
+    {
+     "t": "21:00",
+     "surface_c": 3.2,
+     "air_c": 3.4
+    },
+    {
+     "t": "22:00",
+     "surface_c": 3.8,
+     "air_c": 3.9
+    },
+    {
+     "t": "23:00",
+     "surface_c": 4.2,
+     "air_c": 4.3
+    },
+    {
+     "t": "00:00",
+     "surface_c": 4.9,
+     "air_c": 5.0
+    },
+    {
+     "t": "01:00",
+     "surface_c": 4.2,
+     "air_c": 4.2
+    },
+    {
+     "t": "02:00",
+     "surface_c": 4.4,
+     "air_c": 4.9
+    },
+    {
+     "t": "03:00",
+     "surface_c": 3.8,
+     "air_c": 4.1
+    },
+    {
+     "t": "04:00",
+     "surface_c": 4.1,
+     "air_c": 4.3
+    },
+    {
+     "t": "05:00",
+     "surface_c": 3.0,
+     "air_c": 3.2
+    },
+    {
+     "t": "06:00",
+     "surface_c": 4.4,
+     "air_c": 4.4
+    },
+    {
+     "t": "07:00",
+     "surface_c": 3.4,
+     "air_c": 3.4
+    },
+    {
+     "t": "08:00",
+     "surface_c": 4.4,
+     "air_c": 4.4
     }
    ]
   }
@@ -3651,7 +3636,7 @@
   "S1": {
    "name": "Open-Meteo forecast API",
    "url": "https://api.open-meteo.com/v1/forecast",
-   "fetched_at": "2026-12-03T15:21:54Z",
+   "fetched_at": "2026-12-03T16:47:11Z",
    "what": "hourly air temp, dew point, precipitation, cloud, wind at 22 grid cells"
   },
   "S2": {
