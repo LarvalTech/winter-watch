@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T19:41:25Z",
- "decision_time_local": "2026-12-22T19:41:25",
+ "generated_at": "2026-12-22T20:29:15Z",
+ "decision_time_local": "2026-12-22T20:29:15",
  "night": {
   "from": "2026-12-22 18:00:00",
   "to": "2026-12-23 08:00:00"
@@ -47,9 +47,9 @@
   "confidence": "HIGH"
  },
  "briefing": {
-  "text": "Hello Duty Engineer. Recommendation: NO GRITTING NEEDED on current forecast. Coldest route is R164 with a forecast road surface minimum of 4.7 C. Confidence is HIGH: the rules engine and the trained model agree on most routes. As always, you have the final say.",
-  "source": "template",
-  "detail": "template fallback (LLM call failed: HTTPError (HTTP 503))"
+  "text": "Hello Duty Engineer. NO GRITTING NEEDED tonight, so we are all good to stand down. There are 26 routes in total with 0 needing gritting, and 0 of the 9 available trucks will be heading out. The coldest road tonight is the R164 with a surface temperature of 4.7 degrees, and our confidence in the forecast is HIGH. As always, you have the final say.",
+  "source": "llm",
+  "detail": "gemini-3.5-flash-lite"
  },
  "routes": [
   {
@@ -3208,7 +3208,7 @@
   "S1": {
    "name": "Open-Meteo forecast API",
    "url": "https://api.open-meteo.com/v1/forecast",
-   "fetched_at": "2026-12-22T19:41:25Z",
+   "fetched_at": "2026-12-22T20:29:15Z",
    "what": "hourly air temp, dew point, precipitation, cloud, wind at 22 grid cells"
   },
   "S2": {
