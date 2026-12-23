@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T19:22:32Z",
- "decision_time_local": "2026-12-23T19:22:32",
+ "generated_at": "2026-12-23T20:05:59Z",
+ "decision_time_local": "2026-12-23T20:05:59",
  "night": {
   "from": "2026-12-23 18:00:00",
   "to": "2026-12-24 08:00:00"
@@ -47,7 +47,7 @@
   "confidence": "HIGH"
  },
  "briefing": {
-  "text": "Hi there Duty Engineer. NO GRITTING NEEDED tonight, so all our trucks can stay in the depot. Road temperatures are holding up nicely, with the coldest one being the R178 at 8.5 degrees. We have 0 out of 9 trucks used across 26 routes, and confidence in this call is HIGH. As always, you have the final say.",
+  "text": "Hi there, Duty Engineer. The call for tonight is NO GRITTING NEEDED, which means we are standing down and no routes need treatment. Out of 9 available trucks, 0 are used across the 26 routes, so everyone gets a quiet night. The coldest road is the R178 where the surface temperature is expected to hold at 8.5 degrees, and our confidence in this forecast is HIGH. As always, you have the final say.",
   "source": "llm",
   "detail": "gemini-3.5-flash-lite"
  },
@@ -3208,7 +3208,7 @@
   "S1": {
    "name": "Open-Meteo forecast API",
    "url": "https://api.open-meteo.com/v1/forecast",
-   "fetched_at": "2026-12-23T19:22:32Z",
+   "fetched_at": "2026-12-23T20:05:59Z",
    "what": "hourly air temp, dew point, precipitation, cloud, wind at 22 grid cells"
   },
   "S2": {
