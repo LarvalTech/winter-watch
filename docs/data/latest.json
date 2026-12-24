@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T19:17:14Z",
- "decision_time_local": "2026-12-24T19:17:14",
+ "generated_at": "2026-12-24T20:09:19Z",
+ "decision_time_local": "2026-12-24T20:09:19",
  "night": {
   "from": "2026-12-24 18:00:00",
   "to": "2026-12-25 08:00:00"
@@ -47,7 +47,7 @@
   "confidence": "HIGH"
  },
  "briefing": {
-  "text": "Hi there, County Cavan Duty Engineer.\n\nThe call tonight is NO GRITTING NEEDED. We are keeping all 9 of the available trucks in the yard with 0 used across the 26 routes, so you can rest easy on that front. The coldest spot we are seeing is on the R200 where the surface temperature is sitting comfortably at 11.7 degrees. Confidence in this forecast is HIGH, meaning the models and rules are in total agreement with no late routes to worry about. As always, you have the final say.",
+  "text": "Hi there Duty Engineer. The decision for tonight is NO GRITTING NEEDED. That means all 26 routes are looking good with no gritting required, so 0 trucks are needed out of the 9 trucks available. The coldest road is the R200 with a surface temperature of 11.7 degrees, and our confidence in the forecast is HIGH. As always, you have the final say.",
   "source": "llm",
   "detail": "gemini-3.5-flash-lite"
  },
@@ -3208,7 +3208,7 @@
   "S1": {
    "name": "Open-Meteo forecast API",
    "url": "https://api.open-meteo.com/v1/forecast",
-   "fetched_at": "2026-12-24T19:17:14Z",
+   "fetched_at": "2026-12-24T20:09:19Z",
    "what": "hourly air temp, dew point, precipitation, cloud, wind at 22 grid cells"
   },
   "S2": {
