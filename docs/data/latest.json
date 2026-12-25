@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T19:05:45Z",
- "decision_time_local": "2026-12-25T19:05:45",
+ "generated_at": "2026-12-25T20:00:28Z",
+ "decision_time_local": "2026-12-25T20:00:28",
  "night": {
   "from": "2026-12-25 18:00:00",
   "to": "2026-12-26 08:00:00"
@@ -47,7 +47,7 @@
   "confidence": "HIGH"
  },
  "briefing": {
-  "text": "Hi there Duty Engineer. NO GRITTING NEEDED tonight for County Cavan, as road temperatures are staying safely above zero. The coldest road is R200 with a surface temperature of 4.6 degrees. We have 9 trucks available and none are needed, with 0 out of 26 routes to grit tonight. Our confidence in this call is HIGH, so you can rest easy on this front. As always, you have the final say.",
+  "text": "Hi there Duty Engineer. NO GRITTING NEEDED tonight for County Cavan, so we can all stand down. The coldest road will be the R200 with a surface temperature of 4.6 degrees. We have high confidence in this call, with none of the 26 routes needing treatment and 0 of the 9 available trucks being used. As always, you have the final say.",
   "source": "llm",
   "detail": "gemini-3.5-flash-lite"
  },
@@ -3208,7 +3208,7 @@
   "S1": {
    "name": "Open-Meteo forecast API",
    "url": "https://api.open-meteo.com/v1/forecast",
-   "fetched_at": "2026-12-25T19:05:45Z",
+   "fetched_at": "2026-12-25T20:00:28Z",
    "what": "hourly air temp, dew point, precipitation, cloud, wind at 22 grid cells"
   },
   "S2": {
