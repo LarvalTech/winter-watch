@@ -1,45 +1,31 @@
 {
- "generated_at": "2026-12-31T20:59:22Z",
- "decision_time_local": "2026-12-31T20:59:22",
+ "generated_at": "2027-01-01T20:36:02Z",
+ "decision_time_local": "2027-01-01T20:36:02",
  "night": {
-  "from": "2026-12-31 18:00:00",
-  "to": "2027-01-01 08:00:00"
+  "from": "2027-01-01 18:00:00",
+  "to": "2027-01-02 08:00:00"
  },
  "decision": "GO",
  "confidence": {
   "level": "HIGH",
-  "agree": 26,
+  "agree": 23,
   "total": 26,
-  "percent": 100
+  "percent": 88
  },
  "fleet": {
   "trucks_available": 9,
   "trucks_used": 9,
   "late_routes": [
-   "N87",
-   "R198",
-   "N3",
-   "R201",
-   "R203",
    "N55",
+   "R165",
    "R212",
    "R190",
-   "R191",
-   "R197",
-   "R154",
-   "R205",
-   "R162",
    "R194",
-   "R164",
-   "R192",
-   "R935",
-   "R165",
-   "R202",
-   "R178",
-   "R199"
+   "R191",
+   "R207"
   ],
   "over_capacity": true,
-  "longest_run_min": 367,
+  "longest_run_min": 423,
   "total_km": 508,
   "edition": "2023/24",
   "assumptions": {
@@ -55,158 +41,122 @@
  "trucks": [
   {
    "truck": 1,
-   "leaves_yard": "21:30",
+   "leaves_yard": "21:15",
    "leave_now": true,
-   "finish": "01:02",
-   "km": 51.0,
-   "run_min": 242,
+   "finish": "22:46",
+   "km": 26.2,
+   "run_min": 121,
    "stops": [
-    {
-     "ref": "N87",
-     "name": "Bawn Road",
-     "priority": 1,
-     "status": "GO",
-     "km": 28.3,
-     "start": "22:00",
-     "end": "23:25",
-     "ice_onset": "18:00",
-     "slack_min": -326,
-     "drive_min": 31,
-     "late": true
-    },
-    {
-     "ref": "R198",
-     "name": "Cavan Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 22.7,
-     "start": "23:53",
-     "end": "01:02",
-     "ice_onset": "19:00",
-     "slack_min": -363,
-     "drive_min": 28,
-     "late": true
-    }
-   ]
-  },
-  {
-   "truck": 2,
-   "leaves_yard": "21:30",
-   "leave_now": true,
-   "finish": "01:48",
-   "km": 74.0,
-   "run_min": 289,
-   "stops": [
-    {
-     "ref": "N3",
-     "name": "Dublin Road",
-     "priority": 1,
-     "status": "GO",
-     "km": 56.0,
-     "start": "21:41",
-     "end": "00:29",
-     "ice_onset": "19:00",
-     "slack_min": -330,
-     "drive_min": 11,
-     "late": true
-    },
-    {
-     "ref": "R201",
-     "name": "Drumlane Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 18.0,
-     "start": "00:54",
-     "end": "01:48",
-     "ice_onset": "19:00",
-     "slack_min": -409,
-     "drive_min": 26,
-     "late": true
-    }
-   ]
-  },
-  {
-   "truck": 3,
-   "leaves_yard": "21:30",
-   "leave_now": true,
-   "finish": "00:50",
-   "km": 47.9,
-   "run_min": 231,
-   "stops": [
-    {
-     "ref": "R203",
-     "name": "Carrigallen Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 4.4,
-     "start": "21:51",
-     "end": "22:04",
-     "ice_onset": "18:00",
-     "slack_min": -245,
-     "drive_min": 21,
-     "late": true
-    },
     {
      "ref": "N55",
      "name": "Athlone Road",
      "priority": 1,
      "status": "GO",
      "km": 26.2,
-     "start": "22:21",
-     "end": "23:39",
+     "start": "21:27",
+     "end": "22:46",
      "ice_onset": "19:00",
-     "slack_min": -280,
-     "drive_min": 16,
-     "late": true
-    },
-    {
-     "ref": "R212",
-     "name": "Dublin Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 17.3,
-     "start": "23:58",
-     "end": "00:50",
-     "ice_onset": "19:00",
-     "slack_min": -351,
-     "drive_min": 19,
+     "slack_min": -227,
+     "drive_min": 13,
      "late": true
     }
    ]
   },
   {
-   "truck": 4,
-   "leaves_yard": "21:30",
+   "truck": 2,
+   "leaves_yard": "21:15",
    "leave_now": true,
-   "finish": "03:07",
-   "km": 73.4,
-   "run_min": 367,
+   "finish": "03:47",
+   "km": 89.6,
+   "run_min": 423,
    "stops": [
     {
-     "ref": "R190",
-     "name": "Ballybay Road",
+     "ref": "R202",
+     "name": "Ballinamore Road",
      "priority": 2,
      "status": "GO",
-     "km": 5.0,
-     "start": "21:58",
+     "km": 6.9,
+     "start": "21:52",
      "end": "22:13",
-     "ice_onset": "18:00",
-     "slack_min": -254,
-     "drive_min": 28,
-     "late": true
+     "ice_onset": "00:00",
+     "slack_min": 106,
+     "drive_min": 38,
+     "late": false
     },
     {
-     "ref": "R191",
+     "ref": "N87",
+     "name": "Bawn Road",
+     "priority": 1,
+     "status": "GO",
+     "km": 28.3,
+     "start": "22:22",
+     "end": "23:47",
+     "ice_onset": "01:00",
+     "slack_min": 72,
+     "drive_min": 9,
+     "late": false
+    },
+    {
+     "ref": "R203",
+     "name": "Carrigallen Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 4.4,
+     "start": "00:15",
+     "end": "00:28",
+     "ice_onset": "01:00",
+     "slack_min": 31,
+     "drive_min": 28,
+     "late": false
+    },
+    {
+     "ref": "R165",
      "name": "Bailieborough Road",
      "priority": 2,
      "status": "GO",
-     "km": 28.8,
-     "start": "22:32",
-     "end": "23:59",
-     "ice_onset": "18:00",
-     "slack_min": -360,
-     "drive_min": 19,
+     "km": 50.0,
+     "start": "01:17",
+     "end": "03:47",
+     "ice_onset": "03:00",
+     "slack_min": -48,
+     "drive_min": 49,
      "late": true
+    }
+   ]
+  },
+  {
+   "truck": 3,
+   "leaves_yard": "21:15",
+   "leave_now": true,
+   "finish": "03:30",
+   "km": 105.1,
+   "run_min": 405,
+   "stops": [
+    {
+     "ref": "R198",
+     "name": "Cavan Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 22.7,
+     "start": "21:25",
+     "end": "22:33",
+     "ice_onset": "01:00",
+     "slack_min": 146,
+     "drive_min": 11,
+     "late": false
+    },
+    {
+     "ref": "N3",
+     "name": "Dublin Road",
+     "priority": 1,
+     "status": "GO",
+     "km": 56.0,
+     "start": "22:53",
+     "end": "01:41",
+     "ice_onset": "02:00",
+     "slack_min": 18,
+     "drive_min": 19,
+     "late": false
     },
     {
      "ref": "N54",
@@ -214,24 +164,204 @@
      "priority": 1,
      "status": "GO",
      "km": 9.1,
-     "start": "00:35",
-     "end": "01:02",
+     "start": "02:02",
+     "end": "02:29",
      "ice_onset": "03:00",
-     "slack_min": 117,
-     "drive_min": 37,
+     "slack_min": 30,
+     "drive_min": 21,
      "late": false
     },
     {
-     "ref": "R188",
-     "name": "Cootehill Road",
+     "ref": "R212",
+     "name": "Dublin Road",
      "priority": 2,
      "status": "GO",
-     "km": 23.4,
-     "start": "01:16",
-     "end": "02:26",
+     "km": 17.3,
+     "start": "02:38",
+     "end": "03:30",
      "ice_onset": "03:00",
-     "slack_min": 33,
-     "drive_min": 14,
+     "slack_min": -31,
+     "drive_min": 8,
+     "late": true
+    }
+   ]
+  },
+  {
+   "truck": 4,
+   "leaves_yard": "21:15",
+   "leave_now": true,
+   "finish": "21:58",
+   "km": 5.0,
+   "run_min": 73,
+   "stops": [
+    {
+     "ref": "R190",
+     "name": "Ballybay Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 5.0,
+     "start": "21:43",
+     "end": "21:58",
+     "ice_onset": "20:00",
+     "slack_min": -119,
+     "drive_min": 28,
+     "late": true
+    }
+   ]
+  },
+  {
+   "truck": 5,
+   "leaves_yard": "21:15",
+   "leave_now": true,
+   "finish": "23:33",
+   "km": 37.1,
+   "run_min": 169,
+   "stops": [
+    {
+     "ref": "R194",
+     "name": "Granard Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 37.1,
+     "start": "21:42",
+     "end": "23:33",
+     "ice_onset": "22:00",
+     "slack_min": -94,
+     "drive_min": 27,
+     "late": true
+    }
+   ]
+  },
+  {
+   "truck": 6,
+   "leaves_yard": "21:15",
+   "leave_now": true,
+   "finish": "02:47",
+   "km": 66.7,
+   "run_min": 362,
+   "stops": [
+    {
+     "ref": "R200",
+     "name": "Bellavally Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 24.8,
+     "start": "22:06",
+     "end": "23:20",
+     "ice_onset": "00:00",
+     "slack_min": 39,
+     "drive_min": 51,
+     "late": false
+    },
+    {
+     "ref": "R205",
+     "name": "Ballinamore Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 13.1,
+     "start": "23:44",
+     "end": "00:23",
+     "ice_onset": "01:00",
+     "slack_min": 36,
+     "drive_min": 24,
+     "late": false
+    },
+    {
+     "ref": "R191",
+     "name": "Bailieborough Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 28.8,
+     "start": "01:20",
+     "end": "02:47",
+     "ice_onset": "03:00",
+     "slack_min": 12,
+     "drive_min": 57,
+     "late": true
+    }
+   ]
+  },
+  {
+   "truck": 7,
+   "leaves_yard": "21:15",
+   "leave_now": true,
+   "finish": "02:43",
+   "km": 58.3,
+   "run_min": 358,
+   "stops": [
+    {
+     "ref": "R206",
+     "name": "Blacklion Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 15.7,
+     "start": "22:13",
+     "end": "23:00",
+     "ice_onset": "00:00",
+     "slack_min": 59,
+     "drive_min": 59,
+     "late": false
+    },
+    {
+     "ref": "R199",
+     "name": "Newtown Gore Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 16.3,
+     "start": "23:45",
+     "end": "00:34",
+     "ice_onset": "01:00",
+     "slack_min": 25,
+     "drive_min": 45,
+     "late": false
+    },
+    {
+     "ref": "R178",
+     "name": "Bailieborough Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 26.3,
+     "start": "01:24",
+     "end": "02:43",
+     "ice_onset": "03:00",
+     "slack_min": 16,
+     "drive_min": 50,
+     "late": false
+    }
+   ]
+  },
+  {
+   "truck": 8,
+   "leaves_yard": "21:15",
+   "leave_now": true,
+   "finish": "02:45",
+   "km": 56.1,
+   "run_min": 361,
+   "stops": [
+    {
+     "ref": "R162",
+     "name": "Shercock Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 18.1,
+     "start": "21:57",
+     "end": "22:51",
+     "ice_onset": "01:00",
+     "slack_min": 128,
+     "drive_min": 42,
+     "late": false
+    },
+    {
+     "ref": "R201",
+     "name": "Drumlane Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 18.0,
+     "start": "23:47",
+     "end": "00:41",
+     "ice_onset": "01:00",
+     "slack_min": 18,
+     "drive_min": 56,
      "late": false
     },
     {
@@ -240,231 +370,12 @@
      "priority": 2,
      "status": "GO",
      "km": 7.1,
-     "start": "02:46",
-     "end": "03:07",
+     "start": "00:55",
+     "end": "01:16",
      "ice_onset": "03:00",
-     "slack_min": -8,
-     "drive_min": 19,
-     "late": true
-    }
-   ]
-  },
-  {
-   "truck": 5,
-   "leaves_yard": "21:30",
-   "leave_now": true,
-   "finish": "02:56",
-   "km": 78.7,
-   "run_min": 356,
-   "stops": [
-    {
-     "ref": "R154",
-     "name": "Ballinagh Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 25.1,
-     "start": "21:46",
-     "end": "23:02",
-     "ice_onset": "18:00",
-     "slack_min": -303,
-     "drive_min": 17,
-     "late": true
-    },
-    {
-     "ref": "R205",
-     "name": "Ballinamore Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 13.1,
-     "start": "23:42",
-     "end": "00:21",
-     "ice_onset": "18:00",
-     "slack_min": -382,
-     "drive_min": 40,
-     "late": true
-    },
-    {
-     "ref": "R200",
-     "name": "Bellavally Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 24.8,
-     "start": "00:45",
-     "end": "01:59",
-     "ice_onset": "03:00",
-     "slack_min": 60,
-     "drive_min": 24,
+     "slack_min": 103,
+     "drive_min": 13,
      "late": false
-    },
-    {
-     "ref": "R206",
-     "name": "Blacklion Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 15.7,
-     "start": "02:08",
-     "end": "02:56",
-     "ice_onset": "04:00",
-     "slack_min": 63,
-     "drive_min": 9,
-     "late": false
-    }
-   ]
-  },
-  {
-   "truck": 6,
-   "leaves_yard": "21:30",
-   "leave_now": true,
-   "finish": "01:31",
-   "km": 55.2,
-   "run_min": 271,
-   "stops": [
-    {
-     "ref": "R162",
-     "name": "Shercock Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 18.1,
-     "start": "22:12",
-     "end": "23:06",
-     "ice_onset": "18:00",
-     "slack_min": -307,
-     "drive_min": 42,
-     "late": true
-    },
-    {
-     "ref": "R194",
-     "name": "Granard Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 37.1,
-     "start": "23:40",
-     "end": "01:31",
-     "ice_onset": "19:00",
-     "slack_min": -392,
-     "drive_min": 34,
-     "late": true
-    }
-   ]
-  },
-  {
-   "truck": 7,
-   "leaves_yard": "21:30",
-   "leave_now": true,
-   "finish": "00:03",
-   "km": 15.5,
-   "run_min": 183,
-   "stops": [
-    {
-     "ref": "R164",
-     "name": "Kells Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 3.2,
-     "start": "22:18",
-     "end": "22:27",
-     "ice_onset": "18:00",
-     "slack_min": -268,
-     "drive_min": 48,
-     "late": true
-    },
-    {
-     "ref": "R192",
-     "name": "Cootehill Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 10.2,
-     "start": "22:54",
-     "end": "23:24",
-     "ice_onset": "18:00",
-     "slack_min": -325,
-     "drive_min": 26,
-     "late": true
-    },
-    {
-     "ref": "R935",
-     "name": "Ballinagh Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 2.1,
-     "start": "23:56",
-     "end": "00:03",
-     "ice_onset": "19:00",
-     "slack_min": -304,
-     "drive_min": 32,
-     "late": true
-    }
-   ]
-  },
-  {
-   "truck": 8,
-   "leaves_yard": "21:30",
-   "leave_now": true,
-   "finish": "01:57",
-   "km": 56.9,
-   "run_min": 297,
-   "stops": [
-    {
-     "ref": "R165",
-     "name": "Bailieborough Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 50.0,
-     "start": "21:59",
-     "end": "00:29",
-     "ice_onset": "18:00",
-     "slack_min": -390,
-     "drive_min": 30,
-     "late": true
-    },
-    {
-     "ref": "R202",
-     "name": "Ballinamore Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 6.9,
-     "start": "01:36",
-     "end": "01:57",
-     "ice_onset": "19:00",
-     "slack_min": -418,
-     "drive_min": 67,
-     "late": true
-    }
-   ]
-  },
-  {
-   "truck": 9,
-   "leaves_yard": "21:30",
-   "leave_now": true,
-   "finish": "02:28",
-   "km": 55.5,
-   "run_min": 329,
-   "stops": [
-    {
-     "ref": "R178",
-     "name": "Bailieborough Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 26.3,
-     "start": "22:03",
-     "end": "23:22",
-     "ice_onset": "18:00",
-     "slack_min": -323,
-     "drive_min": 34,
-     "late": true
-    },
-    {
-     "ref": "R199",
-     "name": "Newtown Gore Road",
-     "priority": 2,
-     "status": "GO",
-     "km": 16.3,
-     "start": "00:12",
-     "end": "01:01",
-     "ice_onset": "19:00",
-     "slack_min": -362,
-     "drive_min": 50,
-     "late": true
     },
     {
      "ref": "R207",
@@ -472,11 +383,86 @@
      "priority": 2,
      "status": "GO",
      "km": 12.9,
-     "start": "01:50",
-     "end": "02:28",
+     "start": "02:06",
+     "end": "02:45",
      "ice_onset": "03:00",
-     "slack_min": 31,
-     "drive_min": 48,
+     "slack_min": 14,
+     "drive_min": 50,
+     "late": true
+    }
+   ]
+  },
+  {
+   "truck": 9,
+   "leaves_yard": "21:30",
+   "leave_now": false,
+   "finish": "02:31",
+   "km": 64.0,
+   "run_min": 331,
+   "stops": [
+    {
+     "ref": "R935",
+     "name": "Ballinagh Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 2.1,
+     "start": "21:32",
+     "end": "21:38",
+     "ice_onset": "01:00",
+     "slack_min": 201,
+     "drive_min": 3,
+     "late": false
+    },
+    {
+     "ref": "R154",
+     "name": "Ballinagh Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 25.1,
+     "start": "21:53",
+     "end": "23:08",
+     "ice_onset": "02:00",
+     "slack_min": 171,
+     "drive_min": 14,
+     "late": false
+    },
+    {
+     "ref": "R188",
+     "name": "Cootehill Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 23.4,
+     "start": "23:34",
+     "end": "00:44",
+     "ice_onset": "02:00",
+     "slack_min": 75,
+     "drive_min": 26,
+     "late": false
+    },
+    {
+     "ref": "R164",
+     "name": "Kells Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 3.2,
+     "start": "01:24",
+     "end": "01:34",
+     "ice_onset": "03:00",
+     "slack_min": 85,
+     "drive_min": 40,
+     "late": false
+    },
+    {
+     "ref": "R192",
+     "name": "Cootehill Road",
+     "priority": 2,
+     "status": "GO",
+     "km": 10.2,
+     "start": "02:00",
+     "end": "02:31",
+     "ice_onset": "03:00",
+     "slack_min": 28,
+     "drive_min": 26,
      "late": false
     }
    ]
@@ -487,20 +473,20 @@
   "n_routes": 26,
   "n_go": 26,
   "n_marginal": 0,
-  "n_review": 0,
+  "n_review": 3,
   "trucks_used": 9,
   "trucks_available": 9,
-  "n_late": 21,
-  "first_departure": "21:30",
-  "first_route": "N87",
-  "coldest_route": "R935",
-  "coldest_ts": -4.3,
+  "n_late": 7,
+  "first_departure": "21:15",
+  "first_route": "N55",
+  "coldest_route": "R178",
+  "coldest_ts": -0.4,
   "confidence": "HIGH"
  },
  "briefing": {
-  "text": "Hello Duty Engineer. Recommendation: GRIT TONIGHT. 26 of 26 routes are forecast to reach icy-road conditions. First truck leaves the yard at 21:30 and starts on N87. Coldest route is R935 with a forecast road surface minimum of -4.3 C. Even with all 9 trucks, 21 routes cannot be finished before ice is forecast, so Priority 1 should go first. Confidence is HIGH: the rules engine and the trained model agree on most routes. As always, you have the final say.",
-  "source": "template",
-  "detail": "template fallback (LLM call failed: HTTPError (HTTP 503))"
+  "text": "Hi there, Duty Engineer. The call for tonight is GRIT TONIGHT, which means all 26 routes need to be treated. We are using all 9 of our available trucks to get the job done. The first truck leaves at 21:15 on the N55. The coldest road tonight will be the R178, dropping to a surface temperature of -0.4 degrees. Just a heads up that 7 routes are running late, but our confidence in the plan is HIGH. As always, you have the final say.",
+  "source": "llm",
+  "detail": "gemini-3.5-flash-lite"
  },
  "routes": [
   {
@@ -512,92 +498,92 @@
    "elev_mean_m": 94,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.97,
+   "model_prob": 0.8,
    "review": false,
-   "surface_min_c": -0.8,
-   "air_min_c": -0.8,
-   "precip_mm": 0.1,
-   "ice_onset": "19:00",
-   "depart": "21:41",
-   "depart_is_now": true,
-   "truck": 2,
-   "treat_end": "00:29",
-   "slack_min": -330,
+   "surface_min_c": 0.5,
+   "air_min_c": 0.7,
+   "precip_mm": 0.3,
+   "ice_onset": "02:00",
+   "depart": "22:53",
+   "depart_is_now": false,
+   "truck": 3,
+   "treat_end": "01:41",
+   "slack_min": 18,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 1.8,
-     "air_c": 2.0
+     "surface_c": 2.9,
+     "air_c": 2.9
     },
     {
      "t": "19:00",
-     "surface_c": 0.8,
-     "air_c": 1.4
+     "surface_c": 2.7,
+     "air_c": 2.7
     },
     {
      "t": "20:00",
-     "surface_c": 1.3,
-     "air_c": 1.5
+     "surface_c": 2.1,
+     "air_c": 2.1
     },
     {
      "t": "21:00",
-     "surface_c": 1.1,
-     "air_c": 1.1
+     "surface_c": 2.3,
+     "air_c": 2.3
     },
     {
      "t": "22:00",
-     "surface_c": 1.2,
-     "air_c": 1.2
+     "surface_c": 2.2,
+     "air_c": 2.2
     },
     {
      "t": "23:00",
-     "surface_c": 1.1,
-     "air_c": 1.1
+     "surface_c": 2.9,
+     "air_c": 2.9
     },
     {
      "t": "00:00",
-     "surface_c": 1.6,
-     "air_c": 1.7
+     "surface_c": 2.5,
+     "air_c": 2.5
     },
     {
      "t": "01:00",
-     "surface_c": 1.8,
-     "air_c": 1.8
+     "surface_c": 1.1,
+     "air_c": 1.3
     },
     {
      "t": "02:00",
-     "surface_c": 1.6,
-     "air_c": 1.6
+     "surface_c": 0.5,
+     "air_c": 1.0
     },
     {
      "t": "03:00",
-     "surface_c": -0.8,
-     "air_c": -0.8
+     "surface_c": 0.6,
+     "air_c": 0.7
     },
     {
      "t": "04:00",
-     "surface_c": -0.5,
-     "air_c": -0.5
+     "surface_c": 1.4,
+     "air_c": 1.4
     },
     {
      "t": "05:00",
-     "surface_c": -0.5,
-     "air_c": -0.5
+     "surface_c": 1.5,
+     "air_c": 1.5
     },
     {
      "t": "06:00",
-     "surface_c": 0.6,
-     "air_c": 0.6
+     "surface_c": 2.0,
+     "air_c": 2.0
     },
     {
      "t": "07:00",
-     "surface_c": 0.0,
-     "air_c": 0.0
+     "surface_c": 2.0,
+     "air_c": 2.0
     },
     {
      "t": "08:00",
-     "surface_c": -0.5,
-     "air_c": -0.4
+     "surface_c": 2.9,
+     "air_c": 2.9
     }
    ]
   },
@@ -610,92 +596,92 @@
    "elev_mean_m": 61,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.97,
+   "model_prob": 0.52,
    "review": false,
-   "surface_min_c": -1.3,
-   "air_min_c": -1.0,
+   "surface_min_c": 0.7,
+   "air_min_c": 1.3,
    "precip_mm": 0.3,
    "ice_onset": "03:00",
-   "depart": "00:35",
+   "depart": "02:02",
    "depart_is_now": false,
-   "truck": 4,
-   "treat_end": "01:02",
-   "slack_min": 117,
+   "truck": 3,
+   "treat_end": "02:29",
+   "slack_min": 30,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 2.0,
-     "air_c": 2.2
+     "surface_c": 3.1,
+     "air_c": 3.1
     },
     {
      "t": "19:00",
-     "surface_c": 1.1,
-     "air_c": 1.3
+     "surface_c": 2.7,
+     "air_c": 2.7
     },
     {
      "t": "20:00",
-     "surface_c": 1.4,
-     "air_c": 1.9
+     "surface_c": 2.6,
+     "air_c": 2.7
     },
     {
      "t": "21:00",
-     "surface_c": 1.5,
-     "air_c": 1.5
+     "surface_c": 2.2,
+     "air_c": 2.2
     },
     {
      "t": "22:00",
-     "surface_c": 1.7,
-     "air_c": 1.7
+     "surface_c": 3.2,
+     "air_c": 3.2
     },
     {
      "t": "23:00",
-     "surface_c": 1.7,
-     "air_c": 1.7
+     "surface_c": 3.2,
+     "air_c": 3.2
     },
     {
      "t": "00:00",
-     "surface_c": 1.3,
-     "air_c": 1.3
+     "surface_c": 2.4,
+     "air_c": 2.4
     },
     {
      "t": "01:00",
+     "surface_c": 0.7,
+     "air_c": 1.3
+    },
+    {
+     "t": "02:00",
+     "surface_c": 2.2,
+     "air_c": 2.2
+    },
+    {
+     "t": "03:00",
+     "surface_c": 0.8,
+     "air_c": 1.5
+    },
+    {
+     "t": "04:00",
      "surface_c": 1.7,
      "air_c": 1.7
     },
     {
-     "t": "02:00",
-     "surface_c": 1.3,
-     "air_c": 1.3
-    },
-    {
-     "t": "03:00",
-     "surface_c": 0.4,
-     "air_c": 0.4
-    },
-    {
-     "t": "04:00",
-     "surface_c": 1.4,
-     "air_c": 1.4
-    },
-    {
      "t": "05:00",
-     "surface_c": 0.5,
-     "air_c": 0.5
+     "surface_c": 1.9,
+     "air_c": 1.9
     },
     {
      "t": "06:00",
-     "surface_c": 0.8,
-     "air_c": 0.8
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "07:00",
-     "surface_c": 0.2,
-     "air_c": 0.2
+     "surface_c": 2.1,
+     "air_c": 2.8
     },
     {
      "t": "08:00",
-     "surface_c": -1.3,
-     "air_c": -1.0
+     "surface_c": 3.0,
+     "air_c": 3.0
     }
    ]
   },
@@ -708,27 +694,27 @@
    "elev_mean_m": 85,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.98,
+   "model_prob": 0.77,
    "review": false,
-   "surface_min_c": -1.4,
-   "air_min_c": -1.4,
-   "precip_mm": 0.2,
+   "surface_min_c": 0.6,
+   "air_min_c": 1.0,
+   "precip_mm": 0.5,
    "ice_onset": "19:00",
-   "depart": "22:21",
-   "depart_is_now": false,
-   "truck": 3,
-   "treat_end": "23:39",
-   "slack_min": -280,
+   "depart": "21:27",
+   "depart_is_now": true,
+   "truck": 1,
+   "treat_end": "22:46",
+   "slack_min": -227,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 1.1,
-     "air_c": 1.8
+     "surface_c": 2.9,
+     "air_c": 2.9
     },
     {
      "t": "19:00",
-     "surface_c": 0.4,
-     "air_c": 1.1
+     "surface_c": 0.6,
+     "air_c": 1.3
     },
     {
      "t": "20:00",
@@ -737,63 +723,63 @@
     },
     {
      "t": "21:00",
-     "surface_c": 1.2,
-     "air_c": 1.2
+     "surface_c": 2.1,
+     "air_c": 2.2
     },
     {
      "t": "22:00",
-     "surface_c": 1.8,
-     "air_c": 1.8
+     "surface_c": 2.1,
+     "air_c": 2.1
     },
     {
      "t": "23:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "00:00",
+     "surface_c": 2.6,
+     "air_c": 2.6
+    },
+    {
+     "t": "01:00",
+     "surface_c": 0.8,
+     "air_c": 1.6
+    },
+    {
+     "t": "02:00",
+     "surface_c": 1.0,
+     "air_c": 1.0
+    },
+    {
+     "t": "03:00",
+     "surface_c": 1.0,
+     "air_c": 1.1
+    },
+    {
+     "t": "04:00",
      "surface_c": 1.3,
      "air_c": 1.3
     },
     {
-     "t": "01:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
-    },
-    {
-     "t": "02:00",
+     "t": "05:00",
      "surface_c": 1.7,
      "air_c": 1.7
     },
     {
-     "t": "03:00",
-     "surface_c": 0.6,
-     "air_c": 0.6
-    },
-    {
-     "t": "04:00",
-     "surface_c": 0.6,
-     "air_c": 0.6
-    },
-    {
-     "t": "05:00",
-     "surface_c": -1.4,
-     "air_c": -1.4
-    },
-    {
      "t": "06:00",
-     "surface_c": 0.3,
-     "air_c": 0.3
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "07:00",
-     "surface_c": 0.5,
-     "air_c": 0.5
+     "surface_c": 2.0,
+     "air_c": 2.0
     },
     {
      "t": "08:00",
-     "surface_c": -0.3,
-     "air_c": -0.3
+     "surface_c": 2.9,
+     "air_c": 2.9
     }
    ]
   },
@@ -806,92 +792,92 @@
    "elev_mean_m": 69,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.67,
+   "model_prob": 0.81,
    "review": false,
-   "surface_min_c": 0.6,
-   "air_min_c": 0.6,
-   "precip_mm": 1.0,
-   "ice_onset": "18:00",
-   "depart": "22:00",
-   "depart_is_now": true,
-   "truck": 1,
-   "treat_end": "23:25",
-   "slack_min": -326,
+   "surface_min_c": 0.0,
+   "air_min_c": 0.3,
+   "precip_mm": 3.0,
+   "ice_onset": "01:00",
+   "depart": "22:22",
+   "depart_is_now": false,
+   "truck": 2,
+   "treat_end": "23:47",
+   "slack_min": 72,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 0.7,
-     "air_c": 1.6
+     "surface_c": 3.1,
+     "air_c": 3.1
     },
     {
      "t": "19:00",
-     "surface_c": 1.0,
-     "air_c": 1.0
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "20:00",
-     "surface_c": 1.3,
-     "air_c": 1.7
+     "surface_c": 2.1,
+     "air_c": 2.4
     },
     {
      "t": "21:00",
-     "surface_c": 1.6,
-     "air_c": 1.6
+     "surface_c": 2.7,
+     "air_c": 2.7
     },
     {
      "t": "22:00",
-     "surface_c": 1.6,
-     "air_c": 1.6
+     "surface_c": 3.2,
+     "air_c": 3.2
     },
     {
      "t": "23:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "00:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
+     "surface_c": 2.6,
+     "air_c": 3.0
     },
     {
      "t": "01:00",
-     "surface_c": 1.8,
-     "air_c": 1.8
+     "surface_c": 0.0,
+     "air_c": 0.3
     },
     {
      "t": "02:00",
-     "surface_c": 1.8,
-     "air_c": 1.8
+     "surface_c": 2.3,
+     "air_c": 2.3
     },
     {
      "t": "03:00",
-     "surface_c": 1.7,
-     "air_c": 1.7
+     "surface_c": 1.5,
+     "air_c": 1.6
     },
     {
      "t": "04:00",
-     "surface_c": 1.7,
-     "air_c": 1.7
+     "surface_c": 1.5,
+     "air_c": 1.5
     },
     {
      "t": "05:00",
-     "surface_c": 1.0,
-     "air_c": 1.0
+     "surface_c": 2.2,
+     "air_c": 2.2
     },
     {
      "t": "06:00",
-     "surface_c": 0.6,
-     "air_c": 0.6
+     "surface_c": 3.2,
+     "air_c": 3.2
     },
     {
      "t": "07:00",
-     "surface_c": 1.2,
-     "air_c": 1.9
+     "surface_c": 3.0,
+     "air_c": 3.5
     },
     {
      "t": "08:00",
-     "surface_c": 1.4,
-     "air_c": 2.1
+     "surface_c": 3.5,
+     "air_c": 3.5
     }
    ]
   },
@@ -904,92 +890,92 @@
    "elev_mean_m": 90,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.98,
+   "model_prob": 0.8,
    "review": false,
-   "surface_min_c": -1.2,
-   "air_min_c": -1.2,
-   "precip_mm": 0.2,
-   "ice_onset": "18:00",
-   "depart": "21:46",
-   "depart_is_now": true,
-   "truck": 5,
-   "treat_end": "23:02",
-   "slack_min": -303,
+   "surface_min_c": 0.5,
+   "air_min_c": 0.8,
+   "precip_mm": 0.6,
+   "ice_onset": "02:00",
+   "depart": "21:53",
+   "depart_is_now": false,
+   "truck": 9,
+   "treat_end": "23:08",
+   "slack_min": 171,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 1.0,
-     "air_c": 1.7
+     "surface_c": 2.7,
+     "air_c": 2.7
     },
     {
      "t": "19:00",
-     "surface_c": 0.3,
-     "air_c": 1.0
+     "surface_c": 1.7,
+     "air_c": 1.9
     },
     {
      "t": "20:00",
-     "surface_c": 1.3,
-     "air_c": 1.3
+     "surface_c": 1.4,
+     "air_c": 1.5
     },
     {
      "t": "21:00",
-     "surface_c": 1.0,
-     "air_c": 1.0
+     "surface_c": 1.9,
+     "air_c": 2.0
     },
     {
      "t": "22:00",
      "surface_c": 1.8,
-     "air_c": 1.8
+     "air_c": 2.0
     },
     {
      "t": "23:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
+     "surface_c": 2.5,
+     "air_c": 2.5
     },
     {
      "t": "00:00",
-     "surface_c": 1.4,
-     "air_c": 1.4
+     "surface_c": 2.4,
+     "air_c": 2.4
     },
     {
      "t": "01:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
+     "surface_c": 0.8,
+     "air_c": 1.4
     },
     {
      "t": "02:00",
-     "surface_c": 1.7,
-     "air_c": 1.7
+     "surface_c": 0.5,
+     "air_c": 0.8
     },
     {
      "t": "03:00",
-     "surface_c": 0.5,
-     "air_c": 0.5
+     "surface_c": 1.4,
+     "air_c": 1.5
     },
     {
      "t": "04:00",
-     "surface_c": 0.4,
-     "air_c": 0.4
+     "surface_c": 1.2,
+     "air_c": 1.2
     },
     {
      "t": "05:00",
-     "surface_c": -1.2,
-     "air_c": -1.2
+     "surface_c": 1.0,
+     "air_c": 1.4
     },
     {
      "t": "06:00",
-     "surface_c": 0.6,
-     "air_c": 0.6
+     "surface_c": 2.3,
+     "air_c": 2.3
     },
     {
      "t": "07:00",
-     "surface_c": 0.3,
-     "air_c": 0.3
+     "surface_c": 2.0,
+     "air_c": 2.0
     },
     {
      "t": "08:00",
-     "surface_c": -1.1,
-     "air_c": -0.3
+     "surface_c": 2.9,
+     "air_c": 2.9
     }
    ]
   },
@@ -1002,92 +988,92 @@
    "elev_mean_m": 123,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.96,
+   "model_prob": 0.79,
    "review": false,
-   "surface_min_c": -0.8,
-   "air_min_c": -0.8,
-   "precip_mm": 0.5,
-   "ice_onset": "18:00",
-   "depart": "22:12",
+   "surface_min_c": -0.1,
+   "air_min_c": 0.7,
+   "precip_mm": 0.6,
+   "ice_onset": "01:00",
+   "depart": "21:57",
    "depart_is_now": true,
-   "truck": 6,
-   "treat_end": "23:06",
-   "slack_min": -307,
+   "truck": 8,
+   "treat_end": "22:51",
+   "slack_min": 128,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 0.6,
-     "air_c": 1.3
+     "surface_c": 2.5,
+     "air_c": 2.5
     },
     {
      "t": "19:00",
-     "surface_c": 1.2,
-     "air_c": 1.8
+     "surface_c": 2.5,
+     "air_c": 2.7
     },
     {
      "t": "20:00",
-     "surface_c": 0.6,
-     "air_c": 1.0
+     "surface_c": 2.2,
+     "air_c": 2.5
     },
     {
      "t": "21:00",
+     "surface_c": 2.3,
+     "air_c": 2.3
+    },
+    {
+     "t": "22:00",
+     "surface_c": 2.3,
+     "air_c": 2.3
+    },
+    {
+     "t": "23:00",
+     "surface_c": 2.5,
+     "air_c": 2.5
+    },
+    {
+     "t": "00:00",
+     "surface_c": 2.6,
+     "air_c": 2.6
+    },
+    {
+     "t": "01:00",
+     "surface_c": 0.7,
+     "air_c": 1.0
+    },
+    {
+     "t": "02:00",
+     "surface_c": 1.6,
+     "air_c": 1.8
+    },
+    {
+     "t": "03:00",
+     "surface_c": -0.1,
+     "air_c": 0.7
+    },
+    {
+     "t": "04:00",
+     "surface_c": 1.3,
+     "air_c": 1.3
+    },
+    {
+     "t": "05:00",
+     "surface_c": 1.4,
+     "air_c": 1.4
+    },
+    {
+     "t": "06:00",
      "surface_c": 1.5,
      "air_c": 1.5
     },
     {
-     "t": "22:00",
-     "surface_c": 1.4,
-     "air_c": 1.4
-    },
-    {
-     "t": "23:00",
-     "surface_c": 1.3,
-     "air_c": 1.3
-    },
-    {
-     "t": "00:00",
-     "surface_c": 1.3,
-     "air_c": 1.3
-    },
-    {
-     "t": "01:00",
-     "surface_c": 1.4,
-     "air_c": 1.4
-    },
-    {
-     "t": "02:00",
-     "surface_c": 1.3,
-     "air_c": 1.3
-    },
-    {
-     "t": "03:00",
-     "surface_c": -0.3,
-     "air_c": -0.3
-    },
-    {
-     "t": "04:00",
-     "surface_c": -0.3,
-     "air_c": -0.3
-    },
-    {
-     "t": "05:00",
-     "surface_c": -0.8,
-     "air_c": -0.8
-    },
-    {
-     "t": "06:00",
-     "surface_c": -0.1,
-     "air_c": -0.1
-    },
-    {
      "t": "07:00",
-     "surface_c": -0.3,
-     "air_c": -0.3
+     "surface_c": 2.0,
+     "air_c": 2.0
     },
     {
      "t": "08:00",
-     "surface_c": -0.6,
-     "air_c": -0.5
+     "surface_c": 2.3,
+     "air_c": 2.8
     }
    ]
   },
@@ -1100,92 +1086,92 @@
    "elev_mean_m": 140,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.97,
+   "model_prob": 0.81,
    "review": false,
-   "surface_min_c": -1.1,
-   "air_min_c": -0.9,
-   "precip_mm": 0.4,
-   "ice_onset": "18:00",
-   "depart": "22:18",
-   "depart_is_now": true,
-   "truck": 7,
-   "treat_end": "22:27",
-   "slack_min": -268,
+   "surface_min_c": 0.3,
+   "air_min_c": 0.7,
+   "precip_mm": 1.2,
+   "ice_onset": "03:00",
+   "depart": "01:24",
+   "depart_is_now": false,
+   "truck": 9,
+   "treat_end": "01:34",
+   "slack_min": 85,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 0.9,
-     "air_c": 1.5
+     "surface_c": 2.4,
+     "air_c": 2.4
     },
     {
      "t": "19:00",
-     "surface_c": 1.3,
-     "air_c": 1.5
+     "surface_c": 2.3,
+     "air_c": 2.5
     },
     {
      "t": "20:00",
+     "surface_c": 2.6,
+     "air_c": 2.6
+    },
+    {
+     "t": "21:00",
+     "surface_c": 2.0,
+     "air_c": 2.0
+    },
+    {
+     "t": "22:00",
+     "surface_c": 2.3,
+     "air_c": 2.4
+    },
+    {
+     "t": "23:00",
+     "surface_c": 1.7,
+     "air_c": 2.1
+    },
+    {
+     "t": "00:00",
+     "surface_c": 2.5,
+     "air_c": 2.5
+    },
+    {
+     "t": "01:00",
+     "surface_c": 1.6,
+     "air_c": 1.8
+    },
+    {
+     "t": "02:00",
+     "surface_c": 1.1,
+     "air_c": 1.5
+    },
+    {
+     "t": "03:00",
      "surface_c": 0.3,
      "air_c": 0.9
     },
     {
-     "t": "21:00",
-     "surface_c": 1.0,
-     "air_c": 1.0
-    },
-    {
-     "t": "22:00",
-     "surface_c": 1.2,
-     "air_c": 1.2
-    },
-    {
-     "t": "23:00",
-     "surface_c": 1.4,
-     "air_c": 1.4
-    },
-    {
-     "t": "00:00",
-     "surface_c": 1.0,
-     "air_c": 1.0
-    },
-    {
-     "t": "01:00",
-     "surface_c": 0.4,
-     "air_c": 0.4
-    },
-    {
-     "t": "02:00",
-     "surface_c": 0.8,
-     "air_c": 0.8
-    },
-    {
-     "t": "03:00",
-     "surface_c": 0.8,
-     "air_c": 0.8
-    },
-    {
      "t": "04:00",
-     "surface_c": 0.6,
-     "air_c": 0.6
+     "surface_c": 0.5,
+     "air_c": 0.7
     },
     {
      "t": "05:00",
-     "surface_c": -0.8,
-     "air_c": -0.8
+     "surface_c": 1.5,
+     "air_c": 1.5
     },
     {
      "t": "06:00",
-     "surface_c": -0.3,
-     "air_c": -0.3
+     "surface_c": 1.3,
+     "air_c": 1.3
     },
     {
      "t": "07:00",
-     "surface_c": -0.3,
-     "air_c": -0.3
+     "surface_c": 2.0,
+     "air_c": 2.0
     },
     {
      "t": "08:00",
-     "surface_c": -1.1,
-     "air_c": -0.9
+     "surface_c": 2.5,
+     "air_c": 2.6
     }
    ]
   },
@@ -1198,92 +1184,92 @@
    "elev_mean_m": 133,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.99,
+   "model_prob": 0.92,
    "review": false,
-   "surface_min_c": -1.7,
-   "air_min_c": -1.6,
-   "precip_mm": 0.0,
-   "ice_onset": "18:00",
-   "depart": "21:59",
-   "depart_is_now": true,
-   "truck": 8,
-   "treat_end": "00:29",
-   "slack_min": -390,
+   "surface_min_c": -0.3,
+   "air_min_c": 0.1,
+   "precip_mm": 0.4,
+   "ice_onset": "03:00",
+   "depart": "01:17",
+   "depart_is_now": false,
+   "truck": 2,
+   "treat_end": "03:47",
+   "slack_min": -48,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 0.5,
-     "air_c": 0.9
+     "surface_c": 1.9,
+     "air_c": 1.9
     },
     {
      "t": "19:00",
-     "surface_c": 0.7,
-     "air_c": 1.3
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "20:00",
-     "surface_c": -0.2,
-     "air_c": 0.1
+     "surface_c": 1.6,
+     "air_c": 1.7
     },
     {
      "t": "21:00",
-     "surface_c": 0.7,
-     "air_c": 0.7
+     "surface_c": 2.0,
+     "air_c": 2.0
     },
     {
      "t": "22:00",
-     "surface_c": 1.2,
-     "air_c": 1.2
+     "surface_c": 1.7,
+     "air_c": 1.8
     },
     {
      "t": "23:00",
-     "surface_c": 1.6,
-     "air_c": 1.6
+     "surface_c": 2.4,
+     "air_c": 2.4
     },
     {
      "t": "00:00",
-     "surface_c": 1.2,
-     "air_c": 1.2
+     "surface_c": 2.2,
+     "air_c": 2.2
     },
     {
      "t": "01:00",
-     "surface_c": 1.2,
-     "air_c": 1.2
+     "surface_c": 1.5,
+     "air_c": 1.5
     },
     {
      "t": "02:00",
+     "surface_c": 1.1,
+     "air_c": 1.3
+    },
+    {
+     "t": "03:00",
+     "surface_c": -0.3,
+     "air_c": 0.1
+    },
+    {
+     "t": "04:00",
      "surface_c": 1.2,
      "air_c": 1.2
     },
     {
-     "t": "03:00",
-     "surface_c": -0.1,
-     "air_c": -0.1
-    },
-    {
-     "t": "04:00",
-     "surface_c": -0.1,
-     "air_c": -0.1
-    },
-    {
      "t": "05:00",
-     "surface_c": -1.6,
-     "air_c": -1.6
+     "surface_c": 1.2,
+     "air_c": 1.3
     },
     {
      "t": "06:00",
-     "surface_c": 0.1,
-     "air_c": 0.1
+     "surface_c": 1.8,
+     "air_c": 1.8
     },
     {
      "t": "07:00",
-     "surface_c": -0.1,
-     "air_c": -0.1
+     "surface_c": 1.7,
+     "air_c": 1.8
     },
     {
      "t": "08:00",
-     "surface_c": -1.7,
-     "air_c": -0.8
+     "surface_c": 2.5,
+     "air_c": 2.6
     }
    ]
   },
@@ -1296,92 +1282,92 @@
    "elev_mean_m": 138,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.99,
+   "model_prob": 0.92,
    "review": false,
-   "surface_min_c": -1.7,
-   "air_min_c": -1.7,
-   "precip_mm": 0.0,
-   "ice_onset": "18:00",
-   "depart": "22:03",
-   "depart_is_now": true,
-   "truck": 9,
-   "treat_end": "23:22",
-   "slack_min": -323,
+   "surface_min_c": -0.4,
+   "air_min_c": 0.0,
+   "precip_mm": 0.4,
+   "ice_onset": "03:00",
+   "depart": "01:24",
+   "depart_is_now": false,
+   "truck": 7,
+   "treat_end": "02:43",
+   "slack_min": 16,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 0.5,
-     "air_c": 0.8
+     "surface_c": 1.8,
+     "air_c": 1.8
     },
     {
      "t": "19:00",
-     "surface_c": 0.6,
-     "air_c": 1.2
+     "surface_c": 2.5,
+     "air_c": 2.5
     },
     {
      "t": "20:00",
-     "surface_c": -0.3,
-     "air_c": 0.0
+     "surface_c": 1.5,
+     "air_c": 1.6
     },
     {
      "t": "21:00",
-     "surface_c": 0.6,
-     "air_c": 0.6
+     "surface_c": 1.9,
+     "air_c": 1.9
     },
     {
      "t": "22:00",
-     "surface_c": 1.1,
-     "air_c": 1.1
+     "surface_c": 1.7,
+     "air_c": 1.7
     },
     {
      "t": "23:00",
-     "surface_c": 1.5,
-     "air_c": 1.5
+     "surface_c": 2.3,
+     "air_c": 2.3
     },
     {
      "t": "00:00",
-     "surface_c": 1.1,
-     "air_c": 1.1
+     "surface_c": 2.1,
+     "air_c": 2.1
     },
     {
      "t": "01:00",
-     "surface_c": 1.1,
-     "air_c": 1.1
+     "surface_c": 1.4,
+     "air_c": 1.4
     },
     {
      "t": "02:00",
      "surface_c": 1.1,
-     "air_c": 1.1
+     "air_c": 1.2
     },
     {
      "t": "03:00",
-     "surface_c": -0.2,
-     "air_c": -0.2
-    },
-    {
-     "t": "04:00",
-     "surface_c": -0.2,
-     "air_c": -0.2
-    },
-    {
-     "t": "05:00",
-     "surface_c": -1.7,
-     "air_c": -1.7
-    },
-    {
-     "t": "06:00",
-     "surface_c": 0.0,
+     "surface_c": -0.4,
      "air_c": 0.0
     },
     {
+     "t": "04:00",
+     "surface_c": 1.1,
+     "air_c": 1.1
+    },
+    {
+     "t": "05:00",
+     "surface_c": 1.2,
+     "air_c": 1.2
+    },
+    {
+     "t": "06:00",
+     "surface_c": 1.7,
+     "air_c": 1.7
+    },
+    {
      "t": "07:00",
-     "surface_c": -0.2,
-     "air_c": -0.2
+     "surface_c": 1.6,
+     "air_c": 1.7
     },
     {
      "t": "08:00",
-     "surface_c": -1.7,
-     "air_c": -0.9
+     "surface_c": 2.4,
+     "air_c": 2.5
     }
    ]
   },
@@ -1394,92 +1380,92 @@
    "elev_mean_m": 82,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.96,
+   "model_prob": 0.78,
    "review": false,
-   "surface_min_c": -0.7,
-   "air_min_c": -0.7,
-   "precip_mm": 0.1,
-   "ice_onset": "03:00",
-   "depart": "01:16",
+   "surface_min_c": 0.6,
+   "air_min_c": 0.8,
+   "precip_mm": 0.3,
+   "ice_onset": "02:00",
+   "depart": "23:34",
    "depart_is_now": false,
-   "truck": 4,
-   "treat_end": "02:26",
-   "slack_min": 33,
+   "truck": 9,
+   "treat_end": "00:44",
+   "slack_min": 75,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 1.8,
-     "air_c": 2.1
+     "surface_c": 3.0,
+     "air_c": 3.0
     },
     {
      "t": "19:00",
-     "surface_c": 0.8,
-     "air_c": 1.5
+     "surface_c": 2.8,
+     "air_c": 2.8
     },
     {
      "t": "20:00",
-     "surface_c": 1.4,
-     "air_c": 1.6
+     "surface_c": 2.2,
+     "air_c": 2.2
     },
     {
      "t": "21:00",
-     "surface_c": 1.2,
-     "air_c": 1.2
+     "surface_c": 2.3,
+     "air_c": 2.4
     },
     {
      "t": "22:00",
-     "surface_c": 1.3,
-     "air_c": 1.3
+     "surface_c": 2.3,
+     "air_c": 2.3
     },
     {
      "t": "23:00",
-     "surface_c": 1.2,
-     "air_c": 1.2
+     "surface_c": 3.0,
+     "air_c": 3.0
     },
     {
      "t": "00:00",
-     "surface_c": 1.7,
-     "air_c": 1.8
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "01:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
+     "surface_c": 1.2,
+     "air_c": 1.4
     },
     {
      "t": "02:00",
-     "surface_c": 1.7,
-     "air_c": 1.7
+     "surface_c": 0.6,
+     "air_c": 1.1
     },
     {
      "t": "03:00",
-     "surface_c": -0.7,
-     "air_c": -0.7
+     "surface_c": 0.7,
+     "air_c": 0.8
     },
     {
      "t": "04:00",
-     "surface_c": -0.4,
-     "air_c": -0.4
+     "surface_c": 1.5,
+     "air_c": 1.5
     },
     {
      "t": "05:00",
-     "surface_c": -0.4,
-     "air_c": -0.4
+     "surface_c": 1.6,
+     "air_c": 1.6
     },
     {
      "t": "06:00",
-     "surface_c": 0.7,
-     "air_c": 0.7
+     "surface_c": 2.1,
+     "air_c": 2.1
     },
     {
      "t": "07:00",
-     "surface_c": 0.1,
-     "air_c": 0.1
+     "surface_c": 2.1,
+     "air_c": 2.1
     },
     {
      "t": "08:00",
-     "surface_c": -0.5,
-     "air_c": -0.3
+     "surface_c": 3.0,
+     "air_c": 3.0
     }
    ]
   },
@@ -1492,92 +1478,92 @@
    "elev_mean_m": 104,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.99,
+   "model_prob": 0.71,
    "review": false,
-   "surface_min_c": -2.3,
-   "air_min_c": -2.3,
-   "precip_mm": 0.3,
-   "ice_onset": "18:00",
-   "depart": "21:58",
+   "surface_min_c": 0.6,
+   "air_min_c": 0.9,
+   "precip_mm": 1.0,
+   "ice_onset": "20:00",
+   "depart": "21:43",
    "depart_is_now": true,
    "truck": 4,
-   "treat_end": "22:13",
-   "slack_min": -254,
+   "treat_end": "21:58",
+   "slack_min": -119,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": -0.7,
-     "air_c": 0.2
+     "surface_c": 1.8,
+     "air_c": 1.9
     },
     {
      "t": "19:00",
-     "surface_c": 0.6,
-     "air_c": 1.4
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "20:00",
-     "surface_c": 0.7,
-     "air_c": 0.8
+     "surface_c": 1.0,
+     "air_c": 1.6
     },
     {
      "t": "21:00",
-     "surface_c": 1.7,
-     "air_c": 1.7
+     "surface_c": 2.0,
+     "air_c": 2.1
     },
     {
      "t": "22:00",
-     "surface_c": 1.3,
-     "air_c": 1.3
+     "surface_c": 2.1,
+     "air_c": 2.1
     },
     {
      "t": "23:00",
-     "surface_c": 1.3,
-     "air_c": 1.3
+     "surface_c": 3.0,
+     "air_c": 3.0
     },
     {
      "t": "00:00",
-     "surface_c": 1.3,
-     "air_c": 1.3
+     "surface_c": 2.5,
+     "air_c": 2.5
     },
     {
      "t": "01:00",
      "surface_c": 0.6,
-     "air_c": 0.6
+     "air_c": 0.9
     },
     {
      "t": "02:00",
-     "surface_c": 1.3,
-     "air_c": 1.3
+     "surface_c": 1.6,
+     "air_c": 2.0
     },
     {
      "t": "03:00",
-     "surface_c": 0.6,
-     "air_c": 0.6
+     "surface_c": 1.2,
+     "air_c": 1.2
     },
     {
      "t": "04:00",
-     "surface_c": 0.5,
-     "air_c": 0.5
+     "surface_c": 1.1,
+     "air_c": 1.1
     },
     {
      "t": "05:00",
-     "surface_c": 0.6,
-     "air_c": 0.6
+     "surface_c": 1.2,
+     "air_c": 1.3
     },
     {
      "t": "06:00",
-     "surface_c": 0.4,
-     "air_c": 0.4
+     "surface_c": 1.4,
+     "air_c": 1.8
     },
     {
      "t": "07:00",
-     "surface_c": -2.3,
-     "air_c": -2.3
+     "surface_c": 2.3,
+     "air_c": 2.3
     },
     {
      "t": "08:00",
-     "surface_c": -0.8,
-     "air_c": -0.4
+     "surface_c": 3.0,
+     "air_c": 3.0
     }
    ]
   },
@@ -1590,92 +1576,92 @@
    "elev_mean_m": 126,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.99,
+   "model_prob": 0.91,
    "review": false,
-   "surface_min_c": -1.7,
-   "air_min_c": -1.6,
-   "precip_mm": 0.0,
-   "ice_onset": "18:00",
-   "depart": "22:32",
+   "surface_min_c": -0.3,
+   "air_min_c": 0.1,
+   "precip_mm": 0.4,
+   "ice_onset": "03:00",
+   "depart": "01:20",
    "depart_is_now": false,
-   "truck": 4,
-   "treat_end": "23:59",
-   "slack_min": -360,
+   "truck": 6,
+   "treat_end": "02:47",
+   "slack_min": 12,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 0.6,
-     "air_c": 0.9
+     "surface_c": 1.9,
+     "air_c": 1.9
     },
     {
      "t": "19:00",
-     "surface_c": 0.7,
-     "air_c": 1.3
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "20:00",
-     "surface_c": -0.2,
-     "air_c": 0.1
+     "surface_c": 1.6,
+     "air_c": 1.7
     },
     {
      "t": "21:00",
-     "surface_c": 0.7,
-     "air_c": 0.7
+     "surface_c": 2.0,
+     "air_c": 2.0
     },
     {
      "t": "22:00",
-     "surface_c": 1.2,
-     "air_c": 1.2
+     "surface_c": 1.7,
+     "air_c": 1.8
     },
     {
      "t": "23:00",
-     "surface_c": 1.6,
-     "air_c": 1.6
+     "surface_c": 2.4,
+     "air_c": 2.4
     },
     {
      "t": "00:00",
-     "surface_c": 1.2,
-     "air_c": 1.2
+     "surface_c": 2.2,
+     "air_c": 2.2
     },
     {
      "t": "01:00",
-     "surface_c": 1.2,
-     "air_c": 1.2
+     "surface_c": 1.5,
+     "air_c": 1.5
     },
     {
      "t": "02:00",
      "surface_c": 1.2,
-     "air_c": 1.2
+     "air_c": 1.3
     },
     {
      "t": "03:00",
-     "surface_c": -0.1,
-     "air_c": -0.1
-    },
-    {
-     "t": "04:00",
-     "surface_c": -0.1,
-     "air_c": -0.1
-    },
-    {
-     "t": "05:00",
-     "surface_c": -1.6,
-     "air_c": -1.6
-    },
-    {
-     "t": "06:00",
-     "surface_c": 0.1,
+     "surface_c": -0.3,
      "air_c": 0.1
     },
     {
+     "t": "04:00",
+     "surface_c": 1.2,
+     "air_c": 1.2
+    },
+    {
+     "t": "05:00",
+     "surface_c": 1.3,
+     "air_c": 1.3
+    },
+    {
+     "t": "06:00",
+     "surface_c": 1.8,
+     "air_c": 1.8
+    },
+    {
      "t": "07:00",
-     "surface_c": -0.1,
-     "air_c": -0.1
+     "surface_c": 1.7,
+     "air_c": 1.8
     },
     {
      "t": "08:00",
-     "surface_c": -1.7,
-     "air_c": -0.8
+     "surface_c": 2.5,
+     "air_c": 2.6
     }
    ]
   },
@@ -1688,52 +1674,52 @@
    "elev_mean_m": 105,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.98,
+   "model_prob": 0.76,
    "review": false,
-   "surface_min_c": -1.4,
-   "air_min_c": -1.3,
-   "precip_mm": 0.6,
-   "ice_onset": "18:00",
-   "depart": "22:54",
+   "surface_min_c": 0.9,
+   "air_min_c": 0.9,
+   "precip_mm": 0.7,
+   "ice_onset": "03:00",
+   "depart": "02:00",
    "depart_is_now": false,
-   "truck": 7,
-   "treat_end": "23:24",
-   "slack_min": -325,
+   "truck": 9,
+   "treat_end": "02:31",
+   "slack_min": 28,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 0.5,
-     "air_c": 1.1
+     "surface_c": 2.7,
+     "air_c": 2.7
     },
     {
      "t": "19:00",
-     "surface_c": 1.6,
-     "air_c": 2.2
+     "surface_c": 3.0,
+     "air_c": 3.0
     },
     {
      "t": "20:00",
-     "surface_c": 0.8,
-     "air_c": 1.1
+     "surface_c": 2.0,
+     "air_c": 2.5
     },
     {
      "t": "21:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
+     "surface_c": 2.4,
+     "air_c": 2.4
     },
     {
      "t": "22:00",
-     "surface_c": 1.5,
-     "air_c": 1.5
+     "surface_c": 2.5,
+     "air_c": 2.5
     },
     {
      "t": "23:00",
-     "surface_c": 1.5,
-     "air_c": 1.5
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "00:00",
-     "surface_c": 1.2,
-     "air_c": 1.2
+     "surface_c": 2.7,
+     "air_c": 2.7
     },
     {
      "t": "01:00",
@@ -1742,38 +1728,38 @@
     },
     {
      "t": "02:00",
-     "surface_c": 1.0,
-     "air_c": 1.0
+     "surface_c": 1.4,
+     "air_c": 1.9
     },
     {
      "t": "03:00",
-     "surface_c": -1.1,
-     "air_c": -1.1
+     "surface_c": 0.9,
+     "air_c": 0.9
     },
     {
      "t": "04:00",
-     "surface_c": -1.3,
-     "air_c": -1.3
+     "surface_c": 1.2,
+     "air_c": 1.4
     },
     {
      "t": "05:00",
-     "surface_c": -0.3,
-     "air_c": -0.3
+     "surface_c": 1.6,
+     "air_c": 1.6
     },
     {
      "t": "06:00",
-     "surface_c": 0.4,
-     "air_c": 0.4
+     "surface_c": 1.8,
+     "air_c": 1.8
     },
     {
      "t": "07:00",
-     "surface_c": -0.3,
-     "air_c": -0.3
+     "surface_c": 2.1,
+     "air_c": 2.1
     },
     {
      "t": "08:00",
-     "surface_c": -1.4,
-     "air_c": -0.5
+     "surface_c": 2.5,
+     "air_c": 2.5
     }
    ]
   },
@@ -1786,92 +1772,92 @@
    "elev_mean_m": 102,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.94,
+   "model_prob": 0.73,
    "review": false,
-   "surface_min_c": -0.4,
-   "air_min_c": -0.3,
-   "precip_mm": 0.1,
-   "ice_onset": "19:00",
-   "depart": "23:40",
-   "depart_is_now": false,
-   "truck": 6,
-   "treat_end": "01:31",
-   "slack_min": -392,
+   "surface_min_c": 0.5,
+   "air_min_c": 1.1,
+   "precip_mm": 0.4,
+   "ice_onset": "22:00",
+   "depart": "21:42",
+   "depart_is_now": true,
+   "truck": 5,
+   "treat_end": "23:33",
+   "slack_min": -94,
    "hourly": [
     {
      "t": "18:00",
      "surface_c": 1.7,
-     "air_c": 2.2
-    },
-    {
-     "t": "19:00",
-     "surface_c": 0.8,
-     "air_c": 1.4
-    },
-    {
-     "t": "20:00",
-     "surface_c": 0.7,
-     "air_c": 0.7
-    },
-    {
-     "t": "21:00",
-     "surface_c": 1.3,
-     "air_c": 1.3
-    },
-    {
-     "t": "22:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
-    },
-    {
-     "t": "23:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
-    },
-    {
-     "t": "00:00",
-     "surface_c": 1.5,
-     "air_c": 1.5
-    },
-    {
-     "t": "01:00",
-     "surface_c": 1.6,
-     "air_c": 1.6
-    },
-    {
-     "t": "02:00",
-     "surface_c": 1.5,
-     "air_c": 1.5
-    },
-    {
-     "t": "03:00",
-     "surface_c": 1.7,
      "air_c": 1.7
     },
     {
-     "t": "04:00",
+     "t": "19:00",
+     "surface_c": 2.5,
+     "air_c": 2.5
+    },
+    {
+     "t": "20:00",
+     "surface_c": 1.6,
+     "air_c": 1.8
+    },
+    {
+     "t": "21:00",
+     "surface_c": 1.8,
+     "air_c": 2.2
+    },
+    {
+     "t": "22:00",
+     "surface_c": 0.9,
+     "air_c": 1.1
+    },
+    {
+     "t": "23:00",
+     "surface_c": 2.2,
+     "air_c": 2.2
+    },
+    {
+     "t": "00:00",
+     "surface_c": 2.2,
+     "air_c": 2.2
+    },
+    {
+     "t": "01:00",
+     "surface_c": 0.5,
+     "air_c": 1.2
+    },
+    {
+     "t": "02:00",
+     "surface_c": 0.5,
+     "air_c": 1.2
+    },
+    {
+     "t": "03:00",
      "surface_c": 1.5,
      "air_c": 1.5
     },
     {
+     "t": "04:00",
+     "surface_c": 1.4,
+     "air_c": 1.4
+    },
+    {
      "t": "05:00",
-     "surface_c": 0.1,
-     "air_c": 0.1
+     "surface_c": 1.5,
+     "air_c": 1.5
     },
     {
      "t": "06:00",
-     "surface_c": 0.1,
-     "air_c": 0.1
+     "surface_c": 1.3,
+     "air_c": 1.6
     },
     {
      "t": "07:00",
-     "surface_c": 0.2,
-     "air_c": 0.2
+     "surface_c": 1.8,
+     "air_c": 1.8
     },
     {
      "t": "08:00",
-     "surface_c": -0.4,
-     "air_c": -0.3
+     "surface_c": 2.2,
+     "air_c": 2.6
     }
    ]
   },
@@ -1884,92 +1870,92 @@
    "elev_mean_m": 54,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.97,
+   "model_prob": 0.5,
    "review": false,
-   "surface_min_c": -1.3,
-   "air_min_c": -0.9,
+   "surface_min_c": 0.7,
+   "air_min_c": 1.4,
    "precip_mm": 0.3,
    "ice_onset": "03:00",
-   "depart": "02:46",
+   "depart": "00:55",
    "depart_is_now": false,
-   "truck": 4,
-   "treat_end": "03:07",
-   "slack_min": -8,
+   "truck": 8,
+   "treat_end": "01:16",
+   "slack_min": 103,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 2.1,
-     "air_c": 2.3
+     "surface_c": 3.2,
+     "air_c": 3.2
     },
     {
      "t": "19:00",
-     "surface_c": 1.1,
-     "air_c": 1.4
+     "surface_c": 2.8,
+     "air_c": 2.8
     },
     {
      "t": "20:00",
-     "surface_c": 1.4,
-     "air_c": 2.0
+     "surface_c": 2.7,
+     "air_c": 2.8
     },
     {
      "t": "21:00",
-     "surface_c": 1.6,
-     "air_c": 1.6
+     "surface_c": 2.3,
+     "air_c": 2.3
     },
     {
      "t": "22:00",
-     "surface_c": 1.8,
-     "air_c": 1.8
+     "surface_c": 3.3,
+     "air_c": 3.3
     },
     {
      "t": "23:00",
-     "surface_c": 1.8,
-     "air_c": 1.8
+     "surface_c": 3.3,
+     "air_c": 3.3
     },
     {
      "t": "00:00",
-     "surface_c": 1.3,
-     "air_c": 1.4
+     "surface_c": 2.5,
+     "air_c": 2.5
     },
     {
      "t": "01:00",
+     "surface_c": 0.7,
+     "air_c": 1.4
+    },
+    {
+     "t": "02:00",
+     "surface_c": 2.3,
+     "air_c": 2.3
+    },
+    {
+     "t": "03:00",
+     "surface_c": 0.9,
+     "air_c": 1.6
+    },
+    {
+     "t": "04:00",
      "surface_c": 1.8,
      "air_c": 1.8
     },
     {
-     "t": "02:00",
-     "surface_c": 1.4,
-     "air_c": 1.4
-    },
-    {
-     "t": "03:00",
-     "surface_c": 0.5,
-     "air_c": 0.5
-    },
-    {
-     "t": "04:00",
-     "surface_c": 1.5,
-     "air_c": 1.5
-    },
-    {
      "t": "05:00",
-     "surface_c": 0.6,
-     "air_c": 0.6
+     "surface_c": 2.0,
+     "air_c": 2.0
     },
     {
      "t": "06:00",
-     "surface_c": 0.9,
-     "air_c": 0.9
+     "surface_c": 2.7,
+     "air_c": 2.7
     },
     {
      "t": "07:00",
-     "surface_c": 0.3,
-     "air_c": 0.3
+     "surface_c": 2.2,
+     "air_c": 2.9
     },
     {
      "t": "08:00",
-     "surface_c": -1.3,
-     "air_c": -0.9
+     "surface_c": 3.1,
+     "air_c": 3.1
     }
    ]
   },
@@ -1982,67 +1968,67 @@
    "elev_mean_m": 71,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.99,
+   "model_prob": 0.59,
    "review": false,
-   "surface_min_c": -1.8,
-   "air_min_c": -1.8,
-   "precip_mm": 0.4,
-   "ice_onset": "19:00",
-   "depart": "23:53",
-   "depart_is_now": false,
-   "truck": 1,
-   "treat_end": "01:02",
-   "slack_min": -363,
+   "surface_min_c": 0.5,
+   "air_min_c": 1.3,
+   "precip_mm": 0.8,
+   "ice_onset": "01:00",
+   "depart": "21:25",
+   "depart_is_now": true,
+   "truck": 3,
+   "treat_end": "22:33",
+   "slack_min": 146,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 1.4,
-     "air_c": 2.1
+     "surface_c": 3.3,
+     "air_c": 3.3
     },
     {
      "t": "19:00",
-     "surface_c": 0.6,
-     "air_c": 1.3
+     "surface_c": 2.2,
+     "air_c": 2.3
     },
     {
      "t": "20:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
+     "surface_c": 2.5,
+     "air_c": 2.5
     },
     {
      "t": "21:00",
-     "surface_c": 1.5,
-     "air_c": 1.5
+     "surface_c": 2.4,
+     "air_c": 2.6
     },
     {
      "t": "22:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
+     "surface_c": 3.2,
+     "air_c": 3.2
     },
     {
      "t": "23:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
+     "surface_c": 2.7,
+     "air_c": 2.7
     },
     {
      "t": "00:00",
-     "surface_c": 1.5,
-     "air_c": 1.5
+     "surface_c": 2.9,
+     "air_c": 2.9
     },
     {
      "t": "01:00",
-     "surface_c": 1.8,
-     "air_c": 1.8
+     "surface_c": 0.5,
+     "air_c": 1.3
     },
     {
      "t": "02:00",
-     "surface_c": 2.0,
-     "air_c": 2.0
+     "surface_c": 1.6,
+     "air_c": 1.6
     },
     {
      "t": "03:00",
-     "surface_c": 1.4,
-     "air_c": 1.4
+     "surface_c": 1.3,
+     "air_c": 1.5
     },
     {
      "t": "04:00",
@@ -2051,23 +2037,23 @@
     },
     {
      "t": "05:00",
-     "surface_c": 1.1,
-     "air_c": 1.1
+     "surface_c": 2.5,
+     "air_c": 2.5
     },
     {
      "t": "06:00",
-     "surface_c": 1.3,
-     "air_c": 1.3
+     "surface_c": 2.7,
+     "air_c": 2.7
     },
     {
      "t": "07:00",
-     "surface_c": -0.7,
-     "air_c": -0.3
+     "surface_c": 2.8,
+     "air_c": 2.8
     },
     {
      "t": "08:00",
-     "surface_c": -1.8,
-     "air_c": -1.8
+     "surface_c": 3.4,
+     "air_c": 3.4
     }
    ]
   },
@@ -2080,67 +2066,67 @@
    "elev_mean_m": 62,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.99,
+   "model_prob": 0.57,
    "review": false,
-   "surface_min_c": -1.8,
-   "air_min_c": -1.7,
-   "precip_mm": 0.4,
-   "ice_onset": "19:00",
-   "depart": "00:12",
+   "surface_min_c": 0.5,
+   "air_min_c": 1.4,
+   "precip_mm": 0.8,
+   "ice_onset": "01:00",
+   "depart": "23:45",
    "depart_is_now": false,
-   "truck": 9,
-   "treat_end": "01:01",
-   "slack_min": -362,
+   "truck": 7,
+   "treat_end": "00:34",
+   "slack_min": 25,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 1.5,
-     "air_c": 2.2
+     "surface_c": 3.4,
+     "air_c": 3.4
     },
     {
      "t": "19:00",
-     "surface_c": 0.7,
-     "air_c": 1.4
+     "surface_c": 2.3,
+     "air_c": 2.4
     },
     {
      "t": "20:00",
-     "surface_c": 1.9,
-     "air_c": 2.0
+     "surface_c": 2.5,
+     "air_c": 2.6
     },
     {
      "t": "21:00",
-     "surface_c": 1.6,
-     "air_c": 1.6
+     "surface_c": 2.5,
+     "air_c": 2.7
     },
     {
      "t": "22:00",
-     "surface_c": 2.0,
-     "air_c": 2.0
+     "surface_c": 3.3,
+     "air_c": 3.3
     },
     {
      "t": "23:00",
-     "surface_c": 2.0,
-     "air_c": 2.0
+     "surface_c": 2.8,
+     "air_c": 2.8
     },
     {
      "t": "00:00",
-     "surface_c": 1.6,
-     "air_c": 1.6
+     "surface_c": 3.0,
+     "air_c": 3.0
     },
     {
      "t": "01:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
+     "surface_c": 0.5,
+     "air_c": 1.4
     },
     {
      "t": "02:00",
-     "surface_c": 2.1,
-     "air_c": 2.1
+     "surface_c": 1.6,
+     "air_c": 1.7
     },
     {
      "t": "03:00",
-     "surface_c": 1.5,
-     "air_c": 1.5
+     "surface_c": 1.3,
+     "air_c": 1.6
     },
     {
      "t": "04:00",
@@ -2149,23 +2135,23 @@
     },
     {
      "t": "05:00",
-     "surface_c": 1.2,
-     "air_c": 1.2
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "06:00",
-     "surface_c": 1.4,
-     "air_c": 1.4
+     "surface_c": 2.8,
+     "air_c": 2.8
     },
     {
      "t": "07:00",
-     "surface_c": -0.6,
-     "air_c": -0.2
+     "surface_c": 2.9,
+     "air_c": 2.9
     },
     {
      "t": "08:00",
-     "surface_c": -1.8,
-     "air_c": -1.7
+     "surface_c": 3.5,
+     "air_c": 3.5
     }
    ]
   },
@@ -2178,92 +2164,92 @@
    "elev_mean_m": 163,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.97,
+   "model_prob": 0.76,
    "review": false,
-   "surface_min_c": -1.7,
-   "air_min_c": -1.7,
-   "precip_mm": 2.1,
-   "ice_onset": "03:00",
-   "depart": "00:45",
-   "depart_is_now": false,
-   "truck": 5,
-   "treat_end": "01:59",
-   "slack_min": 60,
+   "surface_min_c": 0.1,
+   "air_min_c": 0.2,
+   "precip_mm": 3.3,
+   "ice_onset": "00:00",
+   "depart": "22:06",
+   "depart_is_now": true,
+   "truck": 6,
+   "treat_end": "23:20",
+   "slack_min": 39,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 0.6,
-     "air_c": 1.2
+     "surface_c": 2.3,
+     "air_c": 2.3
     },
     {
      "t": "19:00",
-     "surface_c": 2.0,
-     "air_c": 2.0
+     "surface_c": 2.4,
+     "air_c": 2.5
     },
     {
      "t": "20:00",
-     "surface_c": 1.5,
-     "air_c": 1.5
+     "surface_c": 2.3,
+     "air_c": 2.3
     },
     {
      "t": "21:00",
-     "surface_c": 2.1,
-     "air_c": 2.1
+     "surface_c": 1.3,
+     "air_c": 1.3
     },
     {
      "t": "22:00",
-     "surface_c": 2.1,
-     "air_c": 2.1
-    },
-    {
-     "t": "23:00",
-     "surface_c": 1.8,
-     "air_c": 1.8
-    },
-    {
-     "t": "00:00",
-     "surface_c": 2.1,
-     "air_c": 2.1
-    },
-    {
-     "t": "01:00",
      "surface_c": 2.0,
      "air_c": 2.0
     },
     {
+     "t": "23:00",
+     "surface_c": 2.7,
+     "air_c": 2.7
+    },
+    {
+     "t": "00:00",
+     "surface_c": 0.1,
+     "air_c": 0.2
+    },
+    {
+     "t": "01:00",
+     "surface_c": 1.9,
+     "air_c": 1.9
+    },
+    {
      "t": "02:00",
-     "surface_c": 1.4,
-     "air_c": 1.4
+     "surface_c": 1.1,
+     "air_c": 1.1
     },
     {
      "t": "03:00",
-     "surface_c": -0.3,
-     "air_c": -0.3
+     "surface_c": 1.3,
+     "air_c": 1.4
     },
     {
      "t": "04:00",
-     "surface_c": -1.3,
-     "air_c": -1.3
+     "surface_c": 1.6,
+     "air_c": 1.6
     },
     {
      "t": "05:00",
-     "surface_c": 0.0,
-     "air_c": 0.0
+     "surface_c": 2.2,
+     "air_c": 2.2
     },
     {
      "t": "06:00",
-     "surface_c": -1.7,
-     "air_c": -1.7
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "07:00",
-     "surface_c": -1.4,
-     "air_c": -1.3
+     "surface_c": 0.3,
+     "air_c": 0.3
     },
     {
      "t": "08:00",
-     "surface_c": -0.5,
-     "air_c": -0.5
+     "surface_c": 1.5,
+     "air_c": 1.5
     }
    ]
   },
@@ -2276,67 +2262,67 @@
    "elev_mean_m": 56,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.99,
+   "model_prob": 0.55,
    "review": false,
-   "surface_min_c": -1.7,
-   "air_min_c": -1.7,
-   "precip_mm": 0.4,
-   "ice_onset": "19:00",
-   "depart": "00:54",
+   "surface_min_c": 0.6,
+   "air_min_c": 1.4,
+   "precip_mm": 0.8,
+   "ice_onset": "01:00",
+   "depart": "23:47",
    "depart_is_now": false,
-   "truck": 2,
-   "treat_end": "01:48",
-   "slack_min": -409,
+   "truck": 8,
+   "treat_end": "00:41",
+   "slack_min": 18,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 1.5,
-     "air_c": 2.2
+     "surface_c": 3.4,
+     "air_c": 3.4
     },
     {
      "t": "19:00",
-     "surface_c": 0.7,
-     "air_c": 1.4
+     "surface_c": 2.3,
+     "air_c": 2.4
     },
     {
      "t": "20:00",
-     "surface_c": 2.0,
-     "air_c": 2.0
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "21:00",
-     "surface_c": 1.6,
-     "air_c": 1.6
+     "surface_c": 2.5,
+     "air_c": 2.7
     },
     {
      "t": "22:00",
-     "surface_c": 2.0,
-     "air_c": 2.0
+     "surface_c": 3.3,
+     "air_c": 3.3
     },
     {
      "t": "23:00",
-     "surface_c": 2.0,
-     "air_c": 2.0
+     "surface_c": 2.8,
+     "air_c": 2.8
     },
     {
      "t": "00:00",
-     "surface_c": 1.6,
-     "air_c": 1.6
+     "surface_c": 3.0,
+     "air_c": 3.0
     },
     {
      "t": "01:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
+     "surface_c": 0.6,
+     "air_c": 1.4
     },
     {
      "t": "02:00",
-     "surface_c": 2.1,
-     "air_c": 2.1
+     "surface_c": 1.7,
+     "air_c": 1.7
     },
     {
      "t": "03:00",
-     "surface_c": 1.5,
-     "air_c": 1.5
+     "surface_c": 1.4,
+     "air_c": 1.6
     },
     {
      "t": "04:00",
@@ -2345,23 +2331,23 @@
     },
     {
      "t": "05:00",
-     "surface_c": 1.2,
-     "air_c": 1.2
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "06:00",
-     "surface_c": 1.4,
-     "air_c": 1.4
+     "surface_c": 2.8,
+     "air_c": 2.8
     },
     {
      "t": "07:00",
-     "surface_c": -0.6,
-     "air_c": -0.2
+     "surface_c": 2.9,
+     "air_c": 2.9
     },
     {
      "t": "08:00",
-     "surface_c": -1.7,
-     "air_c": -1.7
+     "surface_c": 3.5,
+     "air_c": 3.5
     }
    ]
   },
@@ -2374,92 +2360,92 @@
    "elev_mean_m": 85,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.93,
-   "review": false,
-   "surface_min_c": -1.6,
-   "air_min_c": -1.1,
-   "precip_mm": 1.4,
-   "ice_onset": "19:00",
-   "depart": "01:36",
-   "depart_is_now": false,
-   "truck": 8,
-   "treat_end": "01:57",
-   "slack_min": -418,
+   "model_prob": 0.5,
+   "review": true,
+   "surface_min_c": 0.9,
+   "air_min_c": 1.5,
+   "precip_mm": 1.6,
+   "ice_onset": "00:00",
+   "depart": "21:52",
+   "depart_is_now": true,
+   "truck": 2,
+   "treat_end": "22:13",
+   "slack_min": 106,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 1.7,
-     "air_c": 2.5
+     "surface_c": 3.0,
+     "air_c": 3.0
     },
     {
      "t": "19:00",
-     "surface_c": 0.5,
-     "air_c": 0.5
+     "surface_c": 2.4,
+     "air_c": 2.4
     },
     {
      "t": "20:00",
-     "surface_c": 1.6,
-     "air_c": 1.6
+     "surface_c": 2.4,
+     "air_c": 2.4
     },
     {
      "t": "21:00",
-     "surface_c": 1.6,
-     "air_c": 1.6
+     "surface_c": 1.7,
+     "air_c": 1.7
     },
     {
      "t": "22:00",
-     "surface_c": 1.1,
-     "air_c": 1.1
+     "surface_c": 2.9,
+     "air_c": 2.9
     },
     {
      "t": "23:00",
-     "surface_c": 1.8,
-     "air_c": 1.8
+     "surface_c": 2.5,
+     "air_c": 2.5
     },
     {
      "t": "00:00",
-     "surface_c": 1.7,
-     "air_c": 1.7
+     "surface_c": 0.9,
+     "air_c": 1.5
     },
     {
      "t": "01:00",
+     "surface_c": 1.5,
+     "air_c": 1.7
+    },
+    {
+     "t": "02:00",
      "surface_c": 1.8,
      "air_c": 1.8
     },
     {
-     "t": "02:00",
-     "surface_c": 1.7,
-     "air_c": 1.7
+     "t": "03:00",
+     "surface_c": 1.8,
+     "air_c": 1.8
     },
     {
-     "t": "03:00",
+     "t": "04:00",
      "surface_c": 1.6,
      "air_c": 1.6
     },
     {
-     "t": "04:00",
-     "surface_c": 1.3,
-     "air_c": 1.3
-    },
-    {
      "t": "05:00",
-     "surface_c": 0.5,
-     "air_c": 0.5
+     "surface_c": 2.0,
+     "air_c": 2.0
     },
     {
      "t": "06:00",
-     "surface_c": 0.5,
-     "air_c": 0.5
+     "surface_c": 3.1,
+     "air_c": 3.1
     },
     {
      "t": "07:00",
-     "surface_c": -1.6,
-     "air_c": -0.7
+     "surface_c": 2.6,
+     "air_c": 3.2
     },
     {
      "t": "08:00",
-     "surface_c": -1.4,
-     "air_c": -1.1
+     "surface_c": 3.6,
+     "air_c": 3.6
     }
    ]
   },
@@ -2472,37 +2458,37 @@
    "elev_mean_m": 73,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.93,
+   "model_prob": 0.7,
    "review": false,
-   "surface_min_c": -0.8,
-   "air_min_c": -0.5,
-   "precip_mm": 0.2,
-   "ice_onset": "18:00",
-   "depart": "21:51",
-   "depart_is_now": true,
-   "truck": 3,
-   "treat_end": "22:04",
-   "slack_min": -245,
+   "surface_min_c": 0.6,
+   "air_min_c": 1.2,
+   "precip_mm": 2.0,
+   "ice_onset": "01:00",
+   "depart": "00:15",
+   "depart_is_now": false,
+   "truck": 2,
+   "treat_end": "00:28",
+   "slack_min": 31,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 0.9,
-     "air_c": 1.6
+     "surface_c": 3.0,
+     "air_c": 3.0
     },
     {
      "t": "19:00",
-     "surface_c": 1.1,
-     "air_c": 1.2
+     "surface_c": 1.5,
+     "air_c": 1.6
     },
     {
      "t": "20:00",
-     "surface_c": 1.8,
-     "air_c": 1.8
+     "surface_c": 2.5,
+     "air_c": 2.5
     },
     {
      "t": "21:00",
-     "surface_c": 2.0,
-     "air_c": 2.0
+     "surface_c": 2.3,
+     "air_c": 2.3
     },
     {
      "t": "22:00",
@@ -2511,53 +2497,53 @@
     },
     {
      "t": "23:00",
-     "surface_c": 2.1,
-     "air_c": 2.1
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "00:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
+     "surface_c": 3.3,
+     "air_c": 3.3
     },
     {
      "t": "01:00",
-     "surface_c": 2.1,
-     "air_c": 2.1
+     "surface_c": 0.6,
+     "air_c": 1.2
     },
     {
      "t": "02:00",
-     "surface_c": 1.9,
+     "surface_c": 1.8,
      "air_c": 1.9
     },
     {
      "t": "03:00",
+     "surface_c": 1.5,
+     "air_c": 1.5
+    },
+    {
+     "t": "04:00",
      "surface_c": 1.6,
      "air_c": 1.6
     },
     {
-     "t": "04:00",
-     "surface_c": 1.2,
-     "air_c": 1.2
-    },
-    {
      "t": "05:00",
-     "surface_c": -0.1,
-     "air_c": -0.1
+     "surface_c": 2.0,
+     "air_c": 2.0
     },
     {
      "t": "06:00",
-     "surface_c": 0.9,
-     "air_c": 0.9
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "07:00",
-     "surface_c": -0.4,
-     "air_c": -0.4
+     "surface_c": 2.9,
+     "air_c": 2.9
     },
     {
      "t": "08:00",
-     "surface_c": -0.8,
-     "air_c": -0.5
+     "surface_c": 2.7,
+     "air_c": 2.7
     }
    ]
   },
@@ -2570,92 +2556,92 @@
    "elev_mean_m": 63,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.66,
+   "model_prob": 0.8,
    "review": false,
-   "surface_min_c": 0.6,
-   "air_min_c": 0.6,
-   "precip_mm": 1.0,
-   "ice_onset": "18:00",
-   "depart": "23:42",
+   "surface_min_c": 0.1,
+   "air_min_c": 0.3,
+   "precip_mm": 3.0,
+   "ice_onset": "01:00",
+   "depart": "23:44",
    "depart_is_now": false,
-   "truck": 5,
-   "treat_end": "00:21",
-   "slack_min": -382,
+   "truck": 6,
+   "treat_end": "00:23",
+   "slack_min": 36,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 0.7,
-     "air_c": 1.6
+     "surface_c": 3.1,
+     "air_c": 3.1
     },
     {
      "t": "19:00",
-     "surface_c": 1.0,
-     "air_c": 1.0
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "20:00",
-     "surface_c": 1.4,
-     "air_c": 1.7
+     "surface_c": 2.2,
+     "air_c": 2.4
     },
     {
      "t": "21:00",
-     "surface_c": 1.6,
-     "air_c": 1.6
+     "surface_c": 2.7,
+     "air_c": 2.7
     },
     {
      "t": "22:00",
-     "surface_c": 1.6,
-     "air_c": 1.6
+     "surface_c": 3.2,
+     "air_c": 3.2
     },
     {
      "t": "23:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "00:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
+     "surface_c": 2.6,
+     "air_c": 3.0
     },
     {
      "t": "01:00",
-     "surface_c": 1.8,
-     "air_c": 1.8
+     "surface_c": 0.1,
+     "air_c": 0.3
     },
     {
      "t": "02:00",
-     "surface_c": 1.8,
-     "air_c": 1.8
+     "surface_c": 2.3,
+     "air_c": 2.3
     },
     {
      "t": "03:00",
-     "surface_c": 1.7,
-     "air_c": 1.7
+     "surface_c": 1.5,
+     "air_c": 1.6
     },
     {
      "t": "04:00",
-     "surface_c": 1.7,
-     "air_c": 1.7
+     "surface_c": 1.5,
+     "air_c": 1.5
     },
     {
      "t": "05:00",
-     "surface_c": 1.0,
-     "air_c": 1.0
+     "surface_c": 2.2,
+     "air_c": 2.2
     },
     {
      "t": "06:00",
-     "surface_c": 0.6,
-     "air_c": 0.6
+     "surface_c": 3.2,
+     "air_c": 3.2
     },
     {
      "t": "07:00",
-     "surface_c": 1.2,
-     "air_c": 1.9
+     "surface_c": 3.0,
+     "air_c": 3.5
     },
     {
      "t": "08:00",
-     "surface_c": 1.4,
-     "air_c": 2.1
+     "surface_c": 3.5,
+     "air_c": 3.5
     }
    ]
   },
@@ -2668,92 +2654,92 @@
    "elev_mean_m": 108,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.95,
+   "model_prob": 0.64,
    "review": false,
-   "surface_min_c": -1.3,
-   "air_min_c": -1.3,
-   "precip_mm": 2.1,
-   "ice_onset": "04:00",
-   "depart": "02:08",
-   "depart_is_now": false,
-   "truck": 5,
-   "treat_end": "02:56",
-   "slack_min": 63,
+   "surface_min_c": 0.4,
+   "air_min_c": 0.6,
+   "precip_mm": 3.3,
+   "ice_onset": "00:00",
+   "depart": "22:13",
+   "depart_is_now": true,
+   "truck": 7,
+   "treat_end": "23:00",
+   "slack_min": 59,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 1.0,
-     "air_c": 1.6
+     "surface_c": 2.7,
+     "air_c": 2.7
     },
     {
      "t": "19:00",
-     "surface_c": 2.4,
-     "air_c": 2.4
+     "surface_c": 2.7,
+     "air_c": 2.9
     },
     {
      "t": "20:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
+     "surface_c": 2.7,
+     "air_c": 2.7
     },
     {
      "t": "21:00",
-     "surface_c": 2.5,
-     "air_c": 2.5
+     "surface_c": 1.7,
+     "air_c": 1.7
     },
     {
      "t": "22:00",
-     "surface_c": 2.5,
-     "air_c": 2.5
-    },
-    {
-     "t": "23:00",
-     "surface_c": 2.2,
-     "air_c": 2.2
-    },
-    {
-     "t": "00:00",
-     "surface_c": 2.5,
-     "air_c": 2.5
-    },
-    {
-     "t": "01:00",
      "surface_c": 2.4,
      "air_c": 2.4
     },
     {
+     "t": "23:00",
+     "surface_c": 3.1,
+     "air_c": 3.1
+    },
+    {
+     "t": "00:00",
+     "surface_c": 0.4,
+     "air_c": 0.6
+    },
+    {
+     "t": "01:00",
+     "surface_c": 2.3,
+     "air_c": 2.3
+    },
+    {
      "t": "02:00",
-     "surface_c": 1.8,
-     "air_c": 1.8
+     "surface_c": 1.5,
+     "air_c": 1.5
     },
     {
      "t": "03:00",
-     "surface_c": 0.1,
-     "air_c": 0.1
+     "surface_c": 1.7,
+     "air_c": 1.8
     },
     {
      "t": "04:00",
-     "surface_c": -0.9,
-     "air_c": -0.9
+     "surface_c": 2.0,
+     "air_c": 2.0
     },
     {
      "t": "05:00",
-     "surface_c": 0.4,
-     "air_c": 0.4
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "06:00",
-     "surface_c": -1.3,
-     "air_c": -1.3
+     "surface_c": 3.0,
+     "air_c": 3.0
     },
     {
      "t": "07:00",
-     "surface_c": -1.1,
-     "air_c": -0.9
+     "surface_c": 0.7,
+     "air_c": 0.7
     },
     {
      "t": "08:00",
-     "surface_c": -0.1,
-     "air_c": -0.1
+     "surface_c": 1.9,
+     "air_c": 1.9
     }
    ]
   },
@@ -2766,92 +2752,92 @@
    "elev_mean_m": 80,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.88,
-   "review": false,
-   "surface_min_c": -0.7,
-   "air_min_c": -0.7,
-   "precip_mm": 2.9,
+   "model_prob": 0.29,
+   "review": true,
+   "surface_min_c": 0.7,
+   "air_min_c": 1.0,
+   "precip_mm": 8.6,
    "ice_onset": "03:00",
-   "depart": "01:50",
+   "depart": "02:06",
    "depart_is_now": false,
-   "truck": 9,
-   "treat_end": "02:28",
-   "slack_min": 31,
+   "truck": 8,
+   "treat_end": "02:45",
+   "slack_min": 14,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 1.8,
-     "air_c": 2.5
+     "surface_c": 3.3,
+     "air_c": 3.3
     },
     {
      "t": "19:00",
-     "surface_c": 2.0,
-     "air_c": 2.0
+     "surface_c": 2.4,
+     "air_c": 2.4
     },
     {
      "t": "20:00",
-     "surface_c": 1.7,
-     "air_c": 1.7
+     "surface_c": 2.1,
+     "air_c": 2.2
     },
     {
      "t": "21:00",
+     "surface_c": 1.6,
+     "air_c": 1.6
+    },
+    {
+     "t": "22:00",
+     "surface_c": 2.7,
+     "air_c": 2.7
+    },
+    {
+     "t": "23:00",
+     "surface_c": 2.4,
+     "air_c": 2.4
+    },
+    {
+     "t": "00:00",
+     "surface_c": 1.8,
+     "air_c": 2.0
+    },
+    {
+     "t": "01:00",
+     "surface_c": 2.8,
+     "air_c": 2.8
+    },
+    {
+     "t": "02:00",
      "surface_c": 1.9,
      "air_c": 1.9
     },
     {
-     "t": "22:00",
-     "surface_c": 2.3,
-     "air_c": 2.3
-    },
-    {
-     "t": "23:00",
-     "surface_c": 2.2,
-     "air_c": 2.2
-    },
-    {
-     "t": "00:00",
-     "surface_c": 2.1,
-     "air_c": 2.1
-    },
-    {
-     "t": "01:00",
-     "surface_c": 2.3,
-     "air_c": 2.3
-    },
-    {
-     "t": "02:00",
-     "surface_c": 2.2,
-     "air_c": 2.2
-    },
-    {
      "t": "03:00",
-     "surface_c": 0.9,
-     "air_c": 0.9
+     "surface_c": 0.7,
+     "air_c": 1.0
     },
     {
      "t": "04:00",
-     "surface_c": 0.0,
-     "air_c": 0.0
+     "surface_c": 2.4,
+     "air_c": 2.4
     },
     {
      "t": "05:00",
-     "surface_c": 0.1,
-     "air_c": 0.1
+     "surface_c": 2.9,
+     "air_c": 2.9
     },
     {
      "t": "06:00",
-     "surface_c": -0.7,
-     "air_c": -0.7
+     "surface_c": 3.5,
+     "air_c": 3.5
     },
     {
      "t": "07:00",
-     "surface_c": -0.5,
-     "air_c": -0.5
+     "surface_c": 2.0,
+     "air_c": 2.0
     },
     {
      "t": "08:00",
-     "surface_c": -0.0,
-     "air_c": 0.0
+     "surface_c": 3.2,
+     "air_c": 3.2
     }
    ]
   },
@@ -2864,92 +2850,92 @@
    "elev_mean_m": 94,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.95,
+   "model_prob": 0.71,
    "review": false,
-   "surface_min_c": -1.6,
-   "air_min_c": -0.6,
-   "precip_mm": 0.1,
-   "ice_onset": "19:00",
-   "depart": "23:58",
+   "surface_min_c": 0.8,
+   "air_min_c": 1.1,
+   "precip_mm": 0.3,
+   "ice_onset": "03:00",
+   "depart": "02:38",
    "depart_is_now": false,
    "truck": 3,
-   "treat_end": "00:50",
-   "slack_min": -351,
+   "treat_end": "03:30",
+   "slack_min": -31,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 1.6,
-     "air_c": 1.8
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "19:00",
-     "surface_c": 0.4,
-     "air_c": 1.1
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "20:00",
-     "surface_c": 1.2,
-     "air_c": 1.5
+     "surface_c": 1.9,
+     "air_c": 1.9
     },
     {
      "t": "21:00",
-     "surface_c": 0.9,
-     "air_c": 0.9
+     "surface_c": 2.2,
+     "air_c": 2.2
     },
     {
      "t": "22:00",
-     "surface_c": 1.2,
-     "air_c": 1.2
+     "surface_c": 2.3,
+     "air_c": 2.3
     },
     {
      "t": "23:00",
-     "surface_c": 1.5,
-     "air_c": 1.5
+     "surface_c": 2.8,
+     "air_c": 2.8
     },
     {
      "t": "00:00",
-     "surface_c": 1.3,
-     "air_c": 1.4
+     "surface_c": 2.5,
+     "air_c": 2.5
     },
     {
      "t": "01:00",
-     "surface_c": 1.7,
-     "air_c": 1.7
+     "surface_c": 1.2,
+     "air_c": 1.8
     },
     {
      "t": "02:00",
+     "surface_c": 1.1,
+     "air_c": 1.1
+    },
+    {
+     "t": "03:00",
+     "surface_c": 0.8,
+     "air_c": 1.1
+    },
+    {
+     "t": "04:00",
      "surface_c": 1.3,
      "air_c": 1.3
     },
     {
-     "t": "03:00",
-     "surface_c": 0.1,
-     "air_c": 0.1
-    },
-    {
-     "t": "04:00",
-     "surface_c": 0.4,
-     "air_c": 0.4
-    },
-    {
      "t": "05:00",
-     "surface_c": 0.1,
-     "air_c": 0.1
+     "surface_c": 0.9,
+     "air_c": 1.1
     },
     {
      "t": "06:00",
-     "surface_c": 0.6,
-     "air_c": 0.6
+     "surface_c": 2.2,
+     "air_c": 2.2
     },
     {
      "t": "07:00",
-     "surface_c": -0.0,
-     "air_c": -0.0
+     "surface_c": 2.2,
+     "air_c": 2.2
     },
     {
      "t": "08:00",
-     "surface_c": -1.6,
-     "air_c": -0.6
+     "surface_c": 2.8,
+     "air_c": 2.8
     }
    ]
   },
@@ -2961,68 +2947,68 @@
    "length_km": 2.1,
    "elev_mean_m": 82,
    "status": "GO",
-   "rules_status": "GO",
-   "model_prob": 1.0,
-   "review": false,
-   "surface_min_c": -4.3,
-   "air_min_c": -3.1,
+   "rules_status": "MARGINAL",
+   "model_prob": 0.69,
+   "review": true,
+   "surface_min_c": 0.5,
+   "air_min_c": 1.2,
    "precip_mm": 0.2,
-   "ice_onset": "19:00",
-   "depart": "23:56",
+   "ice_onset": "01:00",
+   "depart": "21:32",
    "depart_is_now": false,
-   "truck": 7,
-   "treat_end": "00:03",
-   "slack_min": -304,
+   "truck": 9,
+   "treat_end": "21:38",
+   "slack_min": 201,
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 1.9,
-     "air_c": 2.0
+     "surface_c": 2.8,
+     "air_c": 2.8
     },
     {
      "t": "19:00",
-     "surface_c": 0.3,
-     "air_c": 1.1
+     "surface_c": 2.1,
+     "air_c": 2.1
     },
     {
      "t": "20:00",
-     "surface_c": 1.6,
-     "air_c": 1.6
+     "surface_c": 2.3,
+     "air_c": 2.3
     },
     {
      "t": "21:00",
-     "surface_c": 1.2,
-     "air_c": 1.2
+     "surface_c": 2.2,
+     "air_c": 2.3
     },
     {
      "t": "22:00",
-     "surface_c": 1.3,
-     "air_c": 1.3
+     "surface_c": 2.1,
+     "air_c": 2.1
     },
     {
      "t": "23:00",
-     "surface_c": 1.7,
-     "air_c": 1.7
+     "surface_c": 2.8,
+     "air_c": 2.8
     },
     {
      "t": "00:00",
-     "surface_c": 1.1,
-     "air_c": 1.1
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "01:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
+     "surface_c": 0.5,
+     "air_c": 1.3
     },
     {
      "t": "02:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
+     "surface_c": 1.5,
+     "air_c": 1.5
     },
     {
      "t": "03:00",
-     "surface_c": 0.5,
-     "air_c": 0.5
+     "surface_c": 1.3,
+     "air_c": 1.3
     },
     {
      "t": "04:00",
@@ -3031,23 +3017,23 @@
     },
     {
      "t": "05:00",
-     "surface_c": 0.3,
-     "air_c": 0.3
+     "surface_c": 1.4,
+     "air_c": 1.4
     },
     {
      "t": "06:00",
-     "surface_c": 1.0,
-     "air_c": 1.0
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "07:00",
-     "surface_c": 0.5,
-     "air_c": 0.5
+     "surface_c": 2.3,
+     "air_c": 2.3
     },
     {
      "t": "08:00",
-     "surface_c": -4.3,
-     "air_c": -3.1
+     "surface_c": 2.9,
+     "air_c": 2.9
     }
    ]
   },
@@ -3059,13 +3045,13 @@
    "length_km": 2.8,
    "elev_mean_m": 35,
    "status": "GO",
-   "rules_status": "GO",
-   "model_prob": 0.92,
-   "review": false,
-   "surface_min_c": -0.4,
-   "air_min_c": -0.2,
-   "precip_mm": 0.4,
-   "ice_onset": "05:00",
+   "rules_status": "MARGINAL",
+   "model_prob": 0.59,
+   "review": true,
+   "surface_min_c": 0.9,
+   "air_min_c": 1.4,
+   "precip_mm": 1.2,
+   "ice_onset": "03:00",
    "depart": null,
    "depart_is_now": false,
    "truck": null,
@@ -3074,78 +3060,78 @@
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 1.6,
-     "air_c": 2.2
+     "surface_c": 3.1,
+     "air_c": 3.1
     },
     {
      "t": "19:00",
-     "surface_c": 2.0,
-     "air_c": 2.2
+     "surface_c": 3.0,
+     "air_c": 3.2
     },
     {
      "t": "20:00",
-     "surface_c": 1.0,
-     "air_c": 1.6
+     "surface_c": 3.3,
+     "air_c": 3.3
     },
     {
      "t": "21:00",
-     "surface_c": 1.7,
-     "air_c": 1.7
+     "surface_c": 2.7,
+     "air_c": 2.7
     },
     {
      "t": "22:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
+     "surface_c": 3.0,
+     "air_c": 3.1
     },
     {
      "t": "23:00",
-     "surface_c": 2.1,
-     "air_c": 2.1
+     "surface_c": 2.4,
+     "air_c": 2.8
     },
     {
      "t": "00:00",
-     "surface_c": 1.7,
-     "air_c": 1.7
+     "surface_c": 3.2,
+     "air_c": 3.2
     },
     {
      "t": "01:00",
-     "surface_c": 1.1,
-     "air_c": 1.1
+     "surface_c": 2.2,
+     "air_c": 2.5
     },
     {
      "t": "02:00",
-     "surface_c": 1.5,
-     "air_c": 1.5
+     "surface_c": 1.8,
+     "air_c": 2.2
     },
     {
      "t": "03:00",
-     "surface_c": 1.5,
-     "air_c": 1.5
+     "surface_c": 0.9,
+     "air_c": 1.6
     },
     {
      "t": "04:00",
-     "surface_c": 1.3,
-     "air_c": 1.3
+     "surface_c": 1.2,
+     "air_c": 1.4
     },
     {
      "t": "05:00",
-     "surface_c": -0.1,
-     "air_c": -0.1
+     "surface_c": 2.2,
+     "air_c": 2.2
     },
     {
      "t": "06:00",
-     "surface_c": 0.4,
-     "air_c": 0.4
+     "surface_c": 2.0,
+     "air_c": 2.0
     },
     {
      "t": "07:00",
-     "surface_c": 0.4,
-     "air_c": 0.4
+     "surface_c": 2.7,
+     "air_c": 2.7
     },
     {
      "t": "08:00",
-     "surface_c": -0.4,
-     "air_c": -0.2
+     "surface_c": 3.2,
+     "air_c": 3.3
     }
    ]
   },
@@ -3158,12 +3144,12 @@
    "elev_mean_m": 114,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.96,
+   "model_prob": 0.78,
    "review": false,
-   "surface_min_c": -0.7,
-   "air_min_c": -0.7,
-   "precip_mm": 0.5,
-   "ice_onset": "18:00",
+   "surface_min_c": -0.1,
+   "air_min_c": 0.8,
+   "precip_mm": 0.6,
+   "ice_onset": "01:00",
    "depart": null,
    "depart_is_now": false,
    "truck": null,
@@ -3172,78 +3158,78 @@
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 0.6,
-     "air_c": 1.4
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "19:00",
-     "surface_c": 1.2,
-     "air_c": 1.9
+     "surface_c": 2.6,
+     "air_c": 2.8
     },
     {
      "t": "20:00",
+     "surface_c": 2.3,
+     "air_c": 2.6
+    },
+    {
+     "t": "21:00",
+     "surface_c": 2.3,
+     "air_c": 2.4
+    },
+    {
+     "t": "22:00",
+     "surface_c": 2.3,
+     "air_c": 2.4
+    },
+    {
+     "t": "23:00",
+     "surface_c": 2.5,
+     "air_c": 2.6
+    },
+    {
+     "t": "00:00",
+     "surface_c": 2.7,
+     "air_c": 2.7
+    },
+    {
+     "t": "01:00",
      "surface_c": 0.7,
      "air_c": 1.1
     },
     {
-     "t": "21:00",
+     "t": "02:00",
      "surface_c": 1.6,
-     "air_c": 1.6
+     "air_c": 1.9
     },
     {
-     "t": "22:00",
-     "surface_c": 1.5,
-     "air_c": 1.5
+     "t": "03:00",
+     "surface_c": -0.1,
+     "air_c": 0.8
     },
     {
-     "t": "23:00",
-     "surface_c": 1.4,
-     "air_c": 1.4
-    },
-    {
-     "t": "00:00",
+     "t": "04:00",
      "surface_c": 1.3,
      "air_c": 1.4
     },
     {
-     "t": "01:00",
-     "surface_c": 1.5,
+     "t": "05:00",
+     "surface_c": 1.4,
      "air_c": 1.5
     },
     {
-     "t": "02:00",
-     "surface_c": 1.4,
-     "air_c": 1.4
-    },
-    {
-     "t": "03:00",
-     "surface_c": -0.2,
-     "air_c": -0.2
-    },
-    {
-     "t": "04:00",
-     "surface_c": -0.2,
-     "air_c": -0.2
-    },
-    {
-     "t": "05:00",
-     "surface_c": -0.7,
-     "air_c": -0.7
-    },
-    {
      "t": "06:00",
-     "surface_c": -0.0,
-     "air_c": -0.0
+     "surface_c": 1.6,
+     "air_c": 1.6
     },
     {
      "t": "07:00",
-     "surface_c": -0.2,
-     "air_c": -0.2
+     "surface_c": 2.0,
+     "air_c": 2.1
     },
     {
      "t": "08:00",
-     "surface_c": -0.6,
-     "air_c": -0.4
+     "surface_c": 2.4,
+     "air_c": 2.9
     }
    ]
   },
@@ -3256,12 +3242,12 @@
    "elev_mean_m": 99,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.92,
+   "model_prob": 0.76,
    "review": false,
-   "surface_min_c": -0.7,
-   "air_min_c": -0.2,
-   "precip_mm": 0.1,
-   "ice_onset": "05:00",
+   "surface_min_c": 0.7,
+   "air_min_c": 1.0,
+   "precip_mm": 0.4,
+   "ice_onset": "02:00",
    "depart": null,
    "depart_is_now": false,
    "truck": null,
@@ -3270,53 +3256,53 @@
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 1.8,
-     "air_c": 2.2
+     "surface_c": 2.0,
+     "air_c": 2.0
     },
     {
      "t": "19:00",
-     "surface_c": 1.1,
-     "air_c": 1.2
+     "surface_c": 2.7,
+     "air_c": 2.7
     },
     {
      "t": "20:00",
-     "surface_c": 0.7,
-     "air_c": 0.9
+     "surface_c": 1.6,
+     "air_c": 1.6
     },
     {
      "t": "21:00",
-     "surface_c": 1.2,
-     "air_c": 1.2
-    },
-    {
-     "t": "22:00",
-     "surface_c": 1.8,
+     "surface_c": 1.5,
      "air_c": 1.8
     },
     {
+     "t": "22:00",
+     "surface_c": 1.5,
+     "air_c": 1.5
+    },
+    {
      "t": "23:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
+     "surface_c": 2.1,
+     "air_c": 2.1
     },
     {
      "t": "00:00",
-     "surface_c": 1.3,
-     "air_c": 1.3
+     "surface_c": 2.1,
+     "air_c": 2.1
     },
     {
      "t": "01:00",
-     "surface_c": 1.3,
-     "air_c": 1.3
+     "surface_c": 1.7,
+     "air_c": 1.7
     },
     {
      "t": "02:00",
-     "surface_c": 1.5,
-     "air_c": 1.5
+     "surface_c": 0.7,
+     "air_c": 1.0
     },
     {
      "t": "03:00",
-     "surface_c": 1.5,
-     "air_c": 1.5
+     "surface_c": 1.1,
+     "air_c": 1.2
     },
     {
      "t": "04:00",
@@ -3325,23 +3311,23 @@
     },
     {
      "t": "05:00",
-     "surface_c": 0.5,
-     "air_c": 0.5
+     "surface_c": 1.4,
+     "air_c": 1.4
     },
     {
      "t": "06:00",
-     "surface_c": 0.5,
-     "air_c": 0.5
+     "surface_c": 1.6,
+     "air_c": 1.8
     },
     {
      "t": "07:00",
-     "surface_c": 0.2,
-     "air_c": 0.2
+     "surface_c": 1.8,
+     "air_c": 1.8
     },
     {
      "t": "08:00",
-     "surface_c": -0.7,
-     "air_c": -0.2
+     "surface_c": 2.4,
+     "air_c": 2.7
     }
    ]
   },
@@ -3354,12 +3340,12 @@
    "elev_mean_m": 108,
    "status": "GO",
    "rules_status": "GO",
-   "model_prob": 0.99,
+   "model_prob": 0.83,
    "review": false,
-   "surface_min_c": -1.5,
-   "air_min_c": -1.5,
-   "precip_mm": 0.1,
-   "ice_onset": "18:00",
+   "surface_min_c": 0.0,
+   "air_min_c": 0.7,
+   "precip_mm": 0.3,
+   "ice_onset": "02:00",
    "depart": null,
    "depart_is_now": false,
    "truck": null,
@@ -3368,78 +3354,78 @@
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 1.0,
-     "air_c": 1.6
+     "surface_c": 2.4,
+     "air_c": 2.4
     },
     {
      "t": "19:00",
-     "surface_c": 0.2,
-     "air_c": 0.9
+     "surface_c": 2.4,
+     "air_c": 2.4
     },
     {
      "t": "20:00",
-     "surface_c": 0.6,
-     "air_c": 0.6
+     "surface_c": 1.6,
+     "air_c": 1.6
     },
     {
      "t": "21:00",
-     "surface_c": 0.5,
-     "air_c": 0.5
+     "surface_c": 1.8,
+     "air_c": 1.8
     },
     {
      "t": "22:00",
-     "surface_c": 1.6,
-     "air_c": 1.6
+     "surface_c": 1.7,
+     "air_c": 2.0
     },
     {
      "t": "23:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
+     "surface_c": 2.6,
+     "air_c": 2.6
     },
     {
      "t": "00:00",
-     "surface_c": 1.6,
-     "air_c": 1.6
+     "surface_c": 2.3,
+     "air_c": 2.3
     },
     {
      "t": "01:00",
-     "surface_c": 1.7,
-     "air_c": 1.7
+     "surface_c": 1.3,
+     "air_c": 1.3
     },
     {
      "t": "02:00",
-     "surface_c": 1.4,
-     "air_c": 1.4
+     "surface_c": 0.0,
+     "air_c": 0.7
     },
     {
      "t": "03:00",
-     "surface_c": 0.2,
-     "air_c": 0.2
+     "surface_c": 1.1,
+     "air_c": 1.1
     },
     {
      "t": "04:00",
-     "surface_c": 0.1,
-     "air_c": 0.1
+     "surface_c": 1.3,
+     "air_c": 1.3
     },
     {
      "t": "05:00",
-     "surface_c": -1.5,
-     "air_c": -1.5
+     "surface_c": 1.0,
+     "air_c": 1.2
     },
     {
      "t": "06:00",
-     "surface_c": 0.4,
-     "air_c": 0.4
+     "surface_c": 2.0,
+     "air_c": 2.0
     },
     {
      "t": "07:00",
-     "surface_c": 0.3,
-     "air_c": 0.3
+     "surface_c": 2.0,
+     "air_c": 2.0
     },
     {
      "t": "08:00",
-     "surface_c": -0.1,
-     "air_c": -0.1
+     "surface_c": 2.6,
+     "air_c": 2.7
     }
    ]
   },
@@ -3451,13 +3437,13 @@
    "length_km": 9.0,
    "elev_mean_m": 80,
    "status": "GO",
-   "rules_status": "GO",
-   "model_prob": 0.9,
-   "review": false,
-   "surface_min_c": 0.1,
-   "air_min_c": 0.1,
-   "precip_mm": 0.0,
-   "ice_onset": "06:00",
+   "rules_status": "MARGINAL",
+   "model_prob": 0.72,
+   "review": true,
+   "surface_min_c": 1.1,
+   "air_min_c": 1.2,
+   "precip_mm": 1.5,
+   "ice_onset": "22:00",
    "depart": null,
    "depart_is_now": false,
    "truck": null,
@@ -3466,78 +3452,78 @@
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 1.1,
-     "air_c": 1.8
+     "surface_c": 2.8,
+     "air_c": 2.9
     },
     {
      "t": "19:00",
-     "surface_c": 1.0,
-     "air_c": 1.6
+     "surface_c": 2.4,
+     "air_c": 2.4
     },
     {
      "t": "20:00",
      "surface_c": 2.1,
-     "air_c": 2.1
-    },
-    {
-     "t": "21:00",
-     "surface_c": 2.3,
-     "air_c": 2.3
-    },
-    {
-     "t": "22:00",
-     "surface_c": 2.3,
-     "air_c": 2.3
-    },
-    {
-     "t": "23:00",
-     "surface_c": 2.0,
-     "air_c": 2.0
-    },
-    {
-     "t": "00:00",
-     "surface_c": 2.1,
-     "air_c": 2.1
-    },
-    {
-     "t": "01:00",
-     "surface_c": 2.2,
      "air_c": 2.2
     },
     {
-     "t": "02:00",
+     "t": "21:00",
+     "surface_c": 2.0,
+     "air_c": 2.1
+    },
+    {
+     "t": "22:00",
      "surface_c": 1.9,
-     "air_c": 1.9
+     "air_c": 2.1
+    },
+    {
+     "t": "23:00",
+     "surface_c": 2.6,
+     "air_c": 2.6
+    },
+    {
+     "t": "00:00",
+     "surface_c": 2.5,
+     "air_c": 2.5
+    },
+    {
+     "t": "01:00",
+     "surface_c": 1.3,
+     "air_c": 1.7
+    },
+    {
+     "t": "02:00",
+     "surface_c": 1.3,
+     "air_c": 1.8
     },
     {
      "t": "03:00",
-     "surface_c": 1.9,
-     "air_c": 1.9
-    },
-    {
-     "t": "04:00",
      "surface_c": 1.8,
      "air_c": 1.8
     },
     {
-     "t": "05:00",
+     "t": "04:00",
      "surface_c": 1.1,
-     "air_c": 1.1
+     "air_c": 1.2
+    },
+    {
+     "t": "05:00",
+     "surface_c": 1.7,
+     "air_c": 1.7
     },
     {
      "t": "06:00",
-     "surface_c": 0.1,
-     "air_c": 0.1
+     "surface_c": 2.7,
+     "air_c": 2.7
     },
     {
      "t": "07:00",
-     "surface_c": 0.6,
-     "air_c": 0.6
+     "surface_c": 2.1,
+     "air_c": 2.1
     },
     {
      "t": "08:00",
-     "surface_c": 0.3,
-     "air_c": 0.3
+     "surface_c": 2.7,
+     "air_c": 3.1
     }
    ]
   },
@@ -3549,13 +3535,13 @@
    "length_km": 0.9,
    "elev_mean_m": 70,
    "status": "GO",
-   "rules_status": "GO",
-   "model_prob": 1.0,
-   "review": false,
-   "surface_min_c": -4.3,
-   "air_min_c": -3.0,
+   "rules_status": "MARGINAL",
+   "model_prob": 0.66,
+   "review": true,
+   "surface_min_c": 0.6,
+   "air_min_c": 1.3,
    "precip_mm": 0.2,
-   "ice_onset": "19:00",
+   "ice_onset": "01:00",
    "depart": null,
    "depart_is_now": false,
    "truck": null,
@@ -3564,53 +3550,53 @@
    "hourly": [
     {
      "t": "18:00",
-     "surface_c": 1.9,
-     "air_c": 2.1
+     "surface_c": 2.9,
+     "air_c": 2.9
     },
     {
      "t": "19:00",
-     "surface_c": 0.4,
-     "air_c": 1.2
+     "surface_c": 2.1,
+     "air_c": 2.2
     },
     {
      "t": "20:00",
-     "surface_c": 1.6,
-     "air_c": 1.7
+     "surface_c": 2.4,
+     "air_c": 2.4
     },
     {
      "t": "21:00",
-     "surface_c": 1.3,
-     "air_c": 1.3
+     "surface_c": 2.3,
+     "air_c": 2.4
     },
     {
      "t": "22:00",
-     "surface_c": 1.4,
-     "air_c": 1.4
+     "surface_c": 2.2,
+     "air_c": 2.2
     },
     {
      "t": "23:00",
-     "surface_c": 1.8,
-     "air_c": 1.8
+     "surface_c": 2.9,
+     "air_c": 2.9
     },
     {
      "t": "00:00",
-     "surface_c": 1.2,
-     "air_c": 1.2
+     "surface_c": 2.7,
+     "air_c": 2.7
     },
     {
      "t": "01:00",
-     "surface_c": 2.0,
-     "air_c": 2.0
+     "surface_c": 0.6,
+     "air_c": 1.4
     },
     {
      "t": "02:00",
-     "surface_c": 2.0,
-     "air_c": 2.0
+     "surface_c": 1.6,
+     "air_c": 1.6
     },
     {
      "t": "03:00",
-     "surface_c": 0.6,
-     "air_c": 0.6
+     "surface_c": 1.3,
+     "air_c": 1.4
     },
     {
      "t": "04:00",
@@ -3619,23 +3605,23 @@
     },
     {
      "t": "05:00",
-     "surface_c": 0.4,
-     "air_c": 0.4
+     "surface_c": 1.5,
+     "air_c": 1.5
     },
     {
      "t": "06:00",
-     "surface_c": 1.1,
-     "air_c": 1.1
+     "surface_c": 2.7,
+     "air_c": 2.7
     },
     {
      "t": "07:00",
-     "surface_c": 0.6,
-     "air_c": 0.6
+     "surface_c": 2.4,
+     "air_c": 2.4
     },
     {
      "t": "08:00",
-     "surface_c": -4.3,
-     "air_c": -3.0
+     "surface_c": 3.0,
+     "air_c": 3.0
     }
    ]
   }
@@ -3659,7 +3645,7 @@
   "S1": {
    "name": "Open-Meteo forecast API",
    "url": "https://api.open-meteo.com/v1/forecast",
-   "fetched_at": "2026-12-31T20:59:22Z",
+   "fetched_at": "2027-01-01T20:36:02Z",
    "what": "hourly air temp, dew point, precipitation, cloud, wind at 22 grid cells"
   },
   "S2": {
